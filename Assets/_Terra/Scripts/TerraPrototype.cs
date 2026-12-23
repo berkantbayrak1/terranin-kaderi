@@ -40,7 +40,13 @@ namespace Terra
             Population before = run.Population;
             Action next = pendingAction;
             pendingAction = null;
+            bool wasInWater = water != Water.None;
             next?.Invoke();
+            if (wasInWater || water != Water.None)
+            {
+                if (next == null) TickWater(Keyboard.current);
+                return;
+            }
 
             if (run.Stage == Stage.Transition && Time.unscaledTime >= transitionEnds)
             {
@@ -131,6 +137,12 @@ namespace Terra
             float height = Screen.height / scale;
             Matrix4x4 previous = GUI.matrix;
             GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
+            if (water != Water.None)
+            {
+                DrawWater(width, height);
+                GUI.matrix = previous;
+                return;
+            }
             if (run.Stage == Stage.Title)
             {
                 title.fontSize = Mathf.RoundToInt(Mathf.Min(width * 0.092f, height * 0.115f, 78));
@@ -145,8 +157,12 @@ namespace Terra
                 Box(card, Panel, 22);
                 GUI.Label(new Rect(card.x + 20, card.y + 6, span - 40, 49), eventData.intro, centered);
                 GUI.Label(new Rect(card.x + 8, card.y + 53, span - 16, 30),
-                    "WASD / yön tuşları ile yürü, E ile gözlemle. Fareyle de tüm adımları oynayabilirsin.", centered);
+                    "Tüm bölgeler için Oyuna Başla. Keşif için doğrudan körfezi veya bataklığı seç.", centered);
                 DrawButton(new Rect(width / 2 - 137, height - 65, 274, 45), "Oyuna Başla  [Enter]", StartRegion);
+                DrawButton(new Rect(width / 2 - 413, height - 65, 264, 45), "Neriva Körfezi  [N]",
+                    () => EnterWater(Water.Neriva), false);
+                DrawButton(new Rect(width / 2 + 149, height - 65, 264, 45), "Morna Bataklığı  [M]",
+                    () => EnterWater(Water.Morna), false);
             }
             else
             {
@@ -351,7 +367,7 @@ namespace Terra
             {
                 var primary = new Rect(x, y, width, 50);
                 if (run.Choice.correct)
-                    DrawButton(primary, "Son göreve geç  [Enter]", run.Continue);
+                    DrawButton(primary, "Neriva Körfezi’ne geç  [Enter]", () => EnterWater(Water.Neriva));
                 else
                     DrawButton(primary, "Tekrar Dene  [Enter]", Retry);
                 y += 60;

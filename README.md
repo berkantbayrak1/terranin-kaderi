@@ -1,10 +1,14 @@
-# Terra’nın Kaderi • Yelova Çayırı
+# Terra’nın Kaderi • Yelova, Neriva ve Morna
 
-**Bir tilki eksilince otlar neden seyrekleşir?** Ada’yla çayırdaki otları, tavşanları ve tilkileri izle. Bir müdahale seç, ilk sayılarla sonucu karşılaştır. Sonra aynı ilişkiyi gölet kıyısındaki başka bir besin zincirinde sına.
+**Bir tilki eksilince otlar neden seyrekleşir?** Ada’yla çayırdaki otları, tavşanları ve tilkileri izle. Bir müdahale seç, ilk sayılarla sonucu karşılaştır. Neriva Körfezi’ne dal, Morna Bataklığı’nda kanoyla ilerle. Gözlemlerini gölet kıyısındaki yeni bir besin zincirinde sına.
 
 [**Oyunu oyna**](https://berkantbayrak1.github.io/terranin-kaderi/) · Bilgisayarda tarayıcından aç. GitHub hesabı gerekmez.
 
 ![Ada, otlar, tavşanlar ve tilkilerle Yelova Çayırı’nda](Media/yelova.png)
+
+| Neriva Körfezi | Morna Bataklığı |
+| --- | --- |
+| ![Neriva’da Ada](Media/neriva.png) | ![Morna’da Ada](Media/morna.png) |
 
 ## Hedef ve başarı
 
@@ -16,12 +20,16 @@ Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyeb
 
 | Aşama | Kontrol |
 | --- | --- |
-| Başlangıç | Enter ile başla. |
+| Başlangıç | Enter ile tüm rotayı başlat. N ile Neriva’ya, M ile Morna’ya doğrudan geç. |
 | Çayır | WASD veya yön tuşlarıyla yürü. Işığa yaklaşınca E ile gözlemle. Işığa götüren düğme de gözlemi açar. |
 | Gözlem | H ile isteğe bağlı filmi ve açıklamayı aç. Boşluk ile duraklat veya oynat. Esc ile geri dön. A, B veya C ile müdahaleni seç. |
-| Sonuç | Sayıları karşılaştır. Enter ile yeniden dene veya son göreve geç. Canlar biterse R ile çayırı başlat. |
+| Sonuç | Sayıları karşılaştır. Enter ile yeniden dene veya Neriva’ya geç. Canlar biterse R ile çayırı başlat. |
+| Neriva ve Morna | WASD, yön tuşları veya fareyle hareket et. E ile ışığa git ve gözlemle. A, B, C veya tıklama ile besini seç. Enter ile ilerle. R bulunduğun bölgeyi yeniler. |
+| Serbest keşif | Doğrudan açtığın bölgeden Esc ile menüye dön. Eşleştirme açıkken Esc önce gözleme döner. |
 | Gölet | Çekirge için 1 artar, 2 azalır. Ot için 3 artar, 4 azalır. A, B veya C ile gerekçeni seç. Enter ile kontrol et. |
 | Yeniden oynama | Sonuçta Enter ile devam et. Geçiş sırasında sonucu bekle. R ile bölgeye baştan dönebilirsin. |
+
+Neriva’da üç ve Morna’da iki beslenme bağlantısını bul. Her yeni bölge tam canla başlar. Bir yanlış seçim bir can götürür. Oklar besinden tüketiciye gider. Oyunda gösterilen zincirler olası ilişkilerin basitleştirilmiş örnekleridir. Yeni bölgeler için öykü olayları henüz eklenmedi.
 
 Filmde konuşma yoktur. Altyazı ve tam metin aynı bilgiyi aktarır. Göstergeler ve beslenme süreleri ders için basitleştirilmiştir. Model doğada tür yerleştirme tavsiyesi vermez.
 
@@ -29,11 +37,15 @@ Filmde konuşma yoktur. Altyazı ve tam metin aynı bilgiyi aktarır. Göstergel
 
 - Unity **6000.3.29f1** ve Web Build Support. Unity Hub ile depo kökünü aç, `Assets/_Terra/Scenes/YelovaPrototip.unity` sahnesini seçip Play’e bas. Oyun Unity Input System kullanır.
 - Hazır sürüm için depo kökünde `python -m http.server 8080 --bind 127.0.0.1 --directory docs` komutunu çalıştır ve [yerel oyunu](http://127.0.0.1:8080/) aç. HTML dosyasını doğrudan çift tıklamak WebAssembly ve film isteklerini engelleyebilir.
-- Yeniden derlemek için Build Profiles içinde Web platformuna geç, **Terra → Web sürümünü derle** komutunu çalıştır. Bu işlem gölet yanıtlarını denetler, yalnızca Yelova sahnesini derler ve sıkıştırma kapalı olarak `docs` klasörünü yeniler. Video için StreamingAssets klasörünü koru.
+- Yeniden derlemek için Build Profiles içinde Web platformuna geç, **Terra → Web sürümünü derle** komutunu çalıştır. Bu işlem gölet yanıtlarını denetler, üç bölgenin de çalıştığı YelovaPrototip sahnesini derler ve sıkıştırma kapalı olarak `docs` klasörünü yeniler. Video için StreamingAssets klasörünü koru.
 - Yelova sahnesi çalışırken **Terra → Yelova Dengesini Test Et** seçeneği geçici bir kopyada avlanma, üreme, açlık ve nüfus sınırlarını denetler.
 - GitHub Pages için yayın kaynağı `main` dalının `/docs` klasörüdür. Katılımcı dosyaları, kişisel bilgiler ve özel kayıtlar depo dışında tutulur.
 
 ## Test kapsamı
+
+**Üç bölge • 24.12.2026** — Windows masaüstünde 960 × 540 oyun alanında Edge ile fare ve Opera GX ile klavye kullanıldı. İki keşif kısayolu ve Yelova’dan gölete kadar tam rota sınandı. Her iki denemede de gölet görevi 3/3 tamamlandı. Bunlar otomatik teknik kontrollerdir. İki akran oturumu bekleniyor. Telefon denemesi yapılmadı.
+
+### Önceki sürüm • Yelova ve gölet
 
 23.12.2026 • Windows masaüstü, 960 × 540 Web oyun alanı, oturum açılmamış ayrı tarayıcı profilleri. Edge 159.0.4402.78 ile fare, Opera GX 142 (Chromium 159.0.8154.59) ile klavye kullanılarak yerel HTTP sunucusunda başlangıçtan 3/3 sonucuna ulaşıldı. Bunlar otomatik teknik kontrollerdir. Yazılımsal grafik testinde Unity’nin CoreCopy ve HDRDebugView gölgelendiricileri için destek uyarıları görüldü. Oyun, düğmeler ve film görüntülendi.
 
@@ -54,6 +66,8 @@ Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryo
 | --- | --- | --- |
 | Çayır, zemin, üç ot durumu, tavşan ve kızıl tilki | Öğrencinin beyanına göre ChatGPT ile hazırlanmış Yelova görselleri. Dosyalar `Assets/_Terra/Art/Yelova_*` altında. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/), içerik bölümü. Öğrenci girdiler için gerekli hakları ve uygulanan koşulları yayın öncesi kontrol eder. |
 | Ada, hareket kareleri ve etkileşim işaretleri | Aynı üretim beyanı. `Art/Gecici_*`, Gozlem, Halka, Temas, Toprak ve `Resources/Yelova` içindeki dört hareket çizimi. | Aynı koşullar. Tasarım referansı olarak paylaşılan Gemini örnekleri ayrı bir dağıtım izni sağlamaz. Kaynak istem ve üretim geçmişi her kare için mevcut değil. |
+| Neriva ve Morna | Kullanıcının paylaştığı iki Gemini referansından ChatGPT ile oluşturulan manzaralar, canlı çizimleri ve Ada’nın dalış ve kano görselleri. `Assets/_Terra/Resources/Habitat`. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). Referanslara ilişkin izinleri öğrenci doğrular. |
+| Su ekosistemlerindeki beslenme ilişkileri | [NOAA](https://www.fisheries.noaa.gov/feature-story/canopy-kelp-forests-persist-coastal-alaska-despite-century-climatic-and-ecosystem), [Estes ve ark.](https://pubs.usgs.gov/publication/1008002), [Florida Üniversitesi](https://ipm.ifas.ufl.edu/resources/extension_resources/mgtoolbox/documents/DragonflyDamselfly.pdf), [Büyük kurbağaların avları](https://downloads.regulations.gov/FWS-R8-ES-2022-0024-0002/attachment_1.pdf#page=5) | Yalnızca içerik kontrolü. Model, her türün beslenebildiği canlılardan birer örnek gösterir. |
 | Oyun kodu, görevler ve açıklamalar | Öğrenci yönlendirmesi, ChatGPT ve Codex desteği. | Projeye özel üretim. Genel kullanım için açık kaynak lisansı atanmadı. |
 | Zincir.mp4 | Mevcut çizimlerle hazırlanmış 12 saniyelik sessiz, altyazılı hareketli şema. Canvas ve FFmpeg üretim araçlarıdır. | Çizimlerin koşulları geçerli. Müzik, konuşma, harici video veya ayrı yazı tipi dosyası eklenmedi. Filmde Windows Segoe UI ile görüntüye işlenmiş metin, oyunda Unity’nin yerleşik stili kullanılır. |
 | Eğitim içeriği | [MEB kazanım](https://tymm.meb.gov.tr/fen-bilimleri-dersi/unite/434), [MEB besin zinciri](https://daym.meb.gov.tr/meb_iys_dosyalar/2017_10/18120121_Levhalar.pdf#page=8), [NPS](https://www.nps.gov/yell/learn/nature/cyclesprocesses.htm), [Louisiana DEQ](https://www.deq.louisiana.gov/assets/docs/Envirothon/25Wildlife.pdf#page=56), [Kentucky Üniversitesi](https://www.uky.edu/Ag/CritterFiles/casefile/insects/grasshoppers/grasshoppers.htm) | Bilgi denetimi ve öğretim hedefi için başvuruldu. Kaynakların görselleri dağıtılmadı. Oyun sayıları ve süreleri bu model için ayarlandı. |

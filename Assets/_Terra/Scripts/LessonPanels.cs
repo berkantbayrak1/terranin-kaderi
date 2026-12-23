@@ -25,6 +25,8 @@ namespace Terra
             if (run.Stage == Stage.Title)
             {
                 if (enter) StartRegion();
+                else if (keys.nKey.wasPressedThisFrame) EnterWater(Water.Neriva);
+                else if (keys.mKey.wasPressedThisFrame) EnterWater(Water.Morna);
                 return;
             }
             if (run.Stage == Stage.Transition) return;
@@ -44,7 +46,7 @@ namespace Terra
             }
             else if (run.Stage == Stage.Result && enter)
             {
-                if (run.Choice.correct) run.Continue();
+                if (run.Choice.correct) EnterWater(Water.Neriva);
                 else Retry();
             }
             else if (run.Stage == Stage.Complete)
@@ -157,7 +159,7 @@ namespace Terra
                 GUI.Label(new Rect(36, 108, 828, 55), task.reasons[explanation], body);
                 GUI.Label(new Rect(36, 163, 828, 74), feedback, centered);
                 GUI.Label(new Rect(36, 241, 828, 36), finished ?
-                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   Yelova ve gölet tamamlandı." :
+                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   Üç bölge ve gölet tamamlandı." :
                     "Son görevde iki tahminin ve gerekçen birbiriyle uyumlu olmalı.", centered);
                 if (finished)
                     DrawButton(new Rect(254, 292, 392, 52), "Yeniden oyna  [Enter]", StartRegion);
