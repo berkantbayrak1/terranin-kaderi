@@ -19,7 +19,7 @@
   },
   "choices": [
     {
-      "label": "A — Çayıra yalnızca yeni otlar ek.",
+      "label": "A - Çayıra yalnızca yeni otlar ek.",
       "correct": false,
       "immediate": {
         "grass": 34,
@@ -32,10 +32,10 @@
         "foxes": 1
       },
       "result": "Yeni otlar ektin, ancak otların azalmasına neden olan aşırı tüketimi durduramadın. Tavşanlar çok fazla olduğu için yeni otlar da kısa sürede tüketildi.",
-      "hint": "İpucu • Yeni otlar da yeniyor. Tavşan sayısını hangi canlı sınırlayabilir?"
+      "hint": "İpucu | Yeni otlar da yeniyor. Tavşan sayısını hangi canlı sınırlayabilir?"
     },
     {
-      "label": "B — Birkaç kızıl tilkinin bölgeye yeniden yerleşmesini sağla.",
+      "label": "B - Birkaç kızıl tilkinin bölgeye yeniden yerleşmesini sağla.",
       "correct": true,
       "immediate": {
         "grass": 8,
@@ -48,10 +48,10 @@
         "foxes": 5
       },
       "result": "Tilkilerin geri dönmesiyle tavşanların üzerindeki avcı baskısı arttı. Tavşanların sayısı dengelenince otlar yeniden büyüme fırsatı buldu.",
-      "reflection": "Ada: “Otların azalmasının nedenini anlamak için yalnızca otlara bakmam yetmiyormuş. Çayırdaki canlılar birbirini etkiliyor.”"
+      "reflection": "Ada: Otların azalmasının nedenini anlamak için yalnızca otlara bakmam yetmiyormuş. Çayırdaki canlılar birbirini etkiliyor."
     },
     {
-      "label": "C — Çayıra daha fazla tavşan getir.",
+      "label": "C - Çayıra daha fazla tavşan getir.",
       "correct": false,
       "immediate": {
         "grass": 8,
@@ -64,7 +64,7 @@
         "foxes": 1
       },
       "result": "Yeni tavşanlar getirerek otlar üzerindeki tüketim baskısını artırdın. Zaten azalmış olan otlar, daha fazla tavşanı besleyemedi.",
-      "hint": "İpucu • Yeni gelen tavşanlar da beslenmek zorunda. Bu, ot tüketimini nasıl değiştirir?"
+      "hint": "İpucu | Yeni gelen tavşanlar da beslenmek zorunda. Bu, ot tüketimini nasıl değiştirir?"
     }
   ],
   "intro": "Tilki azalınca otlar neden seyrekleşti? Ada ile çayırı gözlemle ve otların yeniden büyümesini sağla.",

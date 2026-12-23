@@ -176,11 +176,11 @@ namespace Terra
 
         private string TransitionCaption()
         {
-            if (!run.RestoringFoxes) return "Çayır değişiyor…";
+            if (!run.RestoringFoxes) return "Çayır değişiyor...";
             if (run.FoxStarvationDeaths > 0) return "Av bulamayan bir tilki açlıktan öldü.";
             return run.Population.foxes > run.Choice.immediate.foxes
                 ? "Yeterli besin bulan tilkilerin bir yavrusu oldu."
-                : "Tilkiler çayıra döndü. Zaman geçiyor…";
+                : "Tilkiler çayıra döndü. Zaman geçiyor...";
         }
 
         private void InitializeStyles()
@@ -303,7 +303,7 @@ namespace Terra
         {
             if (run.Stage == Stage.Observe)
                 return eventData.dialogue + "\n\n" + eventData.situation +
-                    "\n\nOt  →  Tavşan  →  Tilki\nOklar besinden onu tüketen canlıya gider.\nSeçmek için A, B, C tuşlarını ya da fareyi kullan.";
+                    "\n\nOt  ->  Tavşan  ->  Tilki\nOklar besinden onu tüketen canlıya gider.\nSeçmek için A, B, C tuşlarını ya da fareyi kullan.";
 
             Population count = run.Population;
             string stats = $"Önce / sonra    Ot {observed.grass} / {count.grass}     Tavşan {observed.rabbits} / {count.rabbits}     Tilki {observed.foxes} / {count.foxes}";

@@ -97,10 +97,10 @@ namespace Terra
             var screen = new Rect(40, 13, 800, 300);
             if (player.texture && !movieFailed)
                 GUI.DrawTexture(screen, player.texture, ScaleMode.ScaleToFit);
-            else GUI.Label(screen, movieFailed ? "Ot  →  Tavşan  →  Tilki" : "Video hazırlanıyor…", centered);
+            else GUI.Label(screen, movieFailed ? "Ot  ->  Tavşan  ->  Tilki" : "Video hazırlanıyor...", centered);
             GUI.Label(new Rect(40, 320, 802, 76), eventData.lesson, body);
             GUI.Label(new Rect(40, 395, 800, 60),
-                "İpucu • Çayıra ot eklersen tavşanların sayısı da azalır mı? Ot tüketimini nasıl azaltabileceğini düşün.", centered);
+                "İpucu | Çayıra ot eklersen tavşanların sayısı da azalır mı? Ot tüketimini nasıl azaltabileceğini düşün.", centered);
             if (!movieFailed)
                 DrawButton(new Rect(40, 471, 380, 48), player.isPlaying ? "Duraklat  [Boşluk]" :
                     "Oynat  [Boşluk]", ToggleVideo, false);
@@ -151,13 +151,13 @@ namespace Terra
                 reviewed ? "Tahminini gözden geçir" : task.title, heading);
             if (reviewed)
             {
-                string trend = "Tahminin    •    Çekirge " + (insects == 1 ? "artar" : "azalır") +
-                    "    •    Ot " + (plants == 1 ? "artar" : "azalır");
+                string trend = "Tahminin    |    Çekirge " + (insects == 1 ? "artar" : "azalır") +
+                    "    |    Ot " + (plants == 1 ? "artar" : "azalır");
                 GUI.Label(new Rect(36, 68, 828, 35), trend, body);
                 GUI.Label(new Rect(36, 108, 828, 55), task.reasons[explanation], body);
                 GUI.Label(new Rect(36, 163, 828, 74), feedback, centered);
                 GUI.Label(new Rect(36, 241, 828, 36), finished ?
-                    $"Başardın   •   3 / 3   •   Deneme {attempts}   •   Yelova ve gölet tamamlandı." :
+                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   Yelova ve gölet tamamlandı." :
                     "Son görevde iki tahminin ve gerekçen birbiriyle uyumlu olmalı.", centered);
                 if (finished)
                     DrawButton(new Rect(254, 292, 392, 52), "Yeniden oyna  [Enter]", StartRegion);
@@ -196,6 +196,6 @@ namespace Terra
                     new Color(0.29f, 0.43f, 0.38f), 3);
         }
 
-        private static string Mark(string text, bool chosen) => chosen ? "•  " + text + "  •" : text;
+        private static string Mark(string text, bool chosen) => chosen ? ">  " + text + "  <" : text;
     }
 }
