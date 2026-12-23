@@ -2,7 +2,7 @@
 
 **Bir tilki eksilince otlar neden seyrekleşir?** Ada’yla çayırdaki otları, tavşanları ve tilkileri izle. Bir müdahale seç, ilk sayılarla sonucu karşılaştır. Sonra aynı ilişkiyi gölet kıyısındaki başka bir besin zincirinde sına.
 
-[Oyunu oyna](docs/index.html) · **Yerel Web sürümü.** Bu bağlantı bir Web sunucusu üzerinde çalışır. GitHub Pages bağlantısı yayın sonrasında buraya eklenecek.
+[**Oyunu oyna**](https://berkantbayrak1.github.io/terranin-kaderi/) · Bilgisayarda tarayıcından aç. GitHub hesabı gerekmez.
 
 ![Ada, otlar, tavşanlar ve tilkilerle Yelova Çayırı’nda](Media/yelova.png)
 
@@ -39,7 +39,14 @@ Filmde konuşma yoktur. Altyazı ve tam metin aynı bilgiyi aktarır. Göstergel
 
 Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryoda 90’ar saniyelik ilk evrede tilki sayısı 1 kaldı. Açlık, üreme ve avlanma denetimleri geçti. Çok uzun bir Windows klasöründe Unity paket dosyasını açamadı. Kısa yolda bu sorun görülmedi. İlk açılışta UnityEditor.Search.SearchDatabase bir dizin hatası kaydetti. Oynanış testi tamamlandı, ikinci açılış doğrulanmadı.
 
-Canlı Pages adresinin iki tarayıcıda çıkış yapılarak sınanması ve iki gerçek akran oturumu bekleniyor. Telefon denemesi yapılmadı.
+**24.12.2026 · GitHub Pages** — Windows masaüstünde 960 × 540 oyun alanıyla, oturum açmadan iki otomatik kontrol yapıldı. Her iki tarayıcıda da altyazılı video açıldı, duraklatıldı ve son görevden sonra oyun yeniden başlatıldı.
+
+| Tarayıcı | Kontrol | Gölet görevi |
+| --- | --- | --- |
+| Edge 159.0.4402.78 | Fare | Hatalı yanıttan sonra ikinci denemede 3/3 |
+| Opera GX 142 (Chromium 159.0.8154.59) | Klavye | İlk denemede 3/3 |
+
+İki gerçek akran oturumu bekleniyor. Telefon denemesi yapılmadı.
 
 ## Kaynak ve kullanım kaydı
 
