@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 93e99bc84d7024546a5d3c224d4f66ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2707858669864081084
+    second: TilkiYuruyus_0
+  - first:
+      213: -2831816760212924733
+    second: TilkiYuruyus_1
+  - first:
+      213: -2205148338496923106
+    second: TilkiYuruyus_2
+  - first:
+      213: -6352171779657041787
+    second: TilkiYuruyus_3
+  - first:
+      213: -8337117442989828488
+    second: TilkiYuruyus_4
+  - first:
+      213: 807479192060727661
+    second: TilkiYuruyus_5
+  - first:
+      213: 7810303579503118941
+    second: TilkiYuruyus_6
+  - first:
+      213: -3664371359550380374
+    second: TilkiYuruyus_7
+  - first:
+      213: -3914768222947884183
+    second: TilkiYuruyus_8
+  - first:
+      213: -7354899335758934906
+    second: TilkiYuruyus_9
+  - first:
+      213: -1521484859047688269
+    second: TilkiYuruyus_10
+  - first:
+      213: -5111868659496908388
+    second: TilkiYuruyus_11
+  - first:
+      213: 6985029429482649819
+    second: TilkiYuruyus_12
+  - first:
+      213: -3945538663408881086
+    second: TilkiYuruyus_13
+  - first:
+      213: -8575601664868429525
+    second: TilkiYuruyus_14
+  - first:
+      213: 3377838429653733444
+    second: TilkiYuruyus_15
+  - first:
+      213: 3691211445631918018
+    second: TilkiYuruyus_16
+  - first:
+      213: 8587741520655334727
+    second: TilkiYuruyus_17
+  - first:
+      213: 786975383438354730
+    second: TilkiYuruyus_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TilkiYuruyus_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 380
+        width: 462
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4492ac8f2e0cb6ad0800000000000000
+      internalID: -2707858669864081084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_1
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 373
+        width: 522
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6d28209ad53b8d0800000000000000
+      internalID: -2831816760212924733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_2
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 707
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a19def44db561e0800000000000000
+      internalID: -2205148338496923106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_3
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 701
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588f741fb6d88d7a0800000000000000
+      internalID: -6352171779657041787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_4
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 375
+        width: 542
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876d0e78bdb9c4c80800000000000000
+      internalID: -8337117442989828488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_5
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 386
+        width: 514
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d619c460c0eb43b00800000000000000
+      internalID: 807479192060727661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_6
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 382
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ace3c89b5c36c60800000000000000
+      internalID: 7810303579503118941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_7
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa662e4c9a9852dc0800000000000000
+      internalID: -3664371359550380374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_8
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 355
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9634435ea03fba9c0800000000000000
+      internalID: -3914768222947884183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_9
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 363
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c0555a5062ee990800000000000000
+      internalID: -7354899335758934906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_10
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 0
+        width: 526
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7c355f49992eae0800000000000000
+      internalID: -1521484859047688269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_11
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 23
+        width: 492
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c990c3cb98efe09b0800000000000000
+      internalID: -5111868659496908388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 40
+        width: 485
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd876f1024fcfe060800000000000000
+      internalID: 6985029429482649819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_13
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 17
+        width: 466
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242b1ff6d71ae39c0800000000000000
+      internalID: -3945538663408881086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_14
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 308
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21d446a8b75df880800000000000000
+      internalID: -8575601664868429525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_15
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 202
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4409c2cb72e70ee20800000000000000
+      internalID: 3377838429653733444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_16
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 213
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf1fbfb041d93330800000000000000
+      internalID: 3691211445631918018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_17
+      rect:
+        serializedVersion: 2
+        x: 2052
+        y: 141
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74db889c969cd2770800000000000000
+      internalID: 8587741520655334727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiYuruyus_18
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 99
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29e1d011f5ebea00800000000000000
+      internalID: 786975383438354730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TilkiYuruyus_0: -2707858669864081084
+      TilkiYuruyus_1: -2831816760212924733
+      TilkiYuruyus_10: -1521484859047688269
+      TilkiYuruyus_11: -5111868659496908388
+      TilkiYuruyus_12: 6985029429482649819
+      TilkiYuruyus_13: -3945538663408881086
+      TilkiYuruyus_14: -8575601664868429525
+      TilkiYuruyus_15: 3377838429653733444
+      TilkiYuruyus_16: 3691211445631918018
+      TilkiYuruyus_17: 8587741520655334727
+      TilkiYuruyus_18: 786975383438354730
+      TilkiYuruyus_2: -2205148338496923106
+      TilkiYuruyus_3: -6352171779657041787
+      TilkiYuruyus_4: -8337117442989828488
+      TilkiYuruyus_5: 807479192060727661
+      TilkiYuruyus_6: 7810303579503118941
+      TilkiYuruyus_7: -3664371359550380374
+      TilkiYuruyus_8: -3914768222947884183
+      TilkiYuruyus_9: -7354899335758934906
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

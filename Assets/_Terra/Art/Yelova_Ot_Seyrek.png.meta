@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 2fbd942b75b311d4a8b0857feea62534
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1912938305390621800
+    second: Yelova_Ot_Seyrek_0
+  - first:
+      213: 7949345331817250536
+    second: Yelova_Ot_Seyrek_1
+  - first:
+      213: -7371370283982587
+    second: Yelova_Ot_Seyrek_2
+  - first:
+      213: -8532351352169157825
+    second: Yelova_Ot_Seyrek_3
+  - first:
+      213: -4312668518176353569
+    second: Yelova_Ot_Seyrek_4
+  - first:
+      213: -8878956464860870167
+    second: Yelova_Ot_Seyrek_5
+  - first:
+      213: 2471659694679165960
+    second: Yelova_Ot_Seyrek_6
+  - first:
+      213: 2809282383279147470
+    second: Yelova_Ot_Seyrek_7
+  - first:
+      213: -3127315291935619935
+    second: Yelova_Ot_Seyrek_8
+  - first:
+      213: 3426473120928155
+    second: Yelova_Ot_Seyrek_9
+  - first:
+      213: 5137785601596100075
+    second: Yelova_Ot_Seyrek_10
+  - first:
+      213: 8436198324832316285
+    second: Yelova_Ot_Seyrek_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.053}
+  spritePixelsToUnits: 440
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 4
+        width: 453
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864bb0ae04f1c8a10800000000000000
+      internalID: 1912938305390621800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 311
+        width: 165
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee70eb367fb15e60800000000000000
+      internalID: 7949345331817250536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_2
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 283
+        width: 60
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50127bc17cfc5eff0800000000000000
+      internalID: -7371370283982587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_3
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 194
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b222bc6aff69980800000000000000
+      internalID: -8532351352169157825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_4
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 176
+        width: 46
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2961c05d25624c0800000000000000
+      internalID: -4312668518176353569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_5
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 269
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e94fcf432c97c480800000000000000
+      internalID: -8878956464860870167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_6
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 273
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c800b95691d4220800000000000000
+      internalID: 2471659694679165960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_7
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 242
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9cd1181739cf620800000000000000
+      internalID: 2809282383279147470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_8
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 196
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4c78baf4b8994d0800000000000000
+      internalID: -3127315291935619935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_9
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 194
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b919431fb5c2c0000800000000000000
+      internalID: 3426473120928155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_10
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 182
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed804398c41d4740800000000000000
+      internalID: 5137785601596100075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yelova_Ot_Seyrek_11
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 180
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b2066fda5631570800000000000000
+      internalID: 8436198324832316285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Yelova_Ot_Seyrek_0: 1912938305390621800
+      Yelova_Ot_Seyrek_1: 7949345331817250536
+      Yelova_Ot_Seyrek_10: 5137785601596100075
+      Yelova_Ot_Seyrek_11: 8436198324832316285
+      Yelova_Ot_Seyrek_2: -7371370283982587
+      Yelova_Ot_Seyrek_3: -8532351352169157825
+      Yelova_Ot_Seyrek_4: -4312668518176353569
+      Yelova_Ot_Seyrek_5: -8878956464860870167
+      Yelova_Ot_Seyrek_6: 2471659694679165960
+      Yelova_Ot_Seyrek_7: 2809282383279147470
+      Yelova_Ot_Seyrek_8: -3127315291935619935
+      Yelova_Ot_Seyrek_9: 3426473120928155
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

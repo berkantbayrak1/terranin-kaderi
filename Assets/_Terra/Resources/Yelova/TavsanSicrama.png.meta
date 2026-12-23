@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: a31fbcf5238a75c4585c7f5b03530b70
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4460651167496646084
+    second: TavsanSicrama_0
+  - first:
+      213: -3752845577385469737
+    second: TavsanSicrama_1
+  - first:
+      213: 2802866470809507095
+    second: TavsanSicrama_2
+  - first:
+      213: -5900366333032233818
+    second: TavsanSicrama_3
+  - first:
+      213: 5836196207937855018
+    second: TavsanSicrama_4
+  - first:
+      213: 1717082714628806381
+    second: TavsanSicrama_5
+  - first:
+      213: 1427266696191583403
+    second: TavsanSicrama_6
+  - first:
+      213: -999906648220703797
+    second: TavsanSicrama_7
+  - first:
+      213: -1772088585604090574
+    second: TavsanSicrama_8
+  - first:
+      213: -650568341421515873
+    second: TavsanSicrama_9
+  - first:
+      213: -1860686726444034670
+    second: TavsanSicrama_10
+  - first:
+      213: 152448384017707720
+    second: TavsanSicrama_11
+  - first:
+      213: 3295515269854253315
+    second: TavsanSicrama_12
+  - first:
+      213: -5587361912128299986
+    second: TavsanSicrama_13
+  - first:
+      213: -3422733615336212675
+    second: TavsanSicrama_14
+  - first:
+      213: -5899386058150567940
+    second: TavsanSicrama_15
+  - first:
+      213: 5015798965783140779
+    second: TavsanSicrama_16
+  - first:
+      213: 3695385462914901370
+    second: TavsanSicrama_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TavsanSicrama_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 433
+        width: 590
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c325e6e85659812c0800000000000000
+      internalID: -4460651167496646084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_1
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 744
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d81b0fa4d63bebc0800000000000000
+      internalID: -3752845577385469737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_2
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 364
+        width: 491
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71514797438c5e620800000000000000
+      internalID: 2802866470809507095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_3
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 692
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a480f2e410bd1ea0800000000000000
+      internalID: -5900366333032233818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_4
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 169
+        width: 660
+        height: 626
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e1e9597855ef050800000000000000
+      internalID: 5836196207937855018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_5
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 731
+        width: 78
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6d967a1ad44d710800000000000000
+      internalID: 1717082714628806381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_6
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 663
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4ae3a8f7baec310800000000000000
+      internalID: 1427266696191583403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_7
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 591
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3e040833e9f12f0800000000000000
+      internalID: -999906648220703797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_8
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 540
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2353b8002d64867e0800000000000000
+      internalID: -1772088585604090574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_9
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 522
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b94735a87b8f6f0800000000000000
+      internalID: -650568341421515873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 644
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295d408d7438d26e0800000000000000
+      internalID: -1860686726444034670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_11
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 436
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c235ff5ffa9d1200800000000000000
+      internalID: 152448384017707720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_12
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 364
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301d9837da50cbd20800000000000000
+      internalID: 3295515269854253315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_13
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 315
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c9b0ca1f3b572b0800000000000000
+      internalID: -5587361912128299986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_14
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 29
+        width: 483
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37b81949e10080d0800000000000000
+      internalID: -3422733615336212675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_15
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 291
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff1b0be2ab212ea0800000000000000
+      internalID: -5899386058150567940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_16
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 98
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba99644a592bb9540800000000000000
+      internalID: 5015798965783140779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanSicrama_17
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 25
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a756f21ef75a84330800000000000000
+      internalID: 3695385462914901370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TavsanSicrama_0: -4460651167496646084
+      TavsanSicrama_1: -3752845577385469737
+      TavsanSicrama_10: -1860686726444034670
+      TavsanSicrama_11: 152448384017707720
+      TavsanSicrama_12: 3295515269854253315
+      TavsanSicrama_13: -5587361912128299986
+      TavsanSicrama_14: -3422733615336212675
+      TavsanSicrama_15: -5899386058150567940
+      TavsanSicrama_16: 5015798965783140779
+      TavsanSicrama_17: 3695385462914901370
+      TavsanSicrama_2: 2802866470809507095
+      TavsanSicrama_3: -5900366333032233818
+      TavsanSicrama_4: 5836196207937855018
+      TavsanSicrama_5: 1717082714628806381
+      TavsanSicrama_6: 1427266696191583403
+      TavsanSicrama_7: -999906648220703797
+      TavsanSicrama_8: -1772088585604090574
+      TavsanSicrama_9: -650568341421515873
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,68 @@
+{
+  "region": "Yelova Çayırı",
+  "rabbitMealsPerBirth": 2,
+  "foxMealsPerBirth": 2,
+  "rabbitFloor": 14,
+  "rabbitLimit": 24,
+  "grassRegrowthSeconds": 8,
+  "starvationSeconds": 5,
+  "foxStarvationSeconds": 24,
+  "foxHungerTimeScale": 4,
+  "title": "Çayırda Eksilen Yeşil",
+  "dialogue": "Ada: “Çayırda çok sayıda tavşan var, ama otlar iyice azalmış. Etrafta neredeyse hiç tilki görünmüyor. Bu değişimler birbiriyle bağlantılı olabilir.”",
+  "situation": "Tilkiler tavşanlarla, tavşanlar ise otlarla beslenir. Yelova’da tilkilerin azalmasıyla tavşanlar aşırı çoğaldı. Otlar, yeniden büyüyebileceklerinden daha hızlı tüketiliyor. Çayırdaki dengeyi yeniden kurmak için ne yapmalısın?",
+  "completion": "Yelova Olay 1 prototipi tamamlandı",
+  "initial": {
+    "grass": 8,
+    "rabbits": 16,
+    "foxes": 1
+  },
+  "choices": [
+    {
+      "label": "A — Çayıra yalnızca yeni otlar ek.",
+      "correct": false,
+      "immediate": {
+        "grass": 34,
+        "rabbits": 16,
+        "foxes": 1
+      },
+      "settled": {
+        "grass": 6,
+        "rabbits": 16,
+        "foxes": 1
+      },
+      "result": "Yeni otlar ektin, ancak otların azalmasına neden olan aşırı tüketimi durduramadın. Tavşanlar çok fazla olduğu için yeni otlar da kısa sürede tüketildi."
+    },
+    {
+      "label": "B — Birkaç kızıl tilkinin bölgeye yeniden yerleşmesini sağla.",
+      "correct": true,
+      "immediate": {
+        "grass": 8,
+        "rabbits": 16,
+        "foxes": 4
+      },
+      "settled": {
+        "grass": 34,
+        "rabbits": 7,
+        "foxes": 5
+      },
+      "result": "Tilkilerin geri dönmesiyle tavşanların üzerindeki avcı baskısı arttı. Tavşanların sayısı dengelenince otlar yeniden büyüme fırsatı buldu.",
+      "reflection": "Ada: “Otların azalmasının nedenini anlamak için yalnızca otlara bakmam yetmiyormuş. Çayırdaki canlılar birbirini etkiliyor.”"
+    },
+    {
+      "label": "C — Çayıra daha fazla tavşan getir.",
+      "correct": false,
+      "immediate": {
+        "grass": 8,
+        "rabbits": 24,
+        "foxes": 1
+      },
+      "settled": {
+        "grass": 2,
+        "rabbits": 24,
+        "foxes": 1
+      },
+      "result": "Yeni tavşanlar getirerek otlar üzerindeki tüketim baskısını artırdın. Zaten azalmış olan otlar, daha fazla tavşanı besleyemedi."
+    }
+  ]
+}

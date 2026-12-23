@@ -1,0 +1,2340 @@
+fileFormatVersion: 2
+guid: 616872f27fdbeb045a2ce7bcd8955c52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7299312496918242148
+    second: TavsanOtlanma_0
+  - first:
+      213: -6155079810545496185
+    second: TavsanOtlanma_1
+  - first:
+      213: -6138474164892529897
+    second: TavsanOtlanma_2
+  - first:
+      213: -8969338739773049950
+    second: TavsanOtlanma_3
+  - first:
+      213: 4275053233320633051
+    second: TavsanOtlanma_4
+  - first:
+      213: 9180031624720606681
+    second: TavsanOtlanma_5
+  - first:
+      213: 2030052279993176243
+    second: TavsanOtlanma_6
+  - first:
+      213: 5039081806220201777
+    second: TavsanOtlanma_7
+  - first:
+      213: 887053333301237915
+    second: TavsanOtlanma_8
+  - first:
+      213: 3898276096164893210
+    second: TavsanOtlanma_9
+  - first:
+      213: 6814220684111946218
+    second: TavsanOtlanma_10
+  - first:
+      213: -6761775161667536338
+    second: TavsanOtlanma_11
+  - first:
+      213: 7080947354712836499
+    second: TavsanOtlanma_12
+  - first:
+      213: 8196568085805944167
+    second: TavsanOtlanma_13
+  - first:
+      213: -5233878898572658669
+    second: TavsanOtlanma_14
+  - first:
+      213: 8354344683400778720
+    second: TavsanOtlanma_15
+  - first:
+      213: 3411706632679583531
+    second: TavsanOtlanma_16
+  - first:
+      213: -203617112731582704
+    second: TavsanOtlanma_17
+  - first:
+      213: -1940675573731804446
+    second: TavsanOtlanma_18
+  - first:
+      213: 2675062903912827869
+    second: TavsanOtlanma_19
+  - first:
+      213: -6847619848176513086
+    second: TavsanOtlanma_20
+  - first:
+      213: 8050268139863967502
+    second: TavsanOtlanma_21
+  - first:
+      213: -8085461389573215212
+    second: TavsanOtlanma_22
+  - first:
+      213: -3158195680580900097
+    second: TavsanOtlanma_23
+  - first:
+      213: 4013202791809826101
+    second: TavsanOtlanma_24
+  - first:
+      213: 6317408545019013722
+    second: TavsanOtlanma_25
+  - first:
+      213: 4113037590608620116
+    second: TavsanOtlanma_26
+  - first:
+      213: 8901440899770614425
+    second: TavsanOtlanma_27
+  - first:
+      213: 2668049356588646436
+    second: TavsanOtlanma_28
+  - first:
+      213: 1634475550613200194
+    second: TavsanOtlanma_29
+  - first:
+      213: 2796702867466923064
+    second: TavsanOtlanma_30
+  - first:
+      213: 8861814959302757407
+    second: TavsanOtlanma_31
+  - first:
+      213: -4469561565177395801
+    second: TavsanOtlanma_32
+  - first:
+      213: -618080757969905872
+    second: TavsanOtlanma_33
+  - first:
+      213: -6115988872713066444
+    second: TavsanOtlanma_34
+  - first:
+      213: 8434304088410504807
+    second: TavsanOtlanma_35
+  - first:
+      213: -7918258019831125371
+    second: TavsanOtlanma_36
+  - first:
+      213: -3758670321930596932
+    second: TavsanOtlanma_37
+  - first:
+      213: -7833216297201480951
+    second: TavsanOtlanma_38
+  - first:
+      213: 6926412870799098798
+    second: TavsanOtlanma_39
+  - first:
+      213: -3903515384823983401
+    second: TavsanOtlanma_40
+  - first:
+      213: 7611446810881055703
+    second: TavsanOtlanma_41
+  - first:
+      213: -6028703606182509388
+    second: TavsanOtlanma_42
+  - first:
+      213: 1839573038115920658
+    second: TavsanOtlanma_43
+  - first:
+      213: 6826845594039098612
+    second: TavsanOtlanma_44
+  - first:
+      213: -2058647595261668094
+    second: TavsanOtlanma_45
+  - first:
+      213: 1180348424760651078
+    second: TavsanOtlanma_46
+  - first:
+      213: -1464596406605942327
+    second: TavsanOtlanma_47
+  - first:
+      213: -2565224893068907769
+    second: TavsanOtlanma_48
+  - first:
+      213: -3758490941583689996
+    second: TavsanOtlanma_49
+  - first:
+      213: -1469343717724004182
+    second: TavsanOtlanma_50
+  - first:
+      213: -1835203549627182362
+    second: TavsanOtlanma_51
+  - first:
+      213: -7815254540632137413
+    second: TavsanOtlanma_52
+  - first:
+      213: 2617286542168141823
+    second: TavsanOtlanma_53
+  - first:
+      213: 5545846240390917505
+    second: TavsanOtlanma_54
+  - first:
+      213: 3569684031866715844
+    second: TavsanOtlanma_55
+  - first:
+      213: 2350064071808757050
+    second: TavsanOtlanma_56
+  - first:
+      213: 4490932573526344085
+    second: TavsanOtlanma_57
+  - first:
+      213: -13029780399334058
+    second: TavsanOtlanma_58
+  - first:
+      213: -1305271140872926899
+    second: TavsanOtlanma_59
+  - first:
+      213: 1450907333991787771
+    second: TavsanOtlanma_60
+  - first:
+      213: 1217229491287497592
+    second: TavsanOtlanma_61
+  - first:
+      213: -1367407253023419908
+    second: TavsanOtlanma_62
+  - first:
+      213: -807723815795056530
+    second: TavsanOtlanma_63
+  - first:
+      213: 8321029168353071230
+    second: TavsanOtlanma_64
+  - first:
+      213: -4050275876210311697
+    second: TavsanOtlanma_65
+  - first:
+      213: 1063598940133005567
+    second: TavsanOtlanma_66
+  - first:
+      213: -3035532412464888268
+    second: TavsanOtlanma_67
+  - first:
+      213: 307215766915281700
+    second: TavsanOtlanma_68
+  - first:
+      213: -5846191744133302468
+    second: TavsanOtlanma_69
+  - first:
+      213: 2763610986694375173
+    second: TavsanOtlanma_70
+  - first:
+      213: 717288320138543222
+    second: TavsanOtlanma_71
+  - first:
+      213: -8986496307697693445
+    second: TavsanOtlanma_72
+  - first:
+      213: 3248905635753271029
+    second: TavsanOtlanma_73
+  - first:
+      213: 8463942380501505868
+    second: TavsanOtlanma_74
+  - first:
+      213: 4305359820982967773
+    second: TavsanOtlanma_75
+  - first:
+      213: -3533713745686391973
+    second: TavsanOtlanma_76
+  - first:
+      213: -8940035222936549367
+    second: TavsanOtlanma_77
+  - first:
+      213: -3333426550821271683
+    second: TavsanOtlanma_78
+  - first:
+      213: 7357539494364561445
+    second: TavsanOtlanma_79
+  - first:
+      213: 3865148749863788629
+    second: TavsanOtlanma_80
+  - first:
+      213: -7751970271358610350
+    second: TavsanOtlanma_81
+  - first:
+      213: 4552393733255689334
+    second: TavsanOtlanma_82
+  - first:
+      213: -1979951705658171960
+    second: TavsanOtlanma_83
+  - first:
+      213: 9042321537615292481
+    second: TavsanOtlanma_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TavsanOtlanma_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 680
+        height: 738
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463a163ea0e5c4560800000000000000
+      internalID: 7299312496918242148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 969
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fc148f583c49aa0800000000000000
+      internalID: -6155079810545496185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_2
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 991
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b0ba22542cfcaa0800000000000000
+      internalID: -6138474164892529897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_3
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 760
+        width: 88
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a37da110f1868380800000000000000
+      internalID: -8969338739773049950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_4
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 914
+        width: 269
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd226f7f34a045b30800000000000000
+      internalID: 4275053233320633051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_5
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 920
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5e252ff16066f70800000000000000
+      internalID: 9180031624720606681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_6
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 912
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b017700bc13c2c10800000000000000
+      internalID: 2030052279993176243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_7
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 896
+        width: 70
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f83ed543a6ee540800000000000000
+      internalID: 5039081806220201777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_8
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 815
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b981f3c8e427f4c00800000000000000
+      internalID: 887053333301237915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_9
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 834
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a121e4c9475791630800000000000000
+      internalID: 3898276096164893210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_10
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 844
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1ac91eb99f09e50800000000000000
+      internalID: 6814220684111946218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_11
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 435
+        width: 678
+        height: 466
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a3fbdd0595922a0800000000000000
+      internalID: -6761775161667536338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_12
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 763
+        width: 41
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39986e64a14944260800000000000000
+      internalID: 7080947354712836499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_13
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 824
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d44cb2f3f00c170800000000000000
+      internalID: 8196568085805944167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_14
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 825
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318f92d3fd68d57b0800000000000000
+      internalID: -5233878898572658669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_15
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 824
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3d641f93890f370800000000000000
+      internalID: 8354344683400778720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_16
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 789
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fe5be3b11d85f20800000000000000
+      internalID: 3411706632679583531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_17
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 772
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f7175905b9c2df0800000000000000
+      internalID: -203617112731582704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_18
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 770
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea307b09d55115e0800000000000000
+      internalID: -1940675573731804446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_19
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 774
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb8c8bb98bbf1520800000000000000
+      internalID: 2675062903912827869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_20
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 767
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf4680470e58f0a0800000000000000
+      internalID: -6847619848176513086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_21
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 780
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e078c37983c48bf60800000000000000
+      internalID: 8050268139863967502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_22
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 792
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c2a5d64bbaacf80800000000000000
+      internalID: -8085461389573215212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_23
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 736
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa6dc7e2c5db24d0800000000000000
+      internalID: -3158195680580900097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_24
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 720
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d3e612da2c1b730800000000000000
+      internalID: 4013202791809826101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_25
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 720
+        width: 66
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a20e2c991fba750800000000000000
+      internalID: 6317408545019013722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_26
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 522
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a2e0895e1741930800000000000000
+      internalID: 4113037590608620116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_27
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 525
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99206f32655488b70800000000000000
+      internalID: 8901440899770614425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_28
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 543
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4200daef0c0d60520800000000000000
+      internalID: 2668049356588646436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_29
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 553
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d5c5c7ad2dea610800000000000000
+      internalID: 1634475550613200194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_30
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 531
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83caeadb072efc620800000000000000
+      internalID: 2796702867466923064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_31
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 517
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ccb7ae0cd7bfa70800000000000000
+      internalID: 8861814959302757407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_32
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 520
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5ccddef6de8f1c0800000000000000
+      internalID: -4469561565177395801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_33
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 489
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03713ba43d22c67f0800000000000000
+      internalID: -618080757969905872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_34
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 485
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43822bf2684af1ba0800000000000000
+      internalID: -6115988872713066444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_35
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 487
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e355da1eaac0570800000000000000
+      internalID: 8434304088410504807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_36
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 487
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ae310a842bc1290800000000000000
+      internalID: -7918258019831125371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_37
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 491
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd0689a14586dbc0800000000000000
+      internalID: -3758670321930596932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_38
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 483
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b4184a743da4390800000000000000
+      internalID: -7833216297201480951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_39
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 479
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea38cabeecf8f1060800000000000000
+      internalID: 6926412870799098798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_40
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 471
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d25b40707de3d9c0800000000000000
+      internalID: -3903515384823983401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_41
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 462
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db585d1c8a41a960800000000000000
+      internalID: 7611446810881055703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_42
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 468
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b40069f20eb55ca0800000000000000
+      internalID: -6028703606182509388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_43
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 469
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b19438ee9778910800000000000000
+      internalID: 1839573038115920658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_44
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 35
+        width: 551
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc1429c5e3ddbe50800000000000000
+      internalID: 6826845594039098612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_45
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 451
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20557b65be63e63e0800000000000000
+      internalID: -2058647595261668094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_46
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 454
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64dec0973a0716010800000000000000
+      internalID: 1180348424760651078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_47
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 446
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c170f4f355bcabe0800000000000000
+      internalID: -1464596406605942327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_48
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 431
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b63a70d8d766cd0800000000000000
+      internalID: -2565224893068907769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_49
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 423
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f67167e66827dbc0800000000000000
+      internalID: -3758490941583689996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_50
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 387
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0eb147ca7db9be0800000000000000
+      internalID: -1469343717724004182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_51
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 407
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e29fed481c0886e0800000000000000
+      internalID: -1835203549627182362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_52
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 389
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31ec5cf663aa8390800000000000000
+      internalID: -7815254540632137413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_53
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 401
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffa75d3e38725420800000000000000
+      internalID: 2617286542168141823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_54
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 383
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18daf61c5cdc6fc40800000000000000
+      internalID: 5545846240390917505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_55
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 402
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cebcc7c6b01a8130800000000000000
+      internalID: 3569684031866715844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_56
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 405
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3da19772da1d9020800000000000000
+      internalID: 2350064071808757050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_57
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 359
+        width: 68
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591c443b16ff25e30800000000000000
+      internalID: 4490932573526344085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_58
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 373
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ddbc7db75b1dff0800000000000000
+      internalID: -13029780399334058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_59
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 365
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4943b020deb2ede0800000000000000
+      internalID: -1305271140872926899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_60
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 347
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfce6947888a22410800000000000000
+      internalID: 1450907333991787771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_61
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 321
+        width: 53
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b125ee5c774e010800000000000000
+      internalID: 1217229491287497592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_62
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 367
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf11f34295ef50de0800000000000000
+      internalID: -1367407253023419908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_63
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 47
+        width: 562
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60a9e218736ac4f0800000000000000
+      internalID: -807723815795056530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_64
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 245
+        width: 88
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70595121fb3a7370800000000000000
+      internalID: 8321029168353071230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_65
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 357
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed7624cc878ac7c0800000000000000
+      internalID: -4050275876210311697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_66
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 331
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff81c12d999a2ce00800000000000000
+      internalID: 1063598940133005567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_67
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 337
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43688d29a5f9fd5d0800000000000000
+      internalID: -3035532412464888268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_68
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 339
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4237260cc13734400800000000000000
+      internalID: 307215766915281700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_69
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 327
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37fc1a45972edea0800000000000000
+      internalID: -5846191744133302468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_70
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 311
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507f847dc815a5620800000000000000
+      internalID: 2763610986694375173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_71
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 230
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67005634de154f900800000000000000
+      internalID: 717288320138543222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_72
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 223
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcc15c783d894380800000000000000
+      internalID: -8986496307697693445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_73
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 210
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe96d7567e661d20800000000000000
+      internalID: 3248905635753271029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_74
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 237
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c479a2d40c6f57570800000000000000
+      internalID: 8463942380501505868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_75
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 203
+        width: 96
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddddde742f5bfbb30800000000000000
+      internalID: 4305359820982967773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_76
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 81
+        width: 28
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53927a121ab5fec0800000000000000
+      internalID: -3533713745686391973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_77
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 153
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9080361c45d9ee380800000000000000
+      internalID: -8940035222936549367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_78
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 115
+        width: 78
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d774179963a4db1d0800000000000000
+      internalID: -3333426550821271683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_79
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 117
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520c18e203b3b1660800000000000000
+      internalID: 7357539494364561445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_80
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 111
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5502daf3f44c3a530800000000000000
+      internalID: 3865148749863788629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_81
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 113
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25418422c187b6490800000000000000
+      internalID: -7751970271358610350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_82
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 65
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6747b641bf95d2f30800000000000000
+      internalID: 4552393733255689334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_83
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 25
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdd0d7f96cc584e0800000000000000
+      internalID: -1979951705658171960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TavsanOtlanma_84
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 23
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1486c6ab787cc7d70800000000000000
+      internalID: 9042321537615292481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TavsanOtlanma_0: 7299312496918242148
+      TavsanOtlanma_1: -6155079810545496185
+      TavsanOtlanma_10: 6814220684111946218
+      TavsanOtlanma_11: -6761775161667536338
+      TavsanOtlanma_12: 7080947354712836499
+      TavsanOtlanma_13: 8196568085805944167
+      TavsanOtlanma_14: -5233878898572658669
+      TavsanOtlanma_15: 8354344683400778720
+      TavsanOtlanma_16: 3411706632679583531
+      TavsanOtlanma_17: -203617112731582704
+      TavsanOtlanma_18: -1940675573731804446
+      TavsanOtlanma_19: 2675062903912827869
+      TavsanOtlanma_2: -6138474164892529897
+      TavsanOtlanma_20: -6847619848176513086
+      TavsanOtlanma_21: 8050268139863967502
+      TavsanOtlanma_22: -8085461389573215212
+      TavsanOtlanma_23: -3158195680580900097
+      TavsanOtlanma_24: 4013202791809826101
+      TavsanOtlanma_25: 6317408545019013722
+      TavsanOtlanma_26: 4113037590608620116
+      TavsanOtlanma_27: 8901440899770614425
+      TavsanOtlanma_28: 2668049356588646436
+      TavsanOtlanma_29: 1634475550613200194
+      TavsanOtlanma_3: -8969338739773049950
+      TavsanOtlanma_30: 2796702867466923064
+      TavsanOtlanma_31: 8861814959302757407
+      TavsanOtlanma_32: -4469561565177395801
+      TavsanOtlanma_33: -618080757969905872
+      TavsanOtlanma_34: -6115988872713066444
+      TavsanOtlanma_35: 8434304088410504807
+      TavsanOtlanma_36: -7918258019831125371
+      TavsanOtlanma_37: -3758670321930596932
+      TavsanOtlanma_38: -7833216297201480951
+      TavsanOtlanma_39: 6926412870799098798
+      TavsanOtlanma_4: 4275053233320633051
+      TavsanOtlanma_40: -3903515384823983401
+      TavsanOtlanma_41: 7611446810881055703
+      TavsanOtlanma_42: -6028703606182509388
+      TavsanOtlanma_43: 1839573038115920658
+      TavsanOtlanma_44: 6826845594039098612
+      TavsanOtlanma_45: -2058647595261668094
+      TavsanOtlanma_46: 1180348424760651078
+      TavsanOtlanma_47: -1464596406605942327
+      TavsanOtlanma_48: -2565224893068907769
+      TavsanOtlanma_49: -3758490941583689996
+      TavsanOtlanma_5: 9180031624720606681
+      TavsanOtlanma_50: -1469343717724004182
+      TavsanOtlanma_51: -1835203549627182362
+      TavsanOtlanma_52: -7815254540632137413
+      TavsanOtlanma_53: 2617286542168141823
+      TavsanOtlanma_54: 5545846240390917505
+      TavsanOtlanma_55: 3569684031866715844
+      TavsanOtlanma_56: 2350064071808757050
+      TavsanOtlanma_57: 4490932573526344085
+      TavsanOtlanma_58: -13029780399334058
+      TavsanOtlanma_59: -1305271140872926899
+      TavsanOtlanma_6: 2030052279993176243
+      TavsanOtlanma_60: 1450907333991787771
+      TavsanOtlanma_61: 1217229491287497592
+      TavsanOtlanma_62: -1367407253023419908
+      TavsanOtlanma_63: -807723815795056530
+      TavsanOtlanma_64: 8321029168353071230
+      TavsanOtlanma_65: -4050275876210311697
+      TavsanOtlanma_66: 1063598940133005567
+      TavsanOtlanma_67: -3035532412464888268
+      TavsanOtlanma_68: 307215766915281700
+      TavsanOtlanma_69: -5846191744133302468
+      TavsanOtlanma_7: 5039081806220201777
+      TavsanOtlanma_70: 2763610986694375173
+      TavsanOtlanma_71: 717288320138543222
+      TavsanOtlanma_72: -8986496307697693445
+      TavsanOtlanma_73: 3248905635753271029
+      TavsanOtlanma_74: 8463942380501505868
+      TavsanOtlanma_75: 4305359820982967773
+      TavsanOtlanma_76: -3533713745686391973
+      TavsanOtlanma_77: -8940035222936549367
+      TavsanOtlanma_78: -3333426550821271683
+      TavsanOtlanma_79: 7357539494364561445
+      TavsanOtlanma_8: 887053333301237915
+      TavsanOtlanma_80: 3865148749863788629
+      TavsanOtlanma_81: -7751970271358610350
+      TavsanOtlanma_82: 4552393733255689334
+      TavsanOtlanma_83: -1979951705658171960
+      TavsanOtlanma_84: 9042321537615292481
+      TavsanOtlanma_9: 3898276096164893210
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

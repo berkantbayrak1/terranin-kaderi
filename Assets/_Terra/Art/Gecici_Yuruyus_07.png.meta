@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: d24dc182945cabf4b8c8ef06cae5861f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6645792773816269704
+    second: Gecici_Yuruyus_07_0
+  - first:
+      213: 9175271744730714631
+    second: Gecici_Yuruyus_07_1
+  - first:
+      213: 2405157264601070714
+    second: Gecici_Yuruyus_07_2
+  - first:
+      213: 2999404699595388301
+    second: Gecici_Yuruyus_07_3
+  - first:
+      213: -1076819221381268848
+    second: Gecici_Yuruyus_07_4
+  - first:
+      213: -2943092457808546406
+    second: Gecici_Yuruyus_07_5
+  - first:
+      213: -2496674648045176833
+    second: Gecici_Yuruyus_07_6
+  - first:
+      213: -6058663213067891605
+    second: Gecici_Yuruyus_07_7
+  - first:
+      213: -986784470592239562
+    second: Gecici_Yuruyus_07_8
+  - first:
+      213: 2981956612666157332
+    second: Gecici_Yuruyus_07_9
+  - first:
+      213: 7924942178292837225
+    second: Gecici_Yuruyus_07_10
+  - first:
+      213: 198708610162134894
+    second: Gecici_Yuruyus_07_11
+  - first:
+      213: 6435637232535598818
+    second: Gecici_Yuruyus_07_12
+  - first:
+      213: -7562073098699482399
+    second: Gecici_Yuruyus_07_13
+  - first:
+      213: 5478055175399559872
+    second: Gecici_Yuruyus_07_14
+  - first:
+      213: -707574652318106079
+    second: Gecici_Yuruyus_07_15
+  - first:
+      213: -8808061677024638705
+    second: Gecici_Yuruyus_07_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.07}
+  spritePixelsToUnits: 130.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 326
+        height: 429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874c2d1eea665c3a0800000000000000
+      internalID: -6645792773816269704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 405
+        width: 78
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7025a560a0d155f70800000000000000
+      internalID: 9175271744730714631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_2
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 286
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c3f710ac5d06120800000000000000
+      internalID: 2405157264601070714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_3
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 355
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d853509cea600a920800000000000000
+      internalID: 2999404699595388301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 337
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ab1469f9e5e01f0800000000000000
+      internalID: -1076819221381268848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 327
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95b037b0090827d0800000000000000
+      internalID: -2943092457808546406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 183
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff73b83b2a70a5dd0800000000000000
+      internalID: -2496674648045176833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_7
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 199
+        width: 81
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c8c5b68ed4beba0800000000000000
+      internalID: -6058663213067891605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_8
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 287
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6384a7090cc3e42f0800000000000000
+      internalID: -986784470592239562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 97
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419e7997db9026920800000000000000
+      internalID: 2981956612666157332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_10
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 101
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ba7aa4cec0bfd60800000000000000
+      internalID: 7924942178292837225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_11
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 73
+        width: 48
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f868a9d64f1c200800000000000000
+      internalID: 198708610162134894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_12
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 64
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6ff8c27f9ff4950800000000000000
+      internalID: 6435637232535598818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_13
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 44
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eada72159e1e0790800000000000000
+      internalID: -7562073098699482399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_14
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 18
+        width: 18
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c25ea57826f50c40800000000000000
+      internalID: 5478055175399559872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_15
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 62
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e32844a903e26f0800000000000000
+      internalID: -707574652318106079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gecici_Yuruyus_07_16
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 18
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f090735629a73c580800000000000000
+      internalID: -8808061677024638705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gecici_Yuruyus_07_0: -6645792773816269704
+      Gecici_Yuruyus_07_1: 9175271744730714631
+      Gecici_Yuruyus_07_10: 7924942178292837225
+      Gecici_Yuruyus_07_11: 198708610162134894
+      Gecici_Yuruyus_07_12: 6435637232535598818
+      Gecici_Yuruyus_07_13: -7562073098699482399
+      Gecici_Yuruyus_07_14: 5478055175399559872
+      Gecici_Yuruyus_07_15: -707574652318106079
+      Gecici_Yuruyus_07_16: -8808061677024638705
+      Gecici_Yuruyus_07_2: 2405157264601070714
+      Gecici_Yuruyus_07_3: 2999404699595388301
+      Gecici_Yuruyus_07_4: -1076819221381268848
+      Gecici_Yuruyus_07_5: -2943092457808546406
+      Gecici_Yuruyus_07_6: -2496674648045176833
+      Gecici_Yuruyus_07_7: -6058663213067891605
+      Gecici_Yuruyus_07_8: -986784470592239562
+      Gecici_Yuruyus_07_9: 2981956612666157332
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

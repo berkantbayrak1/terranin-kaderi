@@ -1,0 +1,1950 @@
+fileFormatVersion: 2
+guid: 74a2224559eb4ee458c0451808bd8c42
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4605591261035525325
+    second: TilkiBeslenme_0
+  - first:
+      213: 3960352726902554573
+    second: TilkiBeslenme_1
+  - first:
+      213: -4779171401907771759
+    second: TilkiBeslenme_2
+  - first:
+      213: -8996625439446674647
+    second: TilkiBeslenme_3
+  - first:
+      213: -2801335152717805910
+    second: TilkiBeslenme_4
+  - first:
+      213: -5671906554509886772
+    second: TilkiBeslenme_5
+  - first:
+      213: -2888023083120710299
+    second: TilkiBeslenme_6
+  - first:
+      213: 3928319536086213536
+    second: TilkiBeslenme_7
+  - first:
+      213: -5672069565475292697
+    second: TilkiBeslenme_8
+  - first:
+      213: 7511727375754769366
+    second: TilkiBeslenme_9
+  - first:
+      213: -1787224826295979538
+    second: TilkiBeslenme_10
+  - first:
+      213: -7560772700564364579
+    second: TilkiBeslenme_11
+  - first:
+      213: -6470397411563200659
+    second: TilkiBeslenme_12
+  - first:
+      213: 938798217650680762
+    second: TilkiBeslenme_13
+  - first:
+      213: -468566190960632776
+    second: TilkiBeslenme_14
+  - first:
+      213: -3364682222546309287
+    second: TilkiBeslenme_15
+  - first:
+      213: -5883577115556644304
+    second: TilkiBeslenme_16
+  - first:
+      213: 5243032844252014370
+    second: TilkiBeslenme_17
+  - first:
+      213: -5064590531150019697
+    second: TilkiBeslenme_18
+  - first:
+      213: -1733765688396075857
+    second: TilkiBeslenme_19
+  - first:
+      213: 7360839513832160496
+    second: TilkiBeslenme_20
+  - first:
+      213: 8056823497024794683
+    second: TilkiBeslenme_21
+  - first:
+      213: -1088991021587031116
+    second: TilkiBeslenme_22
+  - first:
+      213: 1337773077993746074
+    second: TilkiBeslenme_23
+  - first:
+      213: 1099476950331238964
+    second: TilkiBeslenme_24
+  - first:
+      213: -406483889361666348
+    second: TilkiBeslenme_25
+  - first:
+      213: -2865681595812699514
+    second: TilkiBeslenme_26
+  - first:
+      213: -9213854006887172756
+    second: TilkiBeslenme_27
+  - first:
+      213: -4195900123035270688
+    second: TilkiBeslenme_28
+  - first:
+      213: 4453934138797695319
+    second: TilkiBeslenme_29
+  - first:
+      213: -382339628459679709
+    second: TilkiBeslenme_30
+  - first:
+      213: -7731511977847869181
+    second: TilkiBeslenme_31
+  - first:
+      213: -8697495865365224890
+    second: TilkiBeslenme_32
+  - first:
+      213: 6567408925688279283
+    second: TilkiBeslenme_33
+  - first:
+      213: 5213763281884103442
+    second: TilkiBeslenme_34
+  - first:
+      213: 3326283233058679966
+    second: TilkiBeslenme_35
+  - first:
+      213: -6072384350643657903
+    second: TilkiBeslenme_36
+  - first:
+      213: 4312873599838614752
+    second: TilkiBeslenme_37
+  - first:
+      213: -5416531418447077745
+    second: TilkiBeslenme_38
+  - first:
+      213: 1411633025054625227
+    second: TilkiBeslenme_39
+  - first:
+      213: -4792979158659235395
+    second: TilkiBeslenme_40
+  - first:
+      213: 858032739575086715
+    second: TilkiBeslenme_41
+  - first:
+      213: -7944732124036604071
+    second: TilkiBeslenme_42
+  - first:
+      213: 2239105027391304964
+    second: TilkiBeslenme_43
+  - first:
+      213: 9006162246990479112
+    second: TilkiBeslenme_44
+  - first:
+      213: -5859315445998673609
+    second: TilkiBeslenme_45
+  - first:
+      213: 1921483054140141565
+    second: TilkiBeslenme_46
+  - first:
+      213: 4278296153039057321
+    second: TilkiBeslenme_47
+  - first:
+      213: 732468468460614559
+    second: TilkiBeslenme_48
+  - first:
+      213: -7444991028564270855
+    second: TilkiBeslenme_49
+  - first:
+      213: 2463712130085835781
+    second: TilkiBeslenme_50
+  - first:
+      213: -5206158760396783910
+    second: TilkiBeslenme_51
+  - first:
+      213: -2424760593130850349
+    second: TilkiBeslenme_52
+  - first:
+      213: -5651908321177135153
+    second: TilkiBeslenme_53
+  - first:
+      213: -5217942124657703540
+    second: TilkiBeslenme_54
+  - first:
+      213: -1363812601648402625
+    second: TilkiBeslenme_55
+  - first:
+      213: -3757511011707208280
+    second: TilkiBeslenme_56
+  - first:
+      213: -4228589555861954552
+    second: TilkiBeslenme_57
+  - first:
+      213: -6880172750018890474
+    second: TilkiBeslenme_58
+  - first:
+      213: 507994745537998833
+    second: TilkiBeslenme_59
+  - first:
+      213: -6748974903863503003
+    second: TilkiBeslenme_60
+  - first:
+      213: -3024672471789976350
+    second: TilkiBeslenme_61
+  - first:
+      213: 1198712202230711194
+    second: TilkiBeslenme_62
+  - first:
+      213: -2165934401471694188
+    second: TilkiBeslenme_63
+  - first:
+      213: -936921792772523578
+    second: TilkiBeslenme_64
+  - first:
+      213: -8553266146877901325
+    second: TilkiBeslenme_65
+  - first:
+      213: -8198177700475422301
+    second: TilkiBeslenme_66
+  - first:
+      213: 3059557387560625292
+    second: TilkiBeslenme_67
+  - first:
+      213: -2468504004024056920
+    second: TilkiBeslenme_68
+  - first:
+      213: -6442614021534316258
+    second: TilkiBeslenme_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TilkiBeslenme_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 310
+        width: 745
+        height: 620
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc47aa6b9d85aef30800000000000000
+      internalID: 4605591261035525325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 867
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfb64082dff5f630800000000000000
+      internalID: 3960352726902554573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_2
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 360
+        width: 805
+        height: 566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196e49c5ee8fcadb0800000000000000
+      internalID: -4779171401907771759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_3
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 901
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923d98834d0952380800000000000000
+      internalID: -8996625439446674647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_4
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 873
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6c07d4588af19d0800000000000000
+      internalID: -2801335152717805910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_5
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 880
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca7a3b2a075941b0800000000000000
+      internalID: -5671906554509886772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_6
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 887
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d267bae4eabe7d0800000000000000
+      internalID: -2888023083120710299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_7
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 869
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a365a01ec1348630800000000000000
+      internalID: 3928319536086213536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_8
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 862
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e97a8838c2c841b0800000000000000
+      internalID: -5672069565475292697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_9
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 861
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3b079df340f3860800000000000000
+      internalID: 7511727375754769366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_10
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 869
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee17ed65d708237e0800000000000000
+      internalID: -1787224826295979538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_11
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 851
+        width: 12
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2e36b994db21790800000000000000
+      internalID: -7560772700564364579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_12
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 862
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f1b28f5d78436a0800000000000000
+      internalID: -6470397411563200659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_13
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 744
+        width: 52
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3b6d64108470d00800000000000000
+      internalID: 938798217650680762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_14
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 839
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c980a28815f79f0800000000000000
+      internalID: -468566190960632776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_15
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 728
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f2e0f685f3e41d0800000000000000
+      internalID: -3364682222546309287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_16
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 728
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03af0a239c5595ea0800000000000000
+      internalID: -5883577115556644304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_17
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 738
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227e853d79ef2c840800000000000000
+      internalID: 5243032844252014370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_18
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 706
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f830ff9ceb5f6b9b0800000000000000
+      internalID: -5064590531150019697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_19
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 716
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac2463da4d60f7e0800000000000000
+      internalID: -1733765688396075857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_20
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 716
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcff96d984f62660800000000000000
+      internalID: 7360839513832160496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_21
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 704
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30fe2e98469fcf60800000000000000
+      internalID: 8056823497024794683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_22
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 584
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb17b28f6023e0f0800000000000000
+      internalID: -1088991021587031116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_23
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 616
+        width: 82
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ee5efc689b09210800000000000000
+      internalID: 1337773077993746074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_24
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 664
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a29370670224f00800000000000000
+      internalID: 1099476950331238964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_25
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 582
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4debda76e01eb5af0800000000000000
+      internalID: -406483889361666348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_26
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 564
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682a53a85cd0b38d0800000000000000
+      internalID: -2865681595812699514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_27
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 504
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c653e2b0990d12080800000000000000
+      internalID: -9213854006887172756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_28
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 536
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e10775a11b25c5c0800000000000000
+      internalID: -4195900123035270688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_29
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 518
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751a504508d8fcd30800000000000000
+      internalID: 4453934138797695319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_30
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 482
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3202b163228a1baf0800000000000000
+      internalID: -382339628459679709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_31
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 472
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30133b7c1d624b490800000000000000
+      internalID: -7731511977847869181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_32
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 478
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6422a7d77994c4780800000000000000
+      internalID: -8697495865365224890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_33
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 25
+        width: 685
+        height: 452
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0316e4f9f142b50800000000000000
+      internalID: 6567408925688279283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_34
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 466
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2134da7c4120b5840800000000000000
+      internalID: 5213763281884103442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_35
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 410
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cecc02af4592e20800000000000000
+      internalID: 3326283233058679966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_36
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 435
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1536e302b9e8abba0800000000000000
+      internalID: -6072384350643657903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_37
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 378
+        width: 73
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e47a8f30b76adb30800000000000000
+      internalID: 4312873599838614752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_38
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 416
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e18b87f5d94d4b0800000000000000
+      internalID: -5416531418447077745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_39
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 418
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd4793d1c0279310800000000000000
+      internalID: 1411633025054625227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_40
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 418
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1044879daeb7db0800000000000000
+      internalID: -4792979158659235395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_41
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 360
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e37080b3858eb00800000000000000
+      internalID: 858032739575086715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_42
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 363
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fd927e934aeb190800000000000000
+      internalID: -7944732124036604071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_43
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 368
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405337cb826e21f10800000000000000
+      internalID: 2239105027391304964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_44
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 368
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fb661d8d05cfc70800000000000000
+      internalID: 9006162246990479112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_45
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 354
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7312a4655a78faea0800000000000000
+      internalID: -5859315445998673609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 694
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffa4f348aa7aaa10800000000000000
+      internalID: 1921483054140141565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_47
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 306
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a130dd0faf8f5b30800000000000000
+      internalID: 4278296153039057321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_48
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 211
+        width: 43
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93f4c7f0304a2a00800000000000000
+      internalID: 732468468460614559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_49
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 251
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0e472da141ea890800000000000000
+      internalID: -7444991028564270855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_50
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 241
+        width: 27
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5045696012dd03220800000000000000
+      internalID: 2463712130085835781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_51
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 207
+        width: 52
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adef24ad03200c7b0800000000000000
+      internalID: -5206158760396783910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_52
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 267
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7f1156615895ed0800000000000000
+      internalID: -2424760593130850349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_53
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 237
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc79925b3536091b0800000000000000
+      internalID: -5651908321177135153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_54
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 263
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c850b3198452697b0800000000000000
+      internalID: -5217942124657703540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_55
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 243
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fab822aa3c21de0800000000000000
+      internalID: -1363812601648402625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_56
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 253
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adb29b94a3aadbc0800000000000000
+      internalID: -3757511011707208280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_57
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 243
+        width: 45
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800ebe5f3380155c0800000000000000
+      internalID: -4228589555861954552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_58
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 277
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6153dc92657b480a0800000000000000
+      internalID: -6880172750018890474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_59
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 231
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffae839782cc0700800000000000000
+      internalID: 507994745537998833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_60
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 234
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56790312513d652a0800000000000000
+      internalID: -6748974903863503003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_61
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 207
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e44e0d89643606d0800000000000000
+      internalID: -3024672471789976350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_62
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 218
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9343e9956ea2a010800000000000000
+      internalID: 1198712202230711194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_63
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 213
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a3b71332e01f1e0800000000000000
+      internalID: -2165934401471694188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_64
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 95
+        width: 82
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9b87fe7926ff2f0800000000000000
+      internalID: -936921792772523578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_65
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 79
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5f7fda1c1bc4980800000000000000
+      internalID: -8553266146877901325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_66
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 111
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a932a531d83a3e80800000000000000
+      internalID: -8198177700475422301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_67
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 67
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c842977db3bb57a20800000000000000
+      internalID: 3059557387560625292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_68
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 54
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a34481efac1ebdd0800000000000000
+      internalID: -2468504004024056920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilkiBeslenme_69
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 20
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e190f7d8eac3796a0800000000000000
+      internalID: -6442614021534316258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TilkiBeslenme_0: 4605591261035525325
+      TilkiBeslenme_1: 3960352726902554573
+      TilkiBeslenme_10: -1787224826295979538
+      TilkiBeslenme_11: -7560772700564364579
+      TilkiBeslenme_12: -6470397411563200659
+      TilkiBeslenme_13: 938798217650680762
+      TilkiBeslenme_14: -468566190960632776
+      TilkiBeslenme_15: -3364682222546309287
+      TilkiBeslenme_16: -5883577115556644304
+      TilkiBeslenme_17: 5243032844252014370
+      TilkiBeslenme_18: -5064590531150019697
+      TilkiBeslenme_19: -1733765688396075857
+      TilkiBeslenme_2: -4779171401907771759
+      TilkiBeslenme_20: 7360839513832160496
+      TilkiBeslenme_21: 8056823497024794683
+      TilkiBeslenme_22: -1088991021587031116
+      TilkiBeslenme_23: 1337773077993746074
+      TilkiBeslenme_24: 1099476950331238964
+      TilkiBeslenme_25: -406483889361666348
+      TilkiBeslenme_26: -2865681595812699514
+      TilkiBeslenme_27: -9213854006887172756
+      TilkiBeslenme_28: -4195900123035270688
+      TilkiBeslenme_29: 4453934138797695319
+      TilkiBeslenme_3: -8996625439446674647
+      TilkiBeslenme_30: -382339628459679709
+      TilkiBeslenme_31: -7731511977847869181
+      TilkiBeslenme_32: -8697495865365224890
+      TilkiBeslenme_33: 6567408925688279283
+      TilkiBeslenme_34: 5213763281884103442
+      TilkiBeslenme_35: 3326283233058679966
+      TilkiBeslenme_36: -6072384350643657903
+      TilkiBeslenme_37: 4312873599838614752
+      TilkiBeslenme_38: -5416531418447077745
+      TilkiBeslenme_39: 1411633025054625227
+      TilkiBeslenme_4: -2801335152717805910
+      TilkiBeslenme_40: -4792979158659235395
+      TilkiBeslenme_41: 858032739575086715
+      TilkiBeslenme_42: -7944732124036604071
+      TilkiBeslenme_43: 2239105027391304964
+      TilkiBeslenme_44: 9006162246990479112
+      TilkiBeslenme_45: -5859315445998673609
+      TilkiBeslenme_46: 1921483054140141565
+      TilkiBeslenme_47: 4278296153039057321
+      TilkiBeslenme_48: 732468468460614559
+      TilkiBeslenme_49: -7444991028564270855
+      TilkiBeslenme_5: -5671906554509886772
+      TilkiBeslenme_50: 2463712130085835781
+      TilkiBeslenme_51: -5206158760396783910
+      TilkiBeslenme_52: -2424760593130850349
+      TilkiBeslenme_53: -5651908321177135153
+      TilkiBeslenme_54: -5217942124657703540
+      TilkiBeslenme_55: -1363812601648402625
+      TilkiBeslenme_56: -3757511011707208280
+      TilkiBeslenme_57: -4228589555861954552
+      TilkiBeslenme_58: -6880172750018890474
+      TilkiBeslenme_59: 507994745537998833
+      TilkiBeslenme_6: -2888023083120710299
+      TilkiBeslenme_60: -6748974903863503003
+      TilkiBeslenme_61: -3024672471789976350
+      TilkiBeslenme_62: 1198712202230711194
+      TilkiBeslenme_63: -2165934401471694188
+      TilkiBeslenme_64: -936921792772523578
+      TilkiBeslenme_65: -8553266146877901325
+      TilkiBeslenme_66: -8198177700475422301
+      TilkiBeslenme_67: 3059557387560625292
+      TilkiBeslenme_68: -2468504004024056920
+      TilkiBeslenme_69: -6442614021534316258
+      TilkiBeslenme_7: 3928319536086213536
+      TilkiBeslenme_8: -5672069565475292697
+      TilkiBeslenme_9: 7511727375754769366
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
