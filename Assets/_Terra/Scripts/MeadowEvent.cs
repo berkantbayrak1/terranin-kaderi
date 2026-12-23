@@ -9,7 +9,8 @@ namespace Terra
         public string title;
         public string dialogue;
         public string situation;
-        public string completion;
+        public string completion, intro, lesson;
+        public PondChallenge challenge;
         public Population initial;
         public Intervention[] choices;
         public int rabbitMealsPerBirth;
@@ -38,7 +39,18 @@ namespace Terra
         public Population immediate;
         public Population settled;
         public string result;
-        public string reflection;
+        public string reflection, hint;
+    }
+
+    [Serializable]
+    public sealed class PondChallenge
+    {
+        public string title, prompt, criteria;
+        public string[] reasons, explanations;
+        public int correctReason;
+
+        public bool Solved(int insects, int grass, int reason) =>
+            insects == 1 && grass == -1 && reason == correctReason;
     }
 
     public enum Stage { Title, Explore, Observe, Transition, Result, Lost, Complete }

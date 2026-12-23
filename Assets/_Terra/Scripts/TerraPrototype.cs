@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 
 namespace Terra
 {
-    public sealed class TerraPrototype : MonoBehaviour
+    public sealed partial class TerraPrototype : MonoBehaviour
     {
         [SerializeField, Min(1)] private int startingLives = 3;
         [SerializeField] private TextAsset firstEvent;
@@ -57,22 +57,29 @@ namespace Terra
                 Highlight(1, run.Population.rabbits - before.rabbits);
                 Highlight(2, run.Population.foxes - before.foxes);
             }
-            if (run.Stage != Stage.Explore)
-                return;
-
             Keyboard keyboard = Keyboard.current;
-            if (keyboard == null)
+            if (run.Stage != Stage.Explore)
             {
-                meadow.Move(Vector2.zero);
+                if (next == null && keyboard != null) Shortcuts(keyboard);
                 return;
             }
-            if (meadow.WithinReach && keyboard.eKey.wasPressedThisFrame)
+            if (keyboard != null && keyboard.rKey.wasPressedThisFrame) { StartRegion(); return; }
+            if (meadow.WithinReach && (walkToLight || (keyboard != null && keyboard.eKey.wasPressedThisFrame)))
             {
                 meadow.Move(Vector2.zero);
+                walkToLight = false;
                 run.Observe();
+                observed = run.Population;
                 scroll = Vector2.zero;
                 return;
             }
+            if (walkToLight)
+            {
+                float direction = Mathf.Sign(meadow.lookout.position.x - meadow.ada.transform.position.x);
+                meadow.Move(Vector2.right * direction);
+                return;
+            }
+            if (keyboard == null) { meadow.Move(Vector2.zero); return; }
             meadow.Move(new Vector2(
                 Axis(Held(keyboard.dKey) || Held(keyboard.rightArrowKey),
                      Held(keyboard.aKey) || Held(keyboard.leftArrowKey)),
@@ -94,6 +101,9 @@ namespace Terra
 
         private void ResetMeadow()
         {
+            walkToLight = false;
+            ResetTask();
+            CloseLesson();
             hungerNoticeEnds = 0;
             Array.Clear(highlightEnds, 0, highlightEnds.Length);
             meadow.ResetPlayer();
@@ -102,6 +112,7 @@ namespace Terra
 
         private void Select(int choice)
         {
+            CloseLesson();
             run.Select(choice);
             meadow.Show(run.Population);
             transitionEnds = Time.unscaledTime + run.TransitionSeconds;
@@ -115,7 +126,7 @@ namespace Terra
             if (body == null)
                 InitializeStyles();
 
-            float scale = Mathf.Clamp(Mathf.Min(Screen.width / 1050f, Screen.height / 625f), 0.72f, 2.2f);
+            float scale = Mathf.Clamp(Mathf.Min(Screen.width / 1050f, Screen.height / 625f), 0.1f, 3f);
             float width = Screen.width / scale;
             float height = Screen.height / scale;
             Matrix4x4 previous = GUI.matrix;
@@ -129,13 +140,26 @@ namespace Terra
                 banner.y -= 3;
                 title.normal.textColor = Ink;
                 GUI.Label(banner, "Terra’nın Kaderi", title);
-                DrawButton(new Rect(width / 2 - 118, height - 80, 236, 54), "Oyuna Başla", StartRegion);
+                float span = Mathf.Min(860, width - 40);
+                var card = new Rect((width - span) / 2, height - 155, span, 145);
+                Box(card, Panel, 22);
+                GUI.Label(new Rect(card.x + 20, card.y + 6, span - 40, 49), eventData.intro, centered);
+                GUI.Label(new Rect(card.x + 8, card.y + 53, span - 16, 30),
+                    "WASD / yön tuşları ile yürü, E ile gözlemle. Fareyle de tüm adımları oynayabilirsin.", centered);
+                DrawButton(new Rect(width / 2 - 137, height - 65, 274, 45), "Oyuna Başla  [Enter]", StartRegion);
             }
             else
             {
-                DrawHud(width);
+                if (run.Stage != Stage.Complete) DrawHud(width);
                 switch (run.Stage)
                 {
+                    case Stage.Complete:
+                        DrawTask(width, height);
+                        break;
+                    case Stage.Observe:
+                        if (lessonOpen) DrawLesson(width, height);
+                        else DrawPanel(width, height);
+                        break;
                     case Stage.Explore:
                         DrawControls(width, height);
                         break;
@@ -219,10 +243,10 @@ namespace Terra
 
         private void DrawControls(float width, float height)
         {
-            string hint = meadow.WithinReach ? "E — Gözlemle" : "WASD veya yön tuşlarıyla ışığa yaklaş";
-            Caption(width, height, hint);
+            string hint = meadow.WithinReach ? "Gözlemle  [E]" : "Işığa yürü  [WASD / tıkla]";
+            DrawButton(new Rect(width / 2 - 157, height - 67, 314, 48), hint, () => walkToLight = true);
             if (width > 1000)
-                DrawButton(new Rect(width - 283, height - 67, 265, 48), "Bölgeyi Yeniden Başlat", StartRegion, false);
+                DrawButton(new Rect(width - 283, height - 67, 265, 48), "Bölgeyi Yeniden Başlat  [R]", StartRegion, false);
             else
                 DrawButton(new Rect(width - 180, 65, 164, 43), "Yeniden Başlat", StartRegion, false);
         }
@@ -238,10 +262,10 @@ namespace Terra
         private void DrawPanel(float width, float height)
         {
             float panelWidth = Mathf.Min(1060, width - 26);
-            float panelHeight = Mathf.Min(height - 86, panelWidth < 760 ? height * 0.72f : 285);
+            float panelHeight = Mathf.Min(height - 86, panelWidth < 760 ? height * 0.72f : 326);
             bool showMeadow = run.Stage != Stage.Observe && panelWidth >= 760;
             if (showMeadow)
-                panelHeight = Mathf.Min(panelHeight, run.Stage == Stage.Complete ? 135 : height * 0.46f);
+                panelHeight = Mathf.Min(panelHeight, height * 0.5f);
             var rect = new Rect((width - panelWidth) / 2, showMeadow ? 65 : height - panelHeight - 13,
                                 panelWidth, panelHeight);
             Box(rect, Panel, 18);
@@ -272,24 +296,23 @@ namespace Terra
         {
             Stage.Observe => eventData.title,
             Stage.Lost => "Canların bitti",
-            Stage.Complete => eventData.completion,
             _ => run.Choice.correct ? "Çayır toparlanıyor" : "Çayırın dengesi bozuldu"
         };
 
         private string Description()
         {
             if (run.Stage == Stage.Observe)
-                return eventData.dialogue + "\n\n" + eventData.situation;
+                return eventData.dialogue + "\n\n" + eventData.situation +
+                    "\n\nOt  →  Tavşan  →  Tilki\nOklar besinden onu tüketen canlıya gider.\nSeçmek için A, B, C tuşlarını ya da fareyi kullan.";
 
             Population count = run.Population;
-            string stats = $"Ot kümeleri  {count.grass}   ·   Tavşanlar  {count.rabbits}   ·   Kızıl tilkiler  {count.foxes}";
-            if (run.Stage == Stage.Complete)
-                return stats;
+            string stats = $"Önce / sonra    Ot {observed.grass} / {count.grass}     Tavşan {observed.rabbits} / {count.rabbits}     Tilki {observed.foxes} / {count.foxes}";
             string result = run.Choice.result;
             if (run.FoxStarvationDeaths > 0)
                 result += run.FoxStarvationDeaths == 1
                     ? " Uzun süre tavşan yakalayamayan bir tilki açlıktan öldü."
                     : $" Uzun süre av bulamayan {run.FoxStarvationDeaths} tilki açlıktan öldü.";
+            if (!string.IsNullOrEmpty(run.Choice.hint)) result += "\n\n" + run.Choice.hint;
             if (!string.IsNullOrEmpty(run.Choice.reflection))
                 result += "\n\n" + run.Choice.reflection;
             return result + "\n\n" + stats;
@@ -306,7 +329,7 @@ namespace Terra
             float total = 0;
             foreach (Intervention choice in eventData.choices)
                 total += ChoiceHeight(choice.label, width) + 9;
-            return total - 9;
+            return total + 48;
         }
 
         private void DrawActions(float x, float y, float width)
@@ -321,18 +344,19 @@ namespace Terra
                     DrawButton(new Rect(x, y, width, height), label, () => Select(choice), false);
                     y += height + 9;
                 }
+                DrawButton(new Rect(x, y, width, 48), "İpucu ve kısa video  [H]", OpenLesson);
                 return;
             }
             if (run.Stage == Stage.Result)
             {
                 var primary = new Rect(x, y, width, 50);
                 if (run.Choice.correct)
-                    DrawButton(primary, "Devam Et", run.Continue);
+                    DrawButton(primary, "Son göreve geç  [Enter]", run.Continue);
                 else
-                    DrawButton(primary, "Tekrar Dene", () => { run.Retry(); ResetMeadow(); });
+                    DrawButton(primary, "Tekrar Dene  [Enter]", Retry);
                 y += 60;
             }
-            DrawButton(new Rect(x, y, width, 50), "Bölgeyi Yeniden Başlat", StartRegion, run.Stage != Stage.Result);
+            DrawButton(new Rect(x, y, width, 50), "Bölgeyi Yeniden Başlat  [R]", StartRegion, run.Stage != Stage.Result);
         }
 
         private void DrawButton(Rect rect, string label, Action action, bool primary = true)
