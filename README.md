@@ -1,0 +1,88 @@
+# Terra’nın Kaderi • Yelova Çayırı
+
+**Bir tilki eksilince otlar neden seyrekleşir?** Ada’yla çayırdaki otları, tavşanları ve tilkileri izle. Bir müdahale seç, ilk sayılarla sonucu karşılaştır. Sonra aynı ilişkiyi gölet kıyısındaki başka bir besin zincirinde sına.
+
+[Oyunu oyna](docs/index.html) · **Yerel Web sürümü.** Bu bağlantı bir Web sunucusu üzerinde çalışır. GitHub Pages bağlantısı yayın sonrasında buraya eklenecek.
+
+![Ada, otlar, tavşanlar ve tilkilerle Yelova Çayırı’nda](Media/yelova.png)
+
+## Hedef ve başarı
+
+7. sınıf Fen Bilimleri öğrencileri için [FB.7.7.1](https://tymm.meb.gov.tr/fen-bilimleri-dersi/unite/434) kapsamında hazırlanmış kısa bir uygulama. Oyuncu, avcı sayısının azalmasıyla otçul sayısının ve bitki miktarının nasıl değişeceğini tahmin eder. Son görevde iki tahmin ve bunları açıklayan gerekçe birlikte doğruysa **3/3** kazanır. Sonuç ekranındaki deneme sayısı ilk yanıtı, geri bildirimden sonra elde edilen başarıdan ayırır.
+
+## Nasıl oynanır?
+
+Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyebilirsin.
+
+| Aşama | Kontrol |
+| --- | --- |
+| Başlangıç | Enter ile başla. |
+| Çayır | WASD veya yön tuşlarıyla yürü. Işığa yaklaşınca E ile gözlemle. Işığa götüren düğme de gözlemi açar. |
+| Gözlem | H ile isteğe bağlı filmi ve açıklamayı aç. Boşluk ile duraklat veya oynat. Esc ile geri dön. A, B veya C ile müdahaleni seç. |
+| Sonuç | Sayıları karşılaştır. Enter ile yeniden dene veya son göreve geç. Canlar biterse R ile çayırı başlat. |
+| Gölet | Çekirge için 1 artar, 2 azalır. Ot için 3 artar, 4 azalır. A, B veya C ile gerekçeni seç. Enter ile kontrol et. |
+| Yeniden oynama | Sonuçta Enter ile devam et. Geçiş sırasında sonucu bekle. R ile bölgeye baştan dönebilirsin. |
+
+Filmde konuşma yoktur. Altyazı ve tam metin aynı bilgiyi aktarır. Göstergeler ve beslenme süreleri ders için basitleştirilmiştir. Model doğada tür yerleştirme tavsiyesi vermez.
+
+## Çalıştırma
+
+- Unity **6000.3.29f1** ve Web Build Support. Unity Hub ile depo kökünü aç, `Assets/_Terra/Scenes/YelovaPrototip.unity` sahnesini seçip Play’e bas. Oyun Unity Input System kullanır.
+- Hazır sürüm için depo kökünde `python -m http.server 8080 --bind 127.0.0.1 --directory docs` komutunu çalıştır ve [yerel oyunu](http://127.0.0.1:8080/) aç. HTML dosyasını doğrudan çift tıklamak WebAssembly ve film isteklerini engelleyebilir.
+- Yeniden derlemek için Build Profiles içinde Web platformuna geç, **Terra → Web sürümünü derle** komutunu çalıştır. Bu işlem gölet yanıtlarını denetler, yalnızca Yelova sahnesini derler ve sıkıştırma kapalı olarak `docs` klasörünü yeniler. Video için StreamingAssets klasörünü koru.
+- Yelova sahnesi çalışırken **Terra → Yelova Dengesini Test Et** seçeneği geçici bir kopyada avlanma, üreme, açlık ve nüfus sınırlarını denetler.
+- GitHub Pages için yayın kaynağı `main` dalının `/docs` klasörüdür. Katılımcı dosyaları, kişisel bilgiler ve özel kayıtlar depo dışında tutulur.
+
+## Test kapsamı
+
+23.12.2026 • Windows masaüstü, 960 × 540 Web oyun alanı, oturum açılmamış ayrı tarayıcı profilleri. Edge 159.0.4402.78 ile fare, Opera GX 142 (Chromium 159.0.8154.59) ile klavye kullanılarak yerel HTTP sunucusunda başlangıçtan 3/3 sonucuna ulaşıldı. Bunlar otomatik teknik kontrollerdir. Yazılımsal grafik testinde Unity’nin CoreCopy ve HDRDebugView gölgelendiricileri için destek uyarıları görüldü. Oyun, düğmeler ve film görüntülendi.
+
+Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryoda 90’ar saniyelik ilk evrede tilki sayısı 1 kaldı. Açlık, üreme ve avlanma denetimleri geçti. Çok uzun bir Windows klasöründe Unity paket dosyasını açamadı. Kısa yolda bu sorun görülmedi. İlk açılışta UnityEditor.Search.SearchDatabase bir dizin hatası kaydetti. Oynanış testi tamamlandı, ikinci açılış doğrulanmadı.
+
+Canlı Pages adresinin iki tarayıcıda çıkış yapılarak sınanması ve iki gerçek akran oturumu bekleniyor. Telefon denemesi yapılmadı.
+
+## Kaynak ve kullanım kaydı
+
+| Materyal | Kaynak ve katkı | Kullanım dayanağı |
+| --- | --- | --- |
+| Çayır, zemin, üç ot durumu, tavşan ve kızıl tilki | Öğrencinin beyanına göre ChatGPT ile hazırlanmış Yelova görselleri. Dosyalar `Assets/_Terra/Art/Yelova_*` altında. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/), içerik bölümü. Öğrenci girdiler için gerekli hakları ve uygulanan koşulları yayın öncesi kontrol eder. |
+| Ada, hareket kareleri ve etkileşim işaretleri | Aynı üretim beyanı. `Art/Gecici_*`, Gozlem, Halka, Temas, Toprak ve `Resources/Yelova` içindeki dört hareket çizimi. | Aynı koşullar. Tasarım referansı olarak paylaşılan Gemini örnekleri ayrı bir dağıtım izni sağlamaz. Kaynak istem ve üretim geçmişi her kare için mevcut değil. |
+| Oyun kodu, görevler ve açıklamalar | Öğrenci yönlendirmesi, ChatGPT ve Codex desteği. | Projeye özel üretim. Genel kullanım için açık kaynak lisansı atanmadı. |
+| Zincir.mp4 | Mevcut çizimlerle hazırlanmış 12 saniyelik sessiz, altyazılı hareketli şema. Canvas ve FFmpeg üretim araçlarıdır. | Çizimlerin koşulları geçerli. Müzik, konuşma, harici video veya ayrı yazı tipi dosyası eklenmedi. Filmde Windows Segoe UI ile görüntüye işlenmiş metin, oyunda Unity’nin yerleşik stili kullanılır. |
+| Eğitim içeriği | [MEB kazanım](https://tymm.meb.gov.tr/fen-bilimleri-dersi/unite/434), [MEB besin zinciri](https://daym.meb.gov.tr/meb_iys_dosyalar/2017_10/18120121_Levhalar.pdf#page=8), [NPS](https://www.nps.gov/yell/learn/nature/cyclesprocesses.htm), [Louisiana DEQ](https://www.deq.louisiana.gov/assets/docs/Envirothon/25Wildlife.pdf#page=56), [Kentucky Üniversitesi](https://www.uky.edu/Ag/CritterFiles/casefile/insects/grasshoppers/grasshoppers.htm) | Bilgi denetimi ve öğretim hedefi için başvuruldu. Kaynakların görselleri dağıtılmadı. Oyun sayıları ve süreleri bu model için ayarlandı. |
+
+### Unity bileşenleri
+
+Unity Technologies tarafından sağlanan motor ve yerleşik modüller için [Unity koşulları](https://unity.com/legal) geçerlidir. Sürümler `Packages/packages-lock.json` dosyasında sabitlenir. Aşağıdaki liste, bu sürümde yüklenen paketlerin yerel lisans bildirimlerinden özetlendi. Paketlerin tamamı oyuncuya dağıtılmaz. Bağlayıcı metin ve ek üçüncü taraf bildirimleri için ilgili paketin klasörüne bakın.
+
+| Paket | Sürüm | Lisans | Paket içi kayıt |
+| --- | --- | --- | --- |
+| com.unity.2d.animation | 13.0.6 | Unity Companion License | LICENSE.md |
+| com.unity.2d.aseprite | 3.0.2 | Unity Companion License | LICENSE.md |
+| com.unity.2d.common | 12.0.4 | Unity Companion License | LICENSE.md |
+| com.unity.2d.psdimporter | 12.0.2 | Unity Companion License | LICENSE.md |
+| com.unity.2d.sprite | 1.0.0 | Unity Package Distribution License | LICENSE.md |
+| com.unity.2d.spriteshape | 13.0.0 | Unity Companion License | LICENSE.md |
+| com.unity.2d.tilemap.extras | 6.0.3 | Unity Companion License | LICENSE.md |
+| com.unity.2d.tilemap | 1.0.0 | Unity Package Distribution License | LICENSE.md |
+| com.unity.2d.tooling | 1.0.4 | Unity Terms of Service | LICENSE.md |
+| com.unity.burst | 1.8.31 | Unity Companion License | LICENSE.md |
+| com.unity.collab-proxy | 2.14.0 | Unity Package Distribution License | LICENSE.md |
+| com.unity.collections | 2.7.1 | Unity Companion License | LICENSE.md |
+| com.unity.ext.nunit | 2.0.5 | Unity Package Distribution License | LICENSE.md |
+| com.unity.ide.rider | 3.1.0 | MIT · Unity / JetBrains | LICENSE.md |
+| com.unity.ide.visualstudio | 2.0.26 | MIT · Unity / Microsoft | LICENSE.md |
+| com.unity.inputsystem | 1.20.1 | Unity Companion License | LICENSE.md |
+| com.unity.mathematics | 1.3.3 | Unity Companion License | LICENSE.md |
+| com.unity.multiplayer.center | 1.0.1 | Unity Package Distribution License | LICENSE.md |
+| com.unity.nuget.mono-cecil | 1.11.6 | Unity Companion License | LICENSE.md |
+| com.unity.render-pipelines.core | 17.3.0 | Unity Companion License | LICENSE.md |
+| com.unity.render-pipelines.universal-config | 17.0.3 | Unity Companion License | LICENSE.md |
+| com.unity.render-pipelines.universal | 17.3.0 | Unity Companion License | LICENSE.md |
+| com.unity.searcher | 4.9.5 | Unity Companion License | LICENSE.md |
+| com.unity.shadergraph | 17.3.0 | Unity Companion License | LICENSE.md |
+| com.unity.test-framework.performance | 3.7.0 | Unity Companion License | LICENSE.md |
+| com.unity.test-framework | 1.6.0 | Unity Companion License | LICENSE.md |
+| com.unity.timeline | 1.8.13 | Unity Companion License | LICENSE.md |
+| com.unity.ugui | 2.0.0 | Unity Companion License | LICENSE.md |
+| com.unity.visualscripting | 1.9.13 | Unity Package Distribution License | LICENSE.md |
