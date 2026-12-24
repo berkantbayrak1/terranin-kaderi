@@ -188,7 +188,7 @@ namespace Terra
                 return;
             }
             if (water != Water.None) ExitWater();
-            meadow.ResetPlayer();
+            meadow.ResetPlayer(!run.DynamicMeadow);
             meadow.Show(run.Population);
         }
 
@@ -246,7 +246,6 @@ namespace Terra
             {
                 if (run.Stage != Stage.Complete)
                 {
-                    if (water == Water.None && !run.DynamicMeadow) MeadowHabitat(width,height);
                     DrawHud(width);
                 }
                 switch (run.Stage)
@@ -294,7 +293,11 @@ namespace Terra
             title = new GUIStyle(centered) { wordWrap = false };
             button = new GUIStyle(centered)
             {
-                normal = { textColor = Ink }, padding = new RectOffset(13, 13, 6, 6)
+                normal = { textColor = Ink }, hover = { textColor = Ink },
+                active = { textColor = Ink }, focused = { textColor = Ink },
+                onNormal = { textColor = Ink }, onHover = { textColor = Ink },
+                onActive = { textColor = Ink }, onFocused = { textColor = Ink },
+                padding = new RectOffset(13, 13, 6, 6)
             };
         }
 
@@ -414,7 +417,7 @@ namespace Terra
                 }
                 if(run.DynamicMeadow)
                     DrawButton(new Rect(574,365,421,58),"İpucu ve kısa video  [H]",OpenLesson);
-                else GUI.Label(new Rect(574,365,421,58),"A, B, C ile veya tıklayarak seç.",centered);
+                else GUI.Label(new Rect(574,365,421,58),"A, B veya C şıklarından birini seç.",centered);
             }
             else
             {

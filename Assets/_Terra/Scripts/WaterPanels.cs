@@ -79,7 +79,7 @@ namespace Terra
             if (GUI.Button(new Rect(0,70,FieldWidth,475),GUIContent.none,GUIStyle.none))
             {
                 destination = click;
-                if (Vector2.Distance(destination,TargetPoint) < 59) FindStation();
+                if (Vector2.Distance(destination,TargetPoint) < 59 || Vector2.Distance(destination,MarkerPoint) < 47) FindStation();
                 else
                 {
                     destination.x = Mathf.Clamp(destination.x,AtSea ? 218 : 343,1000);

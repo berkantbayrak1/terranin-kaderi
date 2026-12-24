@@ -51,6 +51,10 @@ Onaylı konuşmalarda konuşmacının adı Arın olarak korunmuştur. Ada’nın
 
 ## Test kapsamı
 
+**v0.4.1 • 24.12.2026**
+
+Yelova’da dere tıkalıyken ve açıldıktan sonra yürüyüş sol kıyıda durur. Morna’da her kurbağa iki nilüfer yaprağı arasında sıçrar. Karar metinleri fareyle üzerine gelindiğinde ve basılı tutulduğunda koyu kalır. Bu davranışlar yerel Web sürümünde Edge ile kontrol edildi. Dokuz olayın cevap anahtarı ve puanlama değişmedi.
+
 **v0.4-olaylar • 24.12.2026**
 
 Unity’de dokuz olayın 27 seçeneği, can kaybı, yeniden deneme, bölge geçişleri ve gölet görevinin 12 yanıt birleşimi kontrol edildi. Windows’ta 960 × 540 oyun alanında yerel Web sürümü Edge’de fareyle, Opera GX’te klavyeyle baştan sona denendi. İki tarayıcıda da gölet görevi 3/3 tamamlandı. Tarayıcıda desteklenmeyen çift tırnak, çizgi ve üç nokta işaretleri için metni gösterirken standart karşılıkları kullanılır. Özgün veriler korunur. Bunlar otomatik teknik kontrollerdir. İki akran oturumu bekleniyor. Telefon denemesi yapılmadı.
@@ -81,6 +85,7 @@ Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryo
 | Çayır, zemin, üç ot durumu, tavşan ve kızıl tilki | Öğrencinin beyanına göre ChatGPT ile hazırlanmış Yelova görselleri. Dosyalar `Assets/_Terra/Art/Yelova_*` altında. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/), içerik bölümü. Öğrenci girdiler için gerekli hakları ve uygulanan koşulları yayın öncesi kontrol eder. |
 | Ada, hareket kareleri ve etkileşim işaretleri | Aynı üretim beyanı. `Art/Gecici_*`, Gozlem, Halka, Temas, Toprak ve `Resources/Yelova` içindeki dört hareket çizimi. | Aynı koşullar. Tasarım referansı olarak paylaşılan Gemini örnekleri ayrı bir dağıtım izni sağlamaz. Kaynak istem ve üretim geçmişi her kare için mevcut değil. |
 | Neriva ve Morna | Kullanıcının paylaştığı iki Gemini referansından ChatGPT ile oluşturulan manzaralar, canlı çizimleri ve Ada’nın dalış ve kano görselleri. `Assets/_Terra/Resources/Habitat`. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). Referanslara ilişkin izinleri öğrenci doğrular. |
+| Dere yatağı ve nilüfer yaprağı | Mevcut Yelova ve Morna çizimleri referans alınarak ChatGPT ile üretildi. `Resources/Habitat/RiverLow.png`, `River.png` ve `Lily.png`. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
 | Olay görselleri | Dere, tıkanıklık, çalı, kuru ot, kum, mağara, saz, su yüzeyi örtüsü ve kaya çizimleri ChatGPT ile hazırlandı. `Assets/_Terra/Resources/Habitat/Changes.png` | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
 | Su ekosistemlerindeki beslenme ilişkileri | [NOAA](https://www.fisheries.noaa.gov/feature-story/canopy-kelp-forests-persist-coastal-alaska-despite-century-climatic-and-ecosystem), [Estes ve ark.](https://pubs.usgs.gov/publication/1008002), [Florida Üniversitesi](https://ipm.ifas.ufl.edu/resources/extension_resources/mgtoolbox/documents/DragonflyDamselfly.pdf), [Büyük kurbağaların avları](https://downloads.regulations.gov/FWS-R8-ES-2022-0024-0002/attachment_1.pdf#page=5) | Yalnızca içerik kontrolü. Model, her türün beslenebildiği canlılardan birer örnek gösterir. |
 | Oyun kodu, görevler ve açıklamalar | Öğrenci yönlendirmesi, ChatGPT ve Codex desteği. | Projeye özel üretim. Genel kullanım için açık kaynak lisansı atanmadı. |

@@ -37,8 +37,6 @@ namespace Terra
             float phase = Mathf.Repeat(waterTime, 6) / 6;
             float approach = Mathf.SmoothStep(0,1,Mathf.Clamp01(Mathf.Abs(phase-.5f)*2.5f-.18f));
             Vector2 actor = target + offset * (.26f + approach*.74f);
-            if (consumer == Life.Frog)
-                actor.y -= 232 * approach * (1 - approach);
             Animal(prey, target.x, target.y + 2 * Mathf.Sin(waterTime*3), preyWidth, offset.x < 0);
             Animal(consumer, actor.x, actor.y, consumerWidth, (offset.x>0) == (phase<=.57f));
             if (approach < .04f) Ripple(target.x,target.y+preyWidth*.46f,40);
@@ -123,19 +121,8 @@ namespace Terra
                 Animal(Life.Dragonfly, 325 + i*196 + 119*Mathf.Sin(u),
                     214 + 20*i + 50*Mathf.Sin(u*2.7f), 67, Mathf.Cos(u)<0);
             }
-            // Hops follow parabolic arcs between pairs of pads, with a pause on landing.
-            for (int i = 0; i < 3; i++)
-            {
-                Vector2 a = i==0 ? new Vector2(510,431) : i==1 ? new Vector2(748,481) : new Vector2(911,423);
-                Vector2 b = i==0 ? new Vector2(380,457) : i==1 ? new Vector2(643,429) : new Vector2(986,454);
-                float u = Mathf.Repeat(.39f*t+i*.75f,2);
-                float jump = Mathf.Clamp01((u%1-.72f)/.28f);
-                Vector2 pad = Vector2.Lerp(a,b,u<1 ? jump : 1-jump);
-                Animal(Life.Frog,pad.x,pad.y-21-202*jump*(1-jump),70,(b.x<a.x)==(u<1));
-                if (jump>0.82f) Ripple(pad.x,pad.y,63*jump);
-            }
             if (station==0) ObservePair(Life.Mosquito,Life.Dragonfly,new Vector2(680,295),30,86,new Vector2(-187,-37));
-            else ObservePair(Life.Dragonfly,Life.Frog,new Vector2(813,366),67,77,new Vector2(170,63));
+            DrawLilyHops(t, station==0 ? 3 : 4, station==1);
         }
 
         private void DrawBoat(float t)
@@ -146,9 +133,11 @@ namespace Terra
                 facingLeft ? new Rect(1,0,-1,1) : new Rect(0,0,1,1));
         }
 
+        private Vector2 MarkerPoint => TargetPoint - Vector2.up * (AtSea ? 12 : 123);
+
         private void Marker()
         {
-            float x = TargetPoint.x, y = TargetPoint.y - 12;
+            float x = MarkerPoint.x, y = MarkerPoint.y;
             float d = 48 + 6*Mathf.Sin(waterTime*3);
             for(int i=0;i<3;i++)
             {
@@ -158,7 +147,7 @@ namespace Terra
             }
             Box(new Rect(x-19,y-19,38,38),Surface,19);
             GUI.Label(new Rect(x-19,y-19,38,38),(FreeSurvey ? station+1 : Story.number).ToString(),centered);
-            Ripple(x,y+48,68);
+            Ripple(x,AtSea ? y+48 : TargetPoint.y,68);
         }
     }
 }

@@ -20,6 +20,8 @@ namespace Terra
         private Vector3 beaconOrigin;
         private float stride;
         private YelovaWildlife wildlife;
+        private MeadowRiver river;
+        private Vector3[] grassSites;
 
         public bool WithinReach => Mathf.Abs(ada.transform.position.x - lookout.position.x) < 1.05f;
 
@@ -27,14 +29,36 @@ namespace Terra
         {
             spawn = ada.transform.position;
             beaconOrigin = beacon.localPosition;
+            grassSites = new Vector3[grass.childCount];
+            for (int i = 0; i < grassSites.Length; ++i) grassSites[i] = grass.GetChild(i).localPosition;
             wildlife = new YelovaWildlife(rabbits, foxes, grass);
         }
 
-        private void OnDestroy() => wildlife?.Dispose();
-
-        public void ResetPlayer()
+        private void OnDestroy()
         {
-            wildlife.Reset();
+            river?.Dispose();
+            wildlife?.Dispose();
+        }
+
+        public void ResetPlayer(bool riverside = false)
+        {
+            if (riverside && river == null) river = new MeadowRiver(grass.parent);
+            river?.SetActive(riverside);
+            for (int i=0; i<grassSites.Length; ++i)
+            {
+                Vector3 site = grassSites[i];
+                if (riverside)
+                {
+                    // Distribute the original number of grazeable tufts over the two banks.
+                    const float edge = MeadowRiver.LeftBank - .36f;
+                    const float gap = MeadowRiver.RightBank + .36f - edge;
+                    site.x = Mathf.Lerp(-8.55f,8.55f-gap,Mathf.InverseLerp(-8.55f,8.55f,site.x));
+                    if (site.x > edge) site.x += gap;
+                    site.y = site.y < -1.8f ? -1.92f : -1.48f;
+                }
+                grass.GetChild(i).localPosition = site;
+            }
+            wildlife.Reset(riverside);
             ada.transform.position = spawn;
             ada.flipX = false;
             Move(Vector2.zero);
@@ -45,7 +69,8 @@ namespace Terra
             Vector3 previous = ada.transform.position;
             Vector2 delta = input.normalized * (3.65f * Time.deltaTime);
             Vector3 next = previous;
-            next.x = Mathf.Clamp(next.x + delta.x, -WalkLimit, WalkLimit);
+            float rightLimit = river != null && river.Active ? MeadowRiver.PlayerLimit : WalkLimit;
+            next.x = Mathf.Clamp(next.x + delta.x, -WalkLimit, rightLimit);
             next.y = Mathf.Clamp(next.y + delta.y * 0.34f, spawn.y - 0.19f, spawn.y + 0.19f);
             ada.transform.position = next;
 
@@ -65,6 +90,7 @@ namespace Terra
 
         public void Show(Population population)
         {
+            river?.UpdateLevel(population);
             int density = population.grass > 16 ? 2 : population.grass > 4 ? 1 : 0;
             for (int i = 0; i < grass.childCount; i++)
             {
@@ -72,6 +98,8 @@ namespace Terra
                 if (Mathf.Abs(tuft.transform.position.x - lookout.position.x) < 0.95f)
                     tuft.sortingOrder = -50;
                 tuft.sprite = grassStages[Mathf.Max(0, density - (i % 3 == 0 ? 1 : 0))];
+                tuft.color = river != null && river.Active
+                    ? Color.Lerp(new Color(1,.76f,.39f), Color.white, population.flow*.01f) : Color.white;
                 tuft.gameObject.SetActive(i < population.grass);
             }
             if (wildlife == null)
@@ -91,7 +119,11 @@ namespace Terra
                 group.GetChild(i).gameObject.SetActive(i < count);
         }
 
-        public void TickWildlife(RegionRun run, float dt) => wildlife.Tick(dt, run);
+        public void TickWildlife(RegionRun run, float dt)
+        {
+            river?.UpdateLevel(run.Population);
+            wildlife.Tick(dt, run);
+        }
 
         private void LateUpdate()
         {

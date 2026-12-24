@@ -74,9 +74,11 @@ namespace Terra
             foreach (Sprite frame in feeding) Object.Destroy(frame);
         }
 
-        public void Reset()
+        public void Reset(bool riverside)
         {
             nextRegrowth = 0;
+            foreach (Rabbit rabbit in rabbits) rabbit.SetRange(riverside, .51f);
+            foreach (Fox fox in foxes) fox.SetRange(riverside, .89f);
             foreach (Rabbit rabbit in rabbits) rabbit.SetPresent(false);
             foreach (Fox fox in foxes) fox.SetPresent(false);
             foreach (Patch patch in patches) patch.Reset();
@@ -212,7 +214,9 @@ namespace Terra
             protected readonly Transform body;
             protected readonly SpriteRenderer view;
             protected readonly Sprite idle;
-            protected readonly Vector3 home;
+            private readonly Vector3 origin;
+            protected Vector3 home;
+            protected float minX = -Limit, maxX = Limit;
             private readonly bool facingLeft;
             protected float wait;
             public float X => body.localPosition.x;
@@ -226,9 +230,26 @@ namespace Terra
                 view = body.GetComponent<SpriteRenderer>();
                 idle = view.sprite;
                 facingLeft = view.flipX;
-                home = body.localPosition;
+                origin = home = body.localPosition;
                 Size = body.localScale.x;
             }
+
+            public void SetRange(bool riverside, float margin)
+            {
+                home = origin;
+                minX = -Limit;
+                maxX = Limit;
+                if (!riverside) return;
+                // Leave room for the narrower winding stretch on the far hillside.
+                bool hill = Distant && home.y < -.15f;
+                if (home.x < (hill ? 2 : 4.35f))
+                    maxX = (hill ? -.06f : MeadowRiver.LeftBank) - margin*Size;
+                else
+                    minX = (hill ? 4.22f : MeadowRiver.RightBank) + margin*Size;
+                home.x = Mathf.Clamp(home.x, minX, maxX);
+            }
+
+            protected float Room(float direction) => direction < 0 ? X - minX : maxX - X;
 
             public virtual void Reset()
             {
@@ -349,7 +370,7 @@ namespace Terra
                     {
                         float direction = X > home.x ? -1 : 1;
                         if (Mathf.Abs(X - home.x) < 1.5f && Random.value < 0.5f) direction *= -1;
-                        goal = Mathf.Clamp(X + direction * Size * Random.Range(1.6f, 3.5f), -Limit, Limit);
+                        goal = Mathf.Clamp(X + direction * Size * Random.Range(1.6f, 3.5f), minX, maxX);
                     }
                 }
                 view.flipX = goal < X;
@@ -441,7 +462,7 @@ namespace Terra
                 float best = float.PositiveInfinity;
                 foreach (Fox fox in foxes)
                 {
-                    if (!fox.Visible || fox.Distant != Distant) continue;
+                    if (!fox.Visible || fox.Distant != Distant || fox.X < minX || fox.X > maxX) continue;
                     float distance = Mathf.Abs(fox.X - X);
                     float alert = fox.Target == this ? 3.25f : 1.45f;
                     if (distance > alert * fox.Size || distance >= best) continue;
@@ -468,7 +489,7 @@ namespace Terra
                 StopEating();
                 appetite = Mathf.Max(appetite, 1.25f);
                 float direction = X >= fox.X ? 1 : -1;
-                float room = Limit - direction * X;
+                float room = Room(direction);
                 // At a boundary leap back over a close pursuer instead of
                 // repeatedly trying to jump out of the meadow.
                 bool dodge = room < Size * 0.85f;
@@ -480,9 +501,9 @@ namespace Terra
                 if (dodge) direction *= -1;
                 float distance = Size * (dodge ? 3.15f : Random.Range(1.95f, 2.6f));
                 Vector3 spot = home;
-                spot.x = Mathf.Clamp(X + direction * distance, -Limit, Limit);
+                spot.x = Mathf.Clamp(X + direction * distance, minX, maxX);
                 if (!Clear(spot, rabbits) && !dodge)
-                    spot.x = Mathf.Clamp(X + direction * distance * 0.73f, -Limit, Limit);
+                    spot.x = Mathf.Clamp(X + direction * distance * 0.73f, minX, maxX);
                 Jump(spot, true, dodge);
             }
 
@@ -500,10 +521,10 @@ namespace Terra
                 Vector3 spot = landing;
                 foreach (Patch patch in meadow.patches)
                 {
-                    if (!patch.Available) continue;
+                    if (!patch.Available || patch.Ground.x < minX-.4f || patch.Ground.x > maxX+.4f) continue;
                     Vector3 goal = patch.Ground;
                     float side = X < goal.x ? -1 : 1;
-                    goal.x = Mathf.Clamp(goal.x + side * 0.52f * Size, -Limit, Limit);
+                    goal.x = Mathf.Clamp(goal.x + side * 0.52f * Size, minX, maxX);
                     goal.y = Mathf.Clamp(goal.y, -1.93f, -1.4f);
                     float distance = Vector3.Distance(goal, landing);
                     if (distance >= nearest || !Clear(goal, meadow.rabbits))
@@ -561,7 +582,7 @@ namespace Terra
                 {
                     Vector3 spot = home;
                     spot.x = X + direction * Size * Random.Range(0.8f, 1.85f);
-                    if (Mathf.Abs(spot.x) > Limit || !Clear(spot, rabbits)) continue;
+                    if (spot.x < minX || spot.x > maxX || !Clear(spot, rabbits)) continue;
                     Jump(spot, false, false);
                     return;
                 }

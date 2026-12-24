@@ -5,7 +5,7 @@ namespace Terra
     public sealed partial class TerraPrototype
     {
         private Texture2D scenery;
-        private enum Prop { Creek, Dam, Bush, DryGrass, Sand, Cave, Reed, Mat, Rock }
+        private enum Prop { Dam = 1, Sand = 4, Cave, Reed, Mat, Rock }
 
         private void Place(Prop item, float x, float bottom, float width, float height, float alpha=1)
         {
@@ -16,27 +16,6 @@ namespace Terra
             GUI.DrawTextureWithTexCoords(new Rect(x-width/2,bottom-height,width,height),scenery,
                 new Rect((cell%3)/3f,(2-cell/3)/3f,1/3f,1/3f));
             GUI.color = old;
-        }
-
-        private void MeadowHabitat(float width, float height)
-        {
-            var p = run.Population;
-            var prev = GUI.matrix;
-            GUI.matrix *= Matrix4x4.Scale(new Vector3(width/FieldWidth,height/625,1));
-            float flow = p.flow*.01f;
-            Place(Prop.Creek,800,458,100+141*flow,209,.48f+.52f*flow);
-            if (flow>.2f)
-                for(int i=0;i<6;i++)
-                {
-                    float u = Mathf.Repeat(Time.time*.46f+i/6f,1);
-                    Ripple(800 + 34*Mathf.Sin(10*u),350+94*u,14+u*15);
-                }
-            if (p.obstruction>0) Place(Prop.Dam,795,366,171,153,p.obstruction*.01f);
-            for(int i=0;i<9;i++)
-                Place(Prop.DryGrass,76+i*119,417+13*Mathf.Sin(i*3),79,74,1-flow);
-            for(int i=0;i<4;i++)
-                Place(Prop.Bush,i<2 ? 47+i*125 : 928+(i-2)*135,418+i%2*13,168,136,p.bushes*.01f);
-            GUI.matrix = prev;
         }
 
         private void DrawBayState(float t)
@@ -113,17 +92,7 @@ namespace Terra
                 float y=Mathf.Lerp(215+49*Mathf.Cos(2*u)+i%3*33,317,perch);
                 Animal(Life.Dragonfly,x,y,68,Mathf.Cos(u)<0);
             }
-            for(int i=0;i<p.frogs;i++)
-            {
-                float u=Mathf.Repeat(t*.49f+i*.41f,2);
-                float j=Mathf.Clamp01(((u%1)-.69f)/.31f);
-                float x=317+(i*173)%698+92*(u<1 ? j : 1-j);
-                float y=426+(i*47)%69;
-                if(Story.number==3 && run.Choice==Story.choices[2] && i>2)
-                    x+=Progress*(i%2==0 ? 570 : -320);
-                Animal(Life.Frog,x,y-23-248*j*(1-j),73,u>1);
-                if(j>.83f) Ripple(x,y,60*j);
-            }
+            DrawLilyHops(t, p.frogs, false);
         }
     }
 }

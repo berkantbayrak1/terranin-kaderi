@@ -1,0 +1,5850 @@
+fileFormatVersion: 2
+guid: a046bb530e575744184b6fadd8a1e5be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1250542065175253887
+    second: Lily_0
+  - first:
+      213: 2891239993913283994
+    second: Lily_1
+  - first:
+      213: -6187556558296483322
+    second: Lily_2
+  - first:
+      213: -9134728586456510054
+    second: Lily_3
+  - first:
+      213: -5249492636394584974
+    second: Lily_4
+  - first:
+      213: -4214931477995874974
+    second: Lily_5
+  - first:
+      213: 8573904461185161215
+    second: Lily_6
+  - first:
+      213: -53148016658239474
+    second: Lily_7
+  - first:
+      213: -200143985575314033
+    second: Lily_8
+  - first:
+      213: -2222813517555210783
+    second: Lily_9
+  - first:
+      213: 2179105127512551640
+    second: Lily_10
+  - first:
+      213: -8173248256856522360
+    second: Lily_11
+  - first:
+      213: -6602529541011765190
+    second: Lily_12
+  - first:
+      213: 2089760762010128761
+    second: Lily_13
+  - first:
+      213: -7505038319974008119
+    second: Lily_14
+  - first:
+      213: -7070814963522818793
+    second: Lily_15
+  - first:
+      213: -1685360092984177890
+    second: Lily_16
+  - first:
+      213: 5721960545218299232
+    second: Lily_17
+  - first:
+      213: 3423331989812751139
+    second: Lily_18
+  - first:
+      213: -426667301686804424
+    second: Lily_19
+  - first:
+      213: -793251047960614281
+    second: Lily_20
+  - first:
+      213: 8390709487905530765
+    second: Lily_21
+  - first:
+      213: 2017618879154355892
+    second: Lily_22
+  - first:
+      213: 258253840764322619
+    second: Lily_23
+  - first:
+      213: 186146347578308429
+    second: Lily_24
+  - first:
+      213: -353416704481787584
+    second: Lily_25
+  - first:
+      213: -581134076051897225
+    second: Lily_26
+  - first:
+      213: 1199352926827383361
+    second: Lily_27
+  - first:
+      213: 6308627082082804358
+    second: Lily_28
+  - first:
+      213: 8738154127491051534
+    second: Lily_29
+  - first:
+      213: -4903055448985950246
+    second: Lily_30
+  - first:
+      213: -5353999857991577035
+    second: Lily_31
+  - first:
+      213: 8855257870854644651
+    second: Lily_32
+  - first:
+      213: 1865665111695266843
+    second: Lily_33
+  - first:
+      213: -4784872392006490970
+    second: Lily_34
+  - first:
+      213: 57606141270979311
+    second: Lily_35
+  - first:
+      213: -624764893320245964
+    second: Lily_36
+  - first:
+      213: -3028018379115793429
+    second: Lily_37
+  - first:
+      213: 3574164965655446589
+    second: Lily_38
+  - first:
+      213: -6690126032236352545
+    second: Lily_39
+  - first:
+      213: 8871131284812107382
+    second: Lily_40
+  - first:
+      213: -7855183939189735585
+    second: Lily_41
+  - first:
+      213: -3745386289726971593
+    second: Lily_42
+  - first:
+      213: -3298671061735219088
+    second: Lily_43
+  - first:
+      213: 4464662926857276655
+    second: Lily_44
+  - first:
+      213: 2154988614921531299
+    second: Lily_45
+  - first:
+      213: 2824100507979920054
+    second: Lily_46
+  - first:
+      213: -8882822272383245993
+    second: Lily_47
+  - first:
+      213: -3788096808704534910
+    second: Lily_48
+  - first:
+      213: -3083609017150853518
+    second: Lily_49
+  - first:
+      213: 8996110943042939057
+    second: Lily_50
+  - first:
+      213: 1750028546401279008
+    second: Lily_51
+  - first:
+      213: -1137198555593624770
+    second: Lily_52
+  - first:
+      213: -127871492296533256
+    second: Lily_53
+  - first:
+      213: -7058726167032629959
+    second: Lily_54
+  - first:
+      213: 1321695682668676890
+    second: Lily_55
+  - first:
+      213: 9196104336715272699
+    second: Lily_56
+  - first:
+      213: 5421515685445150973
+    second: Lily_57
+  - first:
+      213: 6813925968882377560
+    second: Lily_58
+  - first:
+      213: 8353134145379379073
+    second: Lily_59
+  - first:
+      213: 5101254953016162778
+    second: Lily_60
+  - first:
+      213: 6591854658721607906
+    second: Lily_61
+  - first:
+      213: 4573259607384617369
+    second: Lily_62
+  - first:
+      213: 8205522576881176312
+    second: Lily_63
+  - first:
+      213: 5008693732728187608
+    second: Lily_64
+  - first:
+      213: -8655626108148300567
+    second: Lily_65
+  - first:
+      213: -5664730505059779089
+    second: Lily_66
+  - first:
+      213: 8865414979584846572
+    second: Lily_67
+  - first:
+      213: 910192899112077969
+    second: Lily_68
+  - first:
+      213: -6602231715456233946
+    second: Lily_69
+  - first:
+      213: -6645919497455033279
+    second: Lily_70
+  - first:
+      213: -3640468335441705782
+    second: Lily_71
+  - first:
+      213: -933326767155835020
+    second: Lily_72
+  - first:
+      213: -5312089070813594631
+    second: Lily_73
+  - first:
+      213: -6947749855154334877
+    second: Lily_74
+  - first:
+      213: 8061657112803434798
+    second: Lily_75
+  - first:
+      213: 8200069732743778743
+    second: Lily_76
+  - first:
+      213: 3625172911674633078
+    second: Lily_77
+  - first:
+      213: -4024695757590089510
+    second: Lily_78
+  - first:
+      213: -2425339331772597352
+    second: Lily_79
+  - first:
+      213: 8821211753935825721
+    second: Lily_80
+  - first:
+      213: -1538342734946586442
+    second: Lily_81
+  - first:
+      213: -8513832930205615258
+    second: Lily_82
+  - first:
+      213: -1794365603319411648
+    second: Lily_83
+  - first:
+      213: -357624464555113239
+    second: Lily_84
+  - first:
+      213: -4852943009628698406
+    second: Lily_85
+  - first:
+      213: 1161119203611741438
+    second: Lily_86
+  - first:
+      213: -5372467790318181085
+    second: Lily_87
+  - first:
+      213: -5878698978509378873
+    second: Lily_88
+  - first:
+      213: -3294540492360540824
+    second: Lily_89
+  - first:
+      213: 356210338958956072
+    second: Lily_90
+  - first:
+      213: 4634295521231709330
+    second: Lily_91
+  - first:
+      213: -876216808921630066
+    second: Lily_92
+  - first:
+      213: 7017983942483026102
+    second: Lily_93
+  - first:
+      213: 5223148612553533065
+    second: Lily_94
+  - first:
+      213: 4171821637091240913
+    second: Lily_95
+  - first:
+      213: -1508027085928425718
+    second: Lily_96
+  - first:
+      213: -5976060140552207116
+    second: Lily_97
+  - first:
+      213: 8171915777462812138
+    second: Lily_98
+  - first:
+      213: -8918542618535937343
+    second: Lily_99
+  - first:
+      213: 8502723609302135757
+    second: Lily_100
+  - first:
+      213: -8879754779627860165
+    second: Lily_101
+  - first:
+      213: -1108058055164862924
+    second: Lily_102
+  - first:
+      213: -6367655454964903213
+    second: Lily_103
+  - first:
+      213: -4526814360716680579
+    second: Lily_104
+  - first:
+      213: 6030825951072388290
+    second: Lily_105
+  - first:
+      213: -2314780119946760307
+    second: Lily_106
+  - first:
+      213: -5092716115004934468
+    second: Lily_107
+  - first:
+      213: -1449609480307309965
+    second: Lily_108
+  - first:
+      213: 5625281048771533757
+    second: Lily_109
+  - first:
+      213: -8439561662019855883
+    second: Lily_110
+  - first:
+      213: 883986487912163612
+    second: Lily_111
+  - first:
+      213: -3467513290754671421
+    second: Lily_112
+  - first:
+      213: -3668462589370683991
+    second: Lily_113
+  - first:
+      213: -3483806024838534670
+    second: Lily_114
+  - first:
+      213: -7653133754202175848
+    second: Lily_115
+  - first:
+      213: 5245751452776029698
+    second: Lily_116
+  - first:
+      213: -2863238671752277929
+    second: Lily_117
+  - first:
+      213: 1086167969793182801
+    second: Lily_118
+  - first:
+      213: -1227781142223219840
+    second: Lily_119
+  - first:
+      213: -4192594654039865799
+    second: Lily_120
+  - first:
+      213: 756282617699386248
+    second: Lily_121
+  - first:
+      213: 7081645026371149260
+    second: Lily_122
+  - first:
+      213: -43247635121412481
+    second: Lily_123
+  - first:
+      213: 6939661960514395967
+    second: Lily_124
+  - first:
+      213: 1769047364706062870
+    second: Lily_125
+  - first:
+      213: 4661022857624322418
+    second: Lily_126
+  - first:
+      213: 165788464327787989
+    second: Lily_127
+  - first:
+      213: -6334793448340793162
+    second: Lily_128
+  - first:
+      213: 6660388666179292326
+    second: Lily_129
+  - first:
+      213: -5286489007820011611
+    second: Lily_130
+  - first:
+      213: 992530460331178282
+    second: Lily_131
+  - first:
+      213: -5915639704662821036
+    second: Lily_132
+  - first:
+      213: -5030075349966952215
+    second: Lily_133
+  - first:
+      213: -1121809722741889251
+    second: Lily_134
+  - first:
+      213: 3516220946699461457
+    second: Lily_135
+  - first:
+      213: -4974466284813848468
+    second: Lily_136
+  - first:
+      213: -1523967949113980590
+    second: Lily_137
+  - first:
+      213: -8506679691372901847
+    second: Lily_138
+  - first:
+      213: -5588506982630983894
+    second: Lily_139
+  - first:
+      213: 3156348586151328438
+    second: Lily_140
+  - first:
+      213: 7037252723770770965
+    second: Lily_141
+  - first:
+      213: 5612992465671814986
+    second: Lily_142
+  - first:
+      213: -4723911086319556616
+    second: Lily_143
+  - first:
+      213: 1098468145914094704
+    second: Lily_144
+  - first:
+      213: -4293035818502422794
+    second: Lily_145
+  - first:
+      213: -4460880754280909944
+    second: Lily_146
+  - first:
+      213: 2424176732405445383
+    second: Lily_147
+  - first:
+      213: -8219427205761036555
+    second: Lily_148
+  - first:
+      213: 5881030783996151667
+    second: Lily_149
+  - first:
+      213: 2771627633609228134
+    second: Lily_150
+  - first:
+      213: 7868560013065866984
+    second: Lily_151
+  - first:
+      213: -5149846728201112923
+    second: Lily_152
+  - first:
+      213: 8768122827369986968
+    second: Lily_153
+  - first:
+      213: 7670357498878770022
+    second: Lily_154
+  - first:
+      213: 1695484695465426666
+    second: Lily_155
+  - first:
+      213: -815598367807132229
+    second: Lily_156
+  - first:
+      213: 8398382203780492586
+    second: Lily_157
+  - first:
+      213: -8136734192103878593
+    second: Lily_158
+  - first:
+      213: 4775432057609591462
+    second: Lily_159
+  - first:
+      213: 2472756774355152666
+    second: Lily_160
+  - first:
+      213: 7452261837329115972
+    second: Lily_161
+  - first:
+      213: 6462021877986418111
+    second: Lily_162
+  - first:
+      213: -8891199789511721931
+    second: Lily_163
+  - first:
+      213: 6381892324868556190
+    second: Lily_164
+  - first:
+      213: -9119992722322164805
+    second: Lily_165
+  - first:
+      213: 7565580278443227433
+    second: Lily_166
+  - first:
+      213: -6033467994719298238
+    second: Lily_167
+  - first:
+      213: -6516810813270503254
+    second: Lily_168
+  - first:
+      213: -7926481927102173072
+    second: Lily_169
+  - first:
+      213: -4805540519032659172
+    second: Lily_170
+  - first:
+      213: -7395743406492903211
+    second: Lily_171
+  - first:
+      213: 8510494132702529083
+    second: Lily_172
+  - first:
+      213: 1335171109944137503
+    second: Lily_173
+  - first:
+      213: -738592349543374473
+    second: Lily_174
+  - first:
+      213: -8721838245017105658
+    second: Lily_175
+  - first:
+      213: -3601503219767779118
+    second: Lily_176
+  - first:
+      213: 2763520655409252291
+    second: Lily_177
+  - first:
+      213: 4359591553831239015
+    second: Lily_178
+  - first:
+      213: -5214467784212566032
+    second: Lily_179
+  - first:
+      213: -794551725134836540
+    second: Lily_180
+  - first:
+      213: 4424724045942850157
+    second: Lily_181
+  - first:
+      213: 4154163450932583717
+    second: Lily_182
+  - first:
+      213: -5882618914948357832
+    second: Lily_183
+  - first:
+      213: 2459794871229210092
+    second: Lily_184
+  - first:
+      213: -8228176235067403087
+    second: Lily_185
+  - first:
+      213: -7133401244748774453
+    second: Lily_186
+  - first:
+      213: 1990984244217402089
+    second: Lily_187
+  - first:
+      213: -1933744060745090308
+    second: Lily_188
+  - first:
+      213: -5605822825805064085
+    second: Lily_189
+  - first:
+      213: -724281127958551611
+    second: Lily_190
+  - first:
+      213: -2382907910350943882
+    second: Lily_191
+  - first:
+      213: 5171138524833888639
+    second: Lily_192
+  - first:
+      213: 165717626579432624
+    second: Lily_193
+  - first:
+      213: -1360525556105521777
+    second: Lily_194
+  - first:
+      213: -2544604868560128120
+    second: Lily_195
+  - first:
+      213: 8252131108708955469
+    second: Lily_196
+  - first:
+      213: 9016069329219722865
+    second: Lily_197
+  - first:
+      213: -6472651498722530588
+    second: Lily_198
+  - first:
+      213: -871480927403046270
+    second: Lily_199
+  - first:
+      213: -7723239101572056026
+    second: Lily_200
+  - first:
+      213: -6694075072103978616
+    second: Lily_201
+  - first:
+      213: -3822996156631656869
+    second: Lily_202
+  - first:
+      213: 3475944935494079277
+    second: Lily_203
+  - first:
+      213: 792513401425487747
+    second: Lily_204
+  - first:
+      213: -797538643053009498
+    second: Lily_205
+  - first:
+      213: -6833257687703493152
+    second: Lily_206
+  - first:
+      213: -8352134687779998194
+    second: Lily_207
+  - first:
+      213: -4077216209840456646
+    second: Lily_208
+  - first:
+      213: 4589114656084219470
+    second: Lily_209
+  - first:
+      213: 8440450716874250423
+    second: Lily_210
+  - first:
+      213: -3343235148962479459
+    second: Lily_211
+  - first:
+      213: 6360072921860698542
+    second: Lily_212
+  - first:
+      213: 7581075111201771070
+    second: Lily_213
+  - first:
+      213: 1492479581360731814
+    second: Lily_214
+  - first:
+      213: 3012114814268319246
+    second: Lily_215
+  - first:
+      213: -4664958354435692896
+    second: Lily_216
+  - first:
+      213: -7992294924716617057
+    second: Lily_217
+  - first:
+      213: -8533969979573753454
+    second: Lily_218
+  - first:
+      213: 8485792895317821004
+    second: Lily_219
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lily_0
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 610
+        width: 93
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cab8c0e9e25aee0800000000000000
+      internalID: -1250542065175253887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_1
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 665
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a959a9db47fbf1820800000000000000
+      internalID: 2891239993913283994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_2
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 644
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a7913e712612aa0800000000000000
+      internalID: -6187556558296483322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_3
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 541
+        width: 137
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9157ac9fbcea3180800000000000000
+      internalID: -9134728586456510054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_4
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 643
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2740cac924e0627b0800000000000000
+      internalID: -5249492636394584974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_5
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 551
+        width: 93
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2659175072e8185c0800000000000000
+      internalID: -4214931477995874974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_6
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 626
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff714135ea0acf670800000000000000
+      internalID: 8573904461185161215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_7
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 642
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00b192192e234ff0800000000000000
+      internalID: -53148016658239474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_8
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 616
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d3ad30b12f83df0800000000000000
+      internalID: -200143985575314033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_9
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 624
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e56f2cf1eaf621e0800000000000000
+      internalID: -2222813517555210783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_10
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 642
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d03e9d619cbd3e10800000000000000
+      internalID: 2179105127512551640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_11
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 649
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8818cfc930ac29e80800000000000000
+      internalID: -8173248256856522360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_12
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 532
+        width: 71
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3888f83d5a1f54a0800000000000000
+      internalID: -6602529541011765190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_13
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 594
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971d92d4752500d10800000000000000
+      internalID: 2089760762010128761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_14
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 624
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca3140596fb8d790800000000000000
+      internalID: -7505038319974008119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_15
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 526
+        width: 140
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71da4b2e04b6fdd90800000000000000
+      internalID: -7070814963522818793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_16
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 630
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b0f03cce56c98e0800000000000000
+      internalID: -1685360092984177890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_17
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 626
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0658984bccc786f40800000000000000
+      internalID: 5721960545218299232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_18
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 618
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b2501ae4e128f20800000000000000
+      internalID: 3423331989812751139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_19
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 621
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8300fa5895c241af0800000000000000
+      internalID: -426667301686804424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_20
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 616
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ae99cef5ecdf4f0800000000000000
+      internalID: -793251047960614281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_21
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 610
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83eb18c2d9c17470800000000000000
+      internalID: 8390709487905530765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_22
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 624
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4befd184ea5000c10800000000000000
+      internalID: 2017618879154355892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_23
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 626
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3343a8ff70859300800000000000000
+      internalID: 258253840764322619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_24
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 616
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4734abed13559200800000000000000
+      internalID: 186146347578308429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_25
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 612
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0418ca73169681bf0800000000000000
+      internalID: -353416704481787584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_26
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 618
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7744d0603a56fe7f0800000000000000
+      internalID: -581134076051897225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_27
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 592
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a0fdbe125f4a010800000000000000
+      internalID: 1199352926827383361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_28
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 580
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68264f718eebc8750800000000000000
+      internalID: 6308627082082804358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_29
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 629
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00b7b9d1e8244970800000000000000
+      internalID: 8738154127491051534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_30
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 626
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad72621fb09d4fbb0800000000000000
+      internalID: -4903055448985950246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_31
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 624
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5329be0fe75c2b5b0800000000000000
+      internalID: -5353999857991577035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_32
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 592
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3e5cacd1234ea70800000000000000
+      internalID: 8855257870854644651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_33
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 594
+        width: 82
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b149f6cc88c24e910800000000000000
+      internalID: 1865665111695266843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_34
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 598
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a421ea29e7b89db0800000000000000
+      internalID: -4784872392006490970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_35
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 615
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe27653fa78acc000800000000000000
+      internalID: 57606141270979311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_36
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 602
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d0381c3a36457f0800000000000000
+      internalID: -624764893320245964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_37
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 600
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3f27bc3515af5d0800000000000000
+      internalID: -3028018379115793429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_38
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 602
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d340a8a791cf99130800000000000000
+      internalID: 3574164965655446589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_39
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 570
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb65f9c1d5e723a0800000000000000
+      internalID: -6690126032236352545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_40
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 594
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e841bf6e69c1b70800000000000000
+      internalID: 8871131284812107382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_41
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 610
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ffd3b63d7ccf290800000000000000
+      internalID: -7855183939189735585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_42
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 602
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731a43e6307b50cc0800000000000000
+      internalID: -3745386289726971593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_43
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 597
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070696e7524c832d0800000000000000
+      internalID: -3298671061735219088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_44
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 610
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec0f25f64ba5fd30800000000000000
+      internalID: 4464662926857276655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_45
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 611
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afa8674abe08ed10800000000000000
+      internalID: 2154988614921531299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_46
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 614
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2b4240378313720800000000000000
+      internalID: 2824100507979920054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_47
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 606
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7512babd430e9b480800000000000000
+      internalID: -8882822272383245993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_48
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 608
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286106ec50afd6bc0800000000000000
+      internalID: -3788096808704534910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_49
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 600
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e2882cfe1d435d0800000000000000
+      internalID: -3083609017150853518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_50
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 584
+        width: 54
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b824104d3b98dc70800000000000000
+      internalID: 8996110943042939057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_51
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 578
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c9a0fd0b9594810800000000000000
+      internalID: 1750028546401279008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_52
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 612
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3331c650fbd730f0800000000000000
+      internalID: -1137198555593624770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_53
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 532
+        width: 92
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa14c42e85b93ef0800000000000000
+      internalID: -127871492296533256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_54
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 566
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935f34723fd5a0e90800000000000000
+      internalID: -7058726167032629959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_55
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 558
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1742a2883b975210800000000000000
+      internalID: 1321695682668676890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_56
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 577
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1d753db202f9f70800000000000000
+      internalID: 9196104336715272699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_57
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 584
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8aa2f9ac71d3b40800000000000000
+      internalID: 5421515685445150973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_58
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 562
+        width: 53
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8532b05219def8e50800000000000000
+      internalID: 6813925968882377560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_59
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 532
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18726889f3b4ce370800000000000000
+      internalID: 8353134145379379073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_60
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 594
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9fa372a5c4bc640800000000000000
+      internalID: 5101254953016162778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_61
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 562
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0fa1013e8fa7b50800000000000000
+      internalID: 6591854658721607906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_62
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 594
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9917dcbf16b777f30800000000000000
+      internalID: 4573259607384617369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_63
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 592
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe43771f4fdfd170800000000000000
+      internalID: 8205522576881176312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_64
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 592
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da2df7a964728540800000000000000
+      internalID: 5008693732728187608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_65
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 584
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e449330ae901e780800000000000000
+      internalID: -8655626108148300567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_66
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 578
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedb7916e95d261b0800000000000000
+      internalID: -5664730505059779089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_67
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 566
+        width: 56
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceae494f3f7480b70800000000000000
+      internalID: 8865414979584846572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_68
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 548
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a88ac8e97a1ac00800000000000000
+      internalID: 910192899112077969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_69
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 578
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ec9632c392064a0800000000000000
+      internalID: -6602231715456233946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_70
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 578
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144a95cbd63f4c3a0800000000000000
+      internalID: -6645919497455033279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_71
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 576
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac480f146557a7dc0800000000000000
+      internalID: -3640468335441705782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_72
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 578
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f005010482c03f0800000000000000
+      internalID: -933326767155835020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_73
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 562
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbbbee722ba746b0800000000000000
+      internalID: -5312089070813594631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_74
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 530
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36311474152a49f90800000000000000
+      internalID: -6947749855154334877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_75
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 568
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2166ad7e62c0ef60800000000000000
+      internalID: 8061657112803434798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_76
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 554
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b110a1e9ff7cc170800000000000000
+      internalID: 8200069732743778743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_77
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 560
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b2cb16e833f4230800000000000000
+      internalID: 3625172911674633078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_78
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 577
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad032df38886528c0800000000000000
+      internalID: -4024695757590089510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_79
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 580
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b39ed4ab6775ed0800000000000000
+      internalID: -2425339331772597352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_80
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 538
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b68d97a5d3b6a70800000000000000
+      internalID: 8821211753935825721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_81
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 578
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0b4bcde65b6aae0800000000000000
+      internalID: -1538342734946586442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_82
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 530
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b3216ee0ac8d980800000000000000
+      internalID: -8513832930205615258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_83
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 574
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c87f0adf12917e0800000000000000
+      internalID: -1794365603319411648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_84
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 578
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4043bb176790bf0800000000000000
+      internalID: -357624464555113239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_85
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 550
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8cdd37b02e6acb0800000000000000
+      internalID: -4852943009628698406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_86
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 564
+        width: 42
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc892983cf1d1010800000000000000
+      internalID: 1161119203611741438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_87
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 564
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3256bde52092175b0800000000000000
+      internalID: -5372467790318181085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_88
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 530
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca2f7cfc6aaa6ea0800000000000000
+      internalID: -5878698978509378873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_89
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 562
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d95be90e07742d0800000000000000
+      internalID: -3294540492360540824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_90
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 564
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82658fe7a6381f400800000000000000
+      internalID: 356210338958956072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_91
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 552
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29423371933505040800000000000000
+      internalID: 4634295521231709330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_92
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 542
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8afff5647d07d3f0800000000000000
+      internalID: -876216808921630066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_93
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 560
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0a81b7633e46160800000000000000
+      internalID: 7017983942483026102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_94
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 536
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986e35c5df95c7840800000000000000
+      internalID: 5223148612553533065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_95
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 562
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbac19fca945e930800000000000000
+      internalID: 4171821637091240913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_96
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 536
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07919fea59621be0800000000000000
+      internalID: -1508027085928425718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_97
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 560
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4c306f6f4c01da0800000000000000
+      internalID: -5976060140552207116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_98
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 562
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedb41a5a1a786170800000000000000
+      internalID: 8171915777462812138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_99
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 560
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cabbfbadb8fa3480800000000000000
+      internalID: -8918542618535937343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_100
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 564
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3f7c3c21ebff570800000000000000
+      internalID: 8502723609302135757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_101
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 564
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f44bb2316c4c480800000000000000
+      internalID: -8879754779627860165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_102
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 564
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e536fc1136f90f0800000000000000
+      internalID: -1108058055164862924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_103
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 546
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d21dbad91b81a7a0800000000000000
+      internalID: -6367655454964903213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_104
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 530
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d726851b2568d21c0800000000000000
+      internalID: -4526814360716680579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_105
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 524
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c480e3ff3cc1b350800000000000000
+      internalID: 6030825951072388290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_106
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 548
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fef61cebf30efd0800000000000000
+      internalID: -2314780119946760307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_107
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 546
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6393ffca90359b0800000000000000
+      internalID: -5092716115004934468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_108
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 546
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3728e37abd3f1ebe0800000000000000
+      internalID: -1449609480307309965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_109
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 528
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb93c15f43011e40800000000000000
+      internalID: 5625281048771533757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_110
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 548
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f91d431267a0ea80800000000000000
+      internalID: -8439561662019855883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_111
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 530
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19ef36f60d844c00800000000000000
+      internalID: 883986487912163612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_112
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 544
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc3f92a80be0efc0800000000000000
+      internalID: -3467513290754671421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_113
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 532
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad20c816b0071dc0800000000000000
+      internalID: -3668462589370683991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_114
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 546
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9222fd0e807afc0800000000000000
+      internalID: -3483806024838534670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_115
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 532
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8964a3a066b9ac590800000000000000
+      internalID: -7653133754202175848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_116
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 546
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e54b23727acc840800000000000000
+      internalID: 5245751452776029698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_117
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 544
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7505b0f199bb348d0800000000000000
+      internalID: -2863238671752277929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_118
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 546
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c0ee58308d21f00800000000000000
+      internalID: 1086167969793182801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_119
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 546
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0839cd36e8b06fee0800000000000000
+      internalID: -1227781142223219840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_120
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 530
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93680ce1069e0d5c0800000000000000
+      internalID: -4192594654039865799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_121
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 544
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88346c9a80bde7a00800000000000000
+      internalID: 756282617699386248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_122
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 546
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd934e91ae074260800000000000000
+      internalID: 7081645026371149260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_123
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 546
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f766637418a566ff0800000000000000
+      internalID: -43247635121412481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_124
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 518
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f50c109c1ae4060800000000000000
+      internalID: 6939661960514395967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_125
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 517
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6125524943bec8810800000000000000
+      internalID: 1769047364706062870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_126
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 528
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2718ca608974fa040800000000000000
+      internalID: 4661022857624322418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_127
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 518
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d58d1cdabffc4200800000000000000
+      internalID: 165788464327787989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 2074
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8dc220cea4618a0800000000000000
+      internalID: -6334793448340793162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_129
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 520
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac87a124347e6c50800000000000000
+      internalID: 6660388666179292326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_130
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 417
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a781e3a14e92a6b0800000000000000
+      internalID: -5286489007820011611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_131
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 305
+        width: 76
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a297bcce13d26cd00800000000000000
+      internalID: 992530460331178282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_132
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 128
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4573060f70d67eda0800000000000000
+      internalID: -5915639704662821036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_133
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 136
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e865c3ae15913ab0800000000000000
+      internalID: -5030075349966952215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_134
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 132
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17e36230088e60f0800000000000000
+      internalID: -1121809722741889251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_135
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 83
+        width: 132
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1532fcf32502cc030800000000000000
+      internalID: 3516220946699461457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_136
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c607382154527fab0800000000000000
+      internalID: -4974466284813848468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_137
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 90
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2590bff7937c9dae0800000000000000
+      internalID: -1523967949113980590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_138
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 126
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a40b914e332f980800000000000000
+      internalID: -8506679691372901847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_139
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 127
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a277d7b2282a172b0800000000000000
+      internalID: -5588506982630983894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_140
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 128
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba3bd8e05a9dcb20800000000000000
+      internalID: 3156348586151328438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_141
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 120
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516c10b311859a160800000000000000
+      internalID: 7037252723770770965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_142
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 130
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fff4b98ea55ed40800000000000000
+      internalID: 5612992465671814986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_143
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 126
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7a46535eb417eb0800000000000000
+      internalID: -4723911086319556616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_144
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 128
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074aa4275fa8e3f00800000000000000
+      internalID: 1098468145914094704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_145
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 112
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe72262ba21c64c0800000000000000
+      internalID: -4293035818502422794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_146
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 108
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883b5b7b694c712c0800000000000000
+      internalID: -4460880754280909944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_147
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 73
+        width: 54
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7033bcfe4e764a120800000000000000
+      internalID: 2424176732405445383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_148
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 55
+        width: 29
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe8e67318abeed80800000000000000
+      internalID: -8219427205761036555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_149
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 77
+        width: 80
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3774a39c65e9d9150800000000000000
+      internalID: 5881030783996151667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_150
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 31
+        width: 345
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f3fe6e5acc67620800000000000000
+      internalID: 2771627633609228134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_151
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 105
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee42a874adb23d60800000000000000
+      internalID: 7868560013065866984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_152
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 110
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a27ddd8fa11888b0800000000000000
+      internalID: -5149846728201112923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_153
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 77
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bb1688141aea970800000000000000
+      internalID: 8768122827369986968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_154
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 77
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b3ce48185927a60800000000000000
+      internalID: 7670357498878770022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_155
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 98
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeef353f852978710800000000000000
+      internalID: 1695484695465426666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_156
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 109
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbda77f0b996ea4f0800000000000000
+      internalID: -815598367807132229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_157
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 110
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d6c482e1c0d8470800000000000000
+      internalID: 8398382203780492586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_158
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f309fdfcc53841f80800000000000000
+      internalID: -8136734192103878593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_159
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 112
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa15d2b72eb54240800000000000000
+      internalID: 4775432057609591462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_160
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 98
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f216f5f2ff05220800000000000000
+      internalID: 2472756774355152666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_161
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 113
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ba33348a0cb6760800000000000000
+      internalID: 7452261837329115972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_162
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 112
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdde2829a6bda950800000000000000
+      internalID: 6462021877986418111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_163
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 81
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c302726ec1c9480800000000000000
+      internalID: -8891199789511721931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_164
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 94
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95059ab149019850800000000000000
+      internalID: 6381892324868556190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_165
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 71
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3f6d750f64f6180800000000000000
+      internalID: -9119992722322164805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_166
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 63
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9293f48dd275ef860800000000000000
+      internalID: 7565580278443227433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_167
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d511353d0d44ca0800000000000000
+      internalID: -6033467994719298238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_168
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 91
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa05696c713af85a0800000000000000
+      internalID: -6516810813270503254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_169
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 75
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07075800faa7ff190800000000000000
+      internalID: -7926481927102173072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_170
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 93
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13ef49db5a4f4db0800000000000000
+      internalID: -4805540519032659172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_171
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 85
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d89d0e5e8a0d5990800000000000000
+      internalID: -7395743406492903211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_172
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 95
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36c7cab2595b1670800000000000000
+      internalID: 8510494132702529083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_173
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 75
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17959aec0b778210800000000000000
+      internalID: 1335171109944137503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_174
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 103
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77165abdb2effb5f0800000000000000
+      internalID: -738592349543374473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_175
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 99
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bc651935ec5f680800000000000000
+      internalID: -8721838245017105658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_176
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 69
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0e05837e3e40ec0800000000000000
+      internalID: -3601503219767779118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_177
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 101
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c78f13f46ff95620800000000000000
+      internalID: 2763520655409252291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_178
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 95
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d77eb8b61608c30800000000000000
+      internalID: 4359591553831239015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_179
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 95
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffaa4d7d2d72a7b0800000000000000
+      internalID: -5214467784212566032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_180
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 93
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc0aab6a6f29f4f0800000000000000
+      internalID: -794551725134836540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_181
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 89
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d628d8b9317c76d30800000000000000
+      internalID: 4424724045942850157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_182
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 37
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d5fbf16ad86a930800000000000000
+      internalID: 4154163450932583717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_183
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 92
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8316289a34dbc5ea0800000000000000
+      internalID: -5882618914948357832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_184
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 79
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedd1ff1762f22220800000000000000
+      internalID: 2459794871229210092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_185
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 71
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b41f771f45afcd80800000000000000
+      internalID: -8228176235067403087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_186
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 73
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc38b6ebc51110d90800000000000000
+      internalID: -7133401244748774453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_187
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 79
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e25af51f9561ab10800000000000000
+      internalID: 1990984244217402089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_188
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 66
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa74cca506f925e0800000000000000
+      internalID: -1933744060745090308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_189
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 86
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68dc1247dd1432b0800000000000000
+      internalID: -5605822825805064085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_190
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 79
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3e28ac626d2f5f0800000000000000
+      internalID: -724281127958551611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_191
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 81
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679401771e53eeed0800000000000000
+      internalID: -2382907910350943882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_192
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 78
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79bf09271393c740800000000000000
+      internalID: 5171138524833888639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_193
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 67
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4b949ad4fbc4200800000000000000
+      internalID: 165717626579432624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_194
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f855d7017317e1de0800000000000000
+      internalID: -1360525556105521777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_195
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 73
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8877ebb9a5fbfacd0800000000000000
+      internalID: -2544604868560128120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_196
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 69
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d453c8e8585758270800000000000000
+      internalID: 8252131108708955469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_197
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 66
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e9f6629438f1d70800000000000000
+      internalID: 9016069329219722865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_198
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 83
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea6eb761c58c26a0800000000000000
+      internalID: -6472651498722530588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_199
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 73
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a0d9db6b0e7e3f0800000000000000
+      internalID: -871480927403046270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_200
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 73
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cf363e4fa81d490800000000000000
+      internalID: -7723239101572056026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_201
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 77
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889e17b403ed913a0800000000000000
+      internalID: -6694075072103978616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_202
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 73
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56594a204df1fac0800000000000000
+      internalID: -3822996156631656869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_203
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 62
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2351f2a0890d3030800000000000000
+      internalID: 3475944935494079277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_204
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 80
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387e3bb5db29ffa00800000000000000
+      internalID: 792513401425487747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_205
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 71
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5ad2664d29ee4f0800000000000000
+      internalID: -797538643053009498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_206
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 73
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5e9b156546b21a0800000000000000
+      internalID: -6833257687703493152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_207
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 59
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06b7a2c0c1471c80800000000000000
+      internalID: -8352134687779998194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_208
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 49
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cbefb8571da67c0800000000000000
+      internalID: -4077216209840456646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_209
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 73
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46507d277fcfaf30800000000000000
+      internalID: 4589114656084219470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_210
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 71
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b81b732531822570800000000000000
+      internalID: 8440450716874250423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_211
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 63
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92cd7168517a91d0800000000000000
+      internalID: -3343235148962479459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_212
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1761510a4834850800000000000000
+      internalID: 6360072921860698542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_213
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e8cbab5a3653960800000000000000
+      internalID: 7581075111201771070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_214
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6b781954a56b410800000000000000
+      internalID: 1492479581360731814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_215
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 61
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06a727f67e2dc920800000000000000
+      internalID: 3012114814268319246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_216
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 37
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6aed7b71db24fb0800000000000000
+      internalID: -4664958354435692896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_217
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 47
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92db186c1aa51190800000000000000
+      internalID: -7992294924716617057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_218
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 33
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299a8abb48f319980800000000000000
+      internalID: -8533969979573753454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lily_219
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 31
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46c3fabda793c570800000000000000
+      internalID: 8485792895317821004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lily_0: -1250542065175253887
+      Lily_1: 2891239993913283994
+      Lily_10: 2179105127512551640
+      Lily_100: 8502723609302135757
+      Lily_101: -8879754779627860165
+      Lily_102: -1108058055164862924
+      Lily_103: -6367655454964903213
+      Lily_104: -4526814360716680579
+      Lily_105: 6030825951072388290
+      Lily_106: -2314780119946760307
+      Lily_107: -5092716115004934468
+      Lily_108: -1449609480307309965
+      Lily_109: 5625281048771533757
+      Lily_11: -8173248256856522360
+      Lily_110: -8439561662019855883
+      Lily_111: 883986487912163612
+      Lily_112: -3467513290754671421
+      Lily_113: -3668462589370683991
+      Lily_114: -3483806024838534670
+      Lily_115: -7653133754202175848
+      Lily_116: 5245751452776029698
+      Lily_117: -2863238671752277929
+      Lily_118: 1086167969793182801
+      Lily_119: -1227781142223219840
+      Lily_12: -6602529541011765190
+      Lily_120: -4192594654039865799
+      Lily_121: 756282617699386248
+      Lily_122: 7081645026371149260
+      Lily_123: -43247635121412481
+      Lily_124: 6939661960514395967
+      Lily_125: 1769047364706062870
+      Lily_126: 4661022857624322418
+      Lily_127: 165788464327787989
+      Lily_128: -6334793448340793162
+      Lily_129: 6660388666179292326
+      Lily_13: 2089760762010128761
+      Lily_130: -5286489007820011611
+      Lily_131: 992530460331178282
+      Lily_132: -5915639704662821036
+      Lily_133: -5030075349966952215
+      Lily_134: -1121809722741889251
+      Lily_135: 3516220946699461457
+      Lily_136: -4974466284813848468
+      Lily_137: -1523967949113980590
+      Lily_138: -8506679691372901847
+      Lily_139: -5588506982630983894
+      Lily_14: -7505038319974008119
+      Lily_140: 3156348586151328438
+      Lily_141: 7037252723770770965
+      Lily_142: 5612992465671814986
+      Lily_143: -4723911086319556616
+      Lily_144: 1098468145914094704
+      Lily_145: -4293035818502422794
+      Lily_146: -4460880754280909944
+      Lily_147: 2424176732405445383
+      Lily_148: -8219427205761036555
+      Lily_149: 5881030783996151667
+      Lily_15: -7070814963522818793
+      Lily_150: 2771627633609228134
+      Lily_151: 7868560013065866984
+      Lily_152: -5149846728201112923
+      Lily_153: 8768122827369986968
+      Lily_154: 7670357498878770022
+      Lily_155: 1695484695465426666
+      Lily_156: -815598367807132229
+      Lily_157: 8398382203780492586
+      Lily_158: -8136734192103878593
+      Lily_159: 4775432057609591462
+      Lily_16: -1685360092984177890
+      Lily_160: 2472756774355152666
+      Lily_161: 7452261837329115972
+      Lily_162: 6462021877986418111
+      Lily_163: -8891199789511721931
+      Lily_164: 6381892324868556190
+      Lily_165: -9119992722322164805
+      Lily_166: 7565580278443227433
+      Lily_167: -6033467994719298238
+      Lily_168: -6516810813270503254
+      Lily_169: -7926481927102173072
+      Lily_17: 5721960545218299232
+      Lily_170: -4805540519032659172
+      Lily_171: -7395743406492903211
+      Lily_172: 8510494132702529083
+      Lily_173: 1335171109944137503
+      Lily_174: -738592349543374473
+      Lily_175: -8721838245017105658
+      Lily_176: -3601503219767779118
+      Lily_177: 2763520655409252291
+      Lily_178: 4359591553831239015
+      Lily_179: -5214467784212566032
+      Lily_18: 3423331989812751139
+      Lily_180: -794551725134836540
+      Lily_181: 4424724045942850157
+      Lily_182: 4154163450932583717
+      Lily_183: -5882618914948357832
+      Lily_184: 2459794871229210092
+      Lily_185: -8228176235067403087
+      Lily_186: -7133401244748774453
+      Lily_187: 1990984244217402089
+      Lily_188: -1933744060745090308
+      Lily_189: -5605822825805064085
+      Lily_19: -426667301686804424
+      Lily_190: -724281127958551611
+      Lily_191: -2382907910350943882
+      Lily_192: 5171138524833888639
+      Lily_193: 165717626579432624
+      Lily_194: -1360525556105521777
+      Lily_195: -2544604868560128120
+      Lily_196: 8252131108708955469
+      Lily_197: 9016069329219722865
+      Lily_198: -6472651498722530588
+      Lily_199: -871480927403046270
+      Lily_2: -6187556558296483322
+      Lily_20: -793251047960614281
+      Lily_200: -7723239101572056026
+      Lily_201: -6694075072103978616
+      Lily_202: -3822996156631656869
+      Lily_203: 3475944935494079277
+      Lily_204: 792513401425487747
+      Lily_205: -797538643053009498
+      Lily_206: -6833257687703493152
+      Lily_207: -8352134687779998194
+      Lily_208: -4077216209840456646
+      Lily_209: 4589114656084219470
+      Lily_21: 8390709487905530765
+      Lily_210: 8440450716874250423
+      Lily_211: -3343235148962479459
+      Lily_212: 6360072921860698542
+      Lily_213: 7581075111201771070
+      Lily_214: 1492479581360731814
+      Lily_215: 3012114814268319246
+      Lily_216: -4664958354435692896
+      Lily_217: -7992294924716617057
+      Lily_218: -8533969979573753454
+      Lily_219: 8485792895317821004
+      Lily_22: 2017618879154355892
+      Lily_23: 258253840764322619
+      Lily_24: 186146347578308429
+      Lily_25: -353416704481787584
+      Lily_26: -581134076051897225
+      Lily_27: 1199352926827383361
+      Lily_28: 6308627082082804358
+      Lily_29: 8738154127491051534
+      Lily_3: -9134728586456510054
+      Lily_30: -4903055448985950246
+      Lily_31: -5353999857991577035
+      Lily_32: 8855257870854644651
+      Lily_33: 1865665111695266843
+      Lily_34: -4784872392006490970
+      Lily_35: 57606141270979311
+      Lily_36: -624764893320245964
+      Lily_37: -3028018379115793429
+      Lily_38: 3574164965655446589
+      Lily_39: -6690126032236352545
+      Lily_4: -5249492636394584974
+      Lily_40: 8871131284812107382
+      Lily_41: -7855183939189735585
+      Lily_42: -3745386289726971593
+      Lily_43: -3298671061735219088
+      Lily_44: 4464662926857276655
+      Lily_45: 2154988614921531299
+      Lily_46: 2824100507979920054
+      Lily_47: -8882822272383245993
+      Lily_48: -3788096808704534910
+      Lily_49: -3083609017150853518
+      Lily_5: -4214931477995874974
+      Lily_50: 8996110943042939057
+      Lily_51: 1750028546401279008
+      Lily_52: -1137198555593624770
+      Lily_53: -127871492296533256
+      Lily_54: -7058726167032629959
+      Lily_55: 1321695682668676890
+      Lily_56: 9196104336715272699
+      Lily_57: 5421515685445150973
+      Lily_58: 6813925968882377560
+      Lily_59: 8353134145379379073
+      Lily_6: 8573904461185161215
+      Lily_60: 5101254953016162778
+      Lily_61: 6591854658721607906
+      Lily_62: 4573259607384617369
+      Lily_63: 8205522576881176312
+      Lily_64: 5008693732728187608
+      Lily_65: -8655626108148300567
+      Lily_66: -5664730505059779089
+      Lily_67: 8865414979584846572
+      Lily_68: 910192899112077969
+      Lily_69: -6602231715456233946
+      Lily_7: -53148016658239474
+      Lily_70: -6645919497455033279
+      Lily_71: -3640468335441705782
+      Lily_72: -933326767155835020
+      Lily_73: -5312089070813594631
+      Lily_74: -6947749855154334877
+      Lily_75: 8061657112803434798
+      Lily_76: 8200069732743778743
+      Lily_77: 3625172911674633078
+      Lily_78: -4024695757590089510
+      Lily_79: -2425339331772597352
+      Lily_8: -200143985575314033
+      Lily_80: 8821211753935825721
+      Lily_81: -1538342734946586442
+      Lily_82: -8513832930205615258
+      Lily_83: -1794365603319411648
+      Lily_84: -357624464555113239
+      Lily_85: -4852943009628698406
+      Lily_86: 1161119203611741438
+      Lily_87: -5372467790318181085
+      Lily_88: -5878698978509378873
+      Lily_89: -3294540492360540824
+      Lily_9: -2222813517555210783
+      Lily_90: 356210338958956072
+      Lily_91: 4634295521231709330
+      Lily_92: -876216808921630066
+      Lily_93: 7017983942483026102
+      Lily_94: 5223148612553533065
+      Lily_95: 4171821637091240913
+      Lily_96: -1508027085928425718
+      Lily_97: -5976060140552207116
+      Lily_98: 8171915777462812138
+      Lily_99: -8918542618535937343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
