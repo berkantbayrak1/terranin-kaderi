@@ -49,7 +49,9 @@ namespace Terra
         private bool AtSea => water == Water.Neriva;
         private Station[] Route => AtSea ? Bay : Marsh;
         private Station Focus => Route[station];
-        private bool AtPoint => Vector2.Distance(explorer, Focus.point) < 64;
+        private Vector2 TargetPoint => FreeSurvey ? Focus.point : AtSea ? Bay[Story.number-1].point :
+            Story.number==3 ? new Vector2(480,451) : Marsh[Story.number-1].point;
+        private bool AtPoint => Vector2.Distance(explorer, TargetPoint) < 64;
         private static string Species(Life id) => Names[(int)id];
 
         private void EnterWater(Water region)
@@ -67,6 +69,8 @@ namespace Terra
             station = 0;
             waterTime = 0;
             BeginSurvey();
+            if (!FreeSurvey && Story.number>1)
+                explorer = AtSea ? Bay[Story.number-2].point : Marsh[Story.number-2].point;
         }
 
         private void BeginSurvey()
@@ -81,8 +85,7 @@ namespace Terra
         {
             water = Water.None;
             meadow.sceneCamera.cullingMask = previousMask;
-            // The full route resumes at the pond. A menu visit returns to the title.
-            if (run.Stage == Stage.Result) run.Continue();
+            steering = seekStation = false;
         }
 
         private void TravelOn()
@@ -104,20 +107,29 @@ namespace Terra
 
         private void FindStation()
         {
-            if (AtPoint) { survey = Survey.Match; return; }
-            destination = Focus.point;
+            if (AtPoint) { InspectWater(); return; }
+            destination = TargetPoint;
             seekStation = steering = true;
+        }
+
+        private void InspectWater()
+        {
+            steering = seekStation = false;
+            scroll = Vector2.zero;
+            if (FreeSurvey) survey = Survey.Match;
+            else run.Observe();
         }
 
         private void TickWater(Keyboard k)
         {
             waterTime += Time.deltaTime;
             bool enter = k != null && (k.enterKey.wasPressedThisFrame || k.numpadEnterKey.wasPressedThisFrame);
-            if (k != null && k.rKey.wasPressedThisFrame) { EnterWater(water); return; }
+            if (k != null && k.rKey.wasPressedThisFrame) { if (FreeSurvey) EnterWater(water); else Restart(); return; }
             if (k != null && k.escapeKey.wasPressedThisFrame)
             {
                 if (survey == Survey.Match) survey = Survey.Explore;
-                else if (run.Stage == Stage.Title) ExitWater();
+                else if (FreeSurvey) ExitWater();
+                else Home();
                 return;
             }
             if (survey == Survey.Match)
@@ -143,7 +155,7 @@ namespace Terra
             if (steering && Vector2.Distance(explorer, destination) < 2)
             {
                 steering = false;
-                if (seekStation) survey = Survey.Match;
+                if (seekStation) InspectWater();
             }
         }
     }

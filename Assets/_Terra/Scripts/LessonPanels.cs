@@ -16,7 +16,7 @@ namespace Terra
         private void Retry()
         {
             run.Retry();
-            ResetMeadow();
+            PrepareEvent();
         }
 
         private void Shortcuts(Keyboard keys)
@@ -25,12 +25,16 @@ namespace Terra
             if (run.Stage == Stage.Title)
             {
                 if (enter) StartRegion();
-                else if (keys.nKey.wasPressedThisFrame) EnterWater(Water.Neriva);
-                else if (keys.mKey.wasPressedThisFrame) EnterWater(Water.Morna);
+                else if (keys.nKey.wasPressedThisFrame) StartAt(3);
+                else if (keys.mKey.wasPressedThisFrame) StartAt(6);
+                else if (keys.kKey.wasPressedThisFrame) EnterWater(Water.Neriva);
+                else if (keys.lKey.wasPressedThisFrame) EnterWater(Water.Morna);
                 return;
             }
             if (run.Stage == Stage.Transition) return;
-            if (keys.rKey.wasPressedThisFrame) { StartRegion(); return; }
+            if (keys.rKey.wasPressedThisFrame) { if (run.Stage == Stage.Complete) StartRegion(); else Restart(); return; }
+            if (!lessonOpen && keys.escapeKey.wasPressedThisFrame) { Home(); return; }
+            if (run.Stage == Stage.Lost && enter) { Restart(); return; }
             if (lessonOpen)
             {
                 if (keys.escapeKey.wasPressedThisFrame || keys.hKey.wasPressedThisFrame) CloseLesson();
@@ -41,12 +45,12 @@ namespace Terra
                 keys.cKey.wasPressedThisFrame ? 2 : -1;
             if (run.Stage == Stage.Observe)
             {
-                if (keys.hKey.wasPressedThisFrame) OpenLesson();
+                if (run.DynamicMeadow && keys.hKey.wasPressedThisFrame) OpenLesson();
                 else if (index >= 0) Select(index);
             }
             else if (run.Stage == Stage.Result && enter)
             {
-                if (run.Choice.correct) EnterWater(Water.Neriva);
+                if (run.Choice.correct) Advance();
                 else Retry();
             }
             else if (run.Stage == Stage.Complete)
@@ -159,7 +163,7 @@ namespace Terra
                 GUI.Label(new Rect(36, 108, 828, 55), task.reasons[explanation], body);
                 GUI.Label(new Rect(36, 163, 828, 74), feedback, centered);
                 GUI.Label(new Rect(36, 241, 828, 36), finished ?
-                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   Üç bölge ve gölet tamamlandı." :
+                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   {(fullRoute ? "Üç bölge ve gölet tamamlandı." : "Gölet görevi tamamlandı.")}" :
                     "Son görevde iki tahminin ve gerekçen birbiriyle uyumlu olmalı.", centered);
                 if (finished)
                     DrawButton(new Rect(254, 292, 392, 52), "Yeniden oyna  [Enter]", StartRegion);

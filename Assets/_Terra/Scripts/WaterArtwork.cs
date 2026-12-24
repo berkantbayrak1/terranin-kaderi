@@ -47,6 +47,13 @@ namespace Terra
         private void DrawSea()
         {
             float t = waterTime;
+            if (!FreeSurvey) DrawBayState(t);
+            else DrawBaySurvey(t);
+            DrawDiver(t);
+        }
+
+        private void DrawBaySurvey(float t)
+        {
             for (int i = 0; i < 11; i++)
             {
                 float x = 135 + i*91 + 22*Mathf.Sin(i*5);
@@ -69,6 +76,10 @@ namespace Terra
             if (station==0) ObservePair(Life.Kelp,Life.Urchin,new Vector2(574,448),49,43,new Vector2(112,27));
             if (station==1) ObservePair(Life.Urchin,Life.Otter,new Vector2(711,459),40,106,new Vector2(174,-111));
             if (station==2) ObservePair(Life.Otter,Life.Orca,new Vector2(736,273),99,172,new Vector2(270,-34));
+        }
+
+        private void DrawDiver(float t)
+        {
             float px = explorer.x, py = explorer.y + Mathf.Sin(t*3)*3;
             Animal(Life.Diver, px, py, 192, facingLeft);
             for (int i = 0; i < 9; i++)
@@ -93,6 +104,13 @@ namespace Terra
                 if (y < 488) Box(new Rect(x,y,1.3f,14),new Color(.77f,.91f,1,.28f),1);
                 else if (y < 523) Ripple(x, 432 + (i*23)%85, y - 487);
             }
+            if (!FreeSurvey) DrawMarshState(t);
+            else DrawMarshSurvey(t);
+            DrawBoat(t);
+        }
+
+        private void DrawMarshSurvey(float t)
+        {
             for (int i = 0; i < 12; i++)
             {
                 float u = t*(1.4f+i*.06f) + i*4;
@@ -118,6 +136,10 @@ namespace Terra
             }
             if (station==0) ObservePair(Life.Mosquito,Life.Dragonfly,new Vector2(680,295),30,86,new Vector2(-187,-37));
             else ObservePair(Life.Dragonfly,Life.Frog,new Vector2(813,366),67,77,new Vector2(170,63));
+        }
+
+        private void DrawBoat(float t)
+        {
             float yBoat = explorer.y+2*Mathf.Sin(t*2);
             Ripple(explorer.x, yBoat, 207);
             GUI.DrawTextureWithTexCoords(new Rect(explorer.x-110, yBoat-103, 220, 114), canoe,
@@ -126,7 +148,7 @@ namespace Terra
 
         private void Marker()
         {
-            float x = Focus.point.x, y = Focus.point.y - 12;
+            float x = TargetPoint.x, y = TargetPoint.y - 12;
             float d = 48 + 6*Mathf.Sin(waterTime*3);
             for(int i=0;i<3;i++)
             {
@@ -135,7 +157,7 @@ namespace Terra
                     true,0,i==0 ? Cream : new Color(.6f,1f,.91f,.17f),i==0?3:7,s/2);
             }
             Box(new Rect(x-19,y-19,38,38),Surface,19);
-            GUI.Label(new Rect(x-19,y-19,38,38),(station+1).ToString(),centered);
+            GUI.Label(new Rect(x-19,y-19,38,38),(FreeSurvey ? station+1 : Story.number).ToString(),centered);
             Ripple(x,y+48,68);
         }
     }

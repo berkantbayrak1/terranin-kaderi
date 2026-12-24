@@ -3,16 +3,23 @@ using System;
 namespace Terra
 {
     [Serializable]
-    public sealed class MeadowEvent
+    public class StoryEvent
     {
-        public string region;
-        public string title;
-        public string dialogue;
-        public string situation;
-        public string completion, intro, lesson;
-        public PondChallenge challenge;
+        public string id, region;
+        public int number;
+        public string title, difficulty, topic;
+        public string opening;
+        public string speaker, dialogue, situation;
         public Population initial;
         public Intervention[] choices;
+    }
+
+    // Only the original meadow simulation uses these numeric balance parameters.
+    [Serializable]
+    public sealed class MeadowEvent : StoryEvent
+    {
+        public string completion, intro, lesson;
+        public PondChallenge challenge;
         public int rabbitMealsPerBirth;
         public int foxMealsPerBirth;
         public int rabbitFloor;
@@ -29,6 +36,24 @@ namespace Terra
         public int grass;
         public int rabbits;
         public int foxes;
+        public int kelp, urchins, otters, orcas;
+        public int mosquitoes, dragonflies, frogs, reeds;
+        // Habitat parameters are percentages, not counts.
+        public int flow, bushes, sand, obstruction, hunting, algae;
+
+        public static Population Between(Population a, Population b, float t)
+        {
+            int Mix(int x, int y) => (int)Math.Round(x + (y - x) * t);
+            return new Population {
+                grass = Mix(a.grass,b.grass), rabbits = Mix(a.rabbits,b.rabbits), foxes = Mix(a.foxes,b.foxes),
+                kelp = Mix(a.kelp,b.kelp), urchins = Mix(a.urchins,b.urchins), otters = Mix(a.otters,b.otters),
+                orcas = Mix(a.orcas,b.orcas), mosquitoes = Mix(a.mosquitoes,b.mosquitoes),
+                dragonflies = Mix(a.dragonflies,b.dragonflies), frogs = Mix(a.frogs,b.frogs),
+                reeds = Mix(a.reeds,b.reeds), flow = Mix(a.flow,b.flow), bushes = Mix(a.bushes,b.bushes),
+                sand = Mix(a.sand,b.sand), obstruction = Mix(a.obstruction,b.obstruction),
+                hunting = Mix(a.hunting,b.hunting), algae = Mix(a.algae,b.algae)
+            };
+        }
     }
 
     [Serializable]
@@ -39,7 +64,7 @@ namespace Terra
         public Population immediate;
         public Population settled;
         public string result;
-        public string reflection, hint;
+        public string reflection, button, sceneChange;
     }
 
     [Serializable]
@@ -59,15 +84,20 @@ namespace Terra
     {
         public Stage Stage { get; private set; } = Stage.Title;
         public int Lives { get; private set; }
-        public MeadowEvent Event { get; private set; }
+        public StoryEvent Current { get; private set; }
+        private MeadowEvent Event => Current as MeadowEvent;
+        public bool DynamicMeadow => Event != null;
+        private System.Collections.Generic.IReadOnlyList<StoryEvent> route;
+        private int index, maxLives;
+        public int Index => index;
         public Population Population { get; private set; }
         public Intervention Choice { get; private set; }
         private int grassMeals, foxMeals;
         private float regrowthTime, hungerTime;
         public int StarvationDeaths { get; private set; }
         public int FoxStarvationDeaths { get; private set; }
-        public bool Simulating => Stage == Stage.Explore || Stage == Stage.Transition;
-        public bool RestoringFoxes => Stage == Stage.Transition && Choice.correct &&
+        public bool Simulating => DynamicMeadow && (Stage == Stage.Explore || Stage == Stage.Transition);
+        public bool RestoringFoxes => DynamicMeadow && Stage == Stage.Transition && Choice.correct &&
                                      Population.foxes > Event.initial.foxes;
         public float TransitionSeconds => RestoringFoxes ? 7f : 3.5f;
         // Waiting at the observation point must not solve the lesson on its own.
@@ -111,7 +141,7 @@ namespace Terra
 
         public bool TryRegrow(float seconds)
         {
-            if (Stage != Stage.Explore || Population.grass >= Event.initial.grass) return false;
+            if (!DynamicMeadow || Stage != Stage.Explore || Population.grass >= Event.initial.grass) return false;
             regrowthTime += seconds;
             if (regrowthTime < Event.grassRegrowthSeconds) return false;
             regrowthTime = 0;
@@ -167,8 +197,22 @@ namespace Terra
 
         public void StartRegion(MeadowEvent firstEvent, int startingLives)
         {
-            Event = firstEvent;
-            Lives = Math.Max(1, startingLives);
+            StartRoute(new[] { firstEvent }, 0, startingLives);
+        }
+
+        public void StartRoute(System.Collections.Generic.IReadOnlyList<StoryEvent> events, int start, int lives)
+        {
+            route = events;
+            index = start;
+            maxLives = Math.Max(1, lives);
+            RestartRegion();
+        }
+
+        public void RestartRegion()
+        {
+            while (index > 0 && route[index - 1].region == route[index].region) index--;
+            Current = route[index];
+            Lives = maxLives;
             ResetEvent();
         }
 
@@ -180,14 +224,19 @@ namespace Terra
 
         public void Select(int index)
         {
-            if (Stage != Stage.Observe || index < 0 || index >= Event.choices.Length)
+            if (Stage != Stage.Observe || index < 0 || index >= Current.choices.Length)
                 return;
 
-            Choice = Event.choices[index];
+            Choice = Current.choices[index];
             Stage = Stage.Transition;
             if (!Choice.correct)
                 Lives--;
 
+            if (!DynamicMeadow)
+            {
+                Population = Choice.immediate;
+                return;
+            }
             // Apply only the rabbits added or removed by this intervention.
             Population next = Choice.immediate;
             next.rabbits = Math.Min(Event.rabbitLimit,
@@ -198,11 +247,23 @@ namespace Terra
             Population = next;
         }
 
+        public void Project(float progress)
+        {
+            if (Stage == Stage.Transition && !DynamicMeadow)
+                Population = Population.Between(Choice.immediate, Choice.settled, Math.Clamp(progress,0f,1f));
+        }
+
         public void Settle()
         {
             if (Stage != Stage.Transition)
                 return;
 
+            if (!DynamicMeadow)
+            {
+                Population = Choice.settled;
+                Stage = Lives == 0 ? Stage.Lost : Stage.Result;
+                return;
+            }
             // A projected population decline includes the foxes' actual catches.
             Population settled = Choice.settled;
             settled.foxes = Population.foxes;
@@ -225,8 +286,16 @@ namespace Terra
 
         public void Continue()
         {
-            if (Stage == Stage.Result && Choice.correct)
+            if (Stage != Stage.Result || !Choice.correct) return;
+            if (index + 1 == route.Count)
+            {
                 Stage = Stage.Complete;
+                return;
+            }
+            var next = route[++index];
+            if (next.region != Current.region) Lives = maxLives;
+            Current = next;
+            ResetEvent();
         }
 
         private void ResetEvent()
@@ -235,7 +304,7 @@ namespace Terra
             grassMeals = foxMeals = 0;
             regrowthTime = hungerTime = 0;
             StarvationDeaths = FoxStarvationDeaths = 0;
-            Population = Event.initial;
+            Population = Current.initial;
             Stage = Stage.Explore;
         }
     }

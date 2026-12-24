@@ -7,15 +7,22 @@ namespace Terra
     public sealed partial class TerraPrototype : MonoBehaviour
     {
         [SerializeField, Min(1)] private int startingLives = 3;
-        [SerializeField] private TextAsset firstEvent;
+        [SerializeField] private TextAsset[] eventFiles;
+        public System.Collections.Generic.IReadOnlyList<StoryEvent> Events { get; private set; }
 
         private static readonly Color Ink = new(0.07f, 0.17f, 0.14f);
         private static readonly Color Panel = new(0.07f, 0.15f, 0.13f, 0.96f);
         private static readonly Color Cream = new(1, 0.98f, 0.89f);
         private static readonly Color Gold = new(1, 0.81f, 0.42f);
-        private readonly RegionRun run = new();
+        private RegionRun run = new();
         private YelovaStage meadow;
         private MeadowEvent eventData;
+        private bool fullRoute;
+        private StoryEvent Story => run.Current;
+        private bool FreeSurvey => water != Water.None && run.Stage == Stage.Title;
+        private float Progress => run.Stage == Stage.Transition
+            ? Mathf.Clamp01(1 - (transitionEnds - Time.unscaledTime) / run.TransitionSeconds)
+            : run.Choice == null ? 0 : 1;
         private Vector2 scroll;
         private float transitionEnds;
         private float hungerNoticeEnds;
@@ -28,10 +35,31 @@ namespace Terra
         private GUIStyle title;
         private GUIStyle button;
 
+        public StoryEvent[] ReadEvents()
+        {
+            if (eventFiles == null || eventFiles.Length == 0)
+                throw new InvalidOperationException("Olay dosyaları sahneye bağlanmamış.");
+
+            var events = new StoryEvent[eventFiles.Length];
+            for (int i = 0; i < eventFiles.Length; i++)
+            {
+                var file = eventFiles[i];
+                if (!file) throw new InvalidOperationException($"Olay dosyası eksik ({i + 1}).");
+                events[i] = i == 0 ? JsonUtility.FromJson<MeadowEvent>(file.text)
+                                   : JsonUtility.FromJson<StoryEvent>(file.text);
+                if (events[i] == null || events[i].id != file.name || (i == 0 && file.name != "Yelova01"))
+                    throw new InvalidOperationException($"Olay kimliği hatalı ({file.name}).");
+            }
+            if (events.Length != 9) throw new InvalidOperationException("Dokuz olay bekleniyor.");
+            return events;
+        }
+
         private void Start()
         {
             meadow = GetComponent<YelovaStage>();
-            eventData = JsonUtility.FromJson<MeadowEvent>(firstEvent.text);
+            scenery = Resources.Load<Texture2D>("Habitat/Changes");
+            Events = ReadEvents();
+            eventData = (MeadowEvent)Events[0];
             meadow.Show(eventData.initial);
         }
 
@@ -40,36 +68,45 @@ namespace Terra
             Population before = run.Population;
             Action next = pendingAction;
             pendingAction = null;
-            bool wasInWater = water != Water.None;
             next?.Invoke();
-            if (wasInWater || water != Water.None)
+            var keyboard = Keyboard.current;
+            if (next != null) return;
+            if (FreeSurvey) { TickWater(keyboard); return; }
+            if (run.Stage == Stage.Transition)
             {
-                if (next == null) TickWater(Keyboard.current);
-                return;
+                if (Time.unscaledTime >= transitionEnds) run.Settle();
+                else run.Project(Mathf.SmoothStep(0,1,Mathf.InverseLerp(.18f,.87f,Progress)));
+                var now = run.Population;
+                if (water == Water.None && (run.Stage != Stage.Transition ||
+                    (!run.DynamicMeadow && (now.grass!=before.grass || now.foxes!=before.foxes || now.rabbits!=before.rabbits))))
+                    meadow.Show(now);
             }
-
-            if (run.Stage == Stage.Transition && Time.unscaledTime >= transitionEnds)
+            if (water != Water.None)
             {
-                run.Settle();
-                meadow.Show(run.Population);
+                if (run.Stage == Stage.Explore) TickWater(keyboard);
+                else
+                {
+                    waterTime += Time.deltaTime;
+                    if (keyboard != null) Shortcuts(keyboard);
+                }
+                return;
             }
             int losses = run.StarvationDeaths;
-            meadow.TickWildlife(run, Time.deltaTime);
+            meadow.TickWildlife(run, Time.deltaTime * (run.Index == 1 ? .3f + run.Population.flow * .007f : 1f));
             if (run.StarvationDeaths > losses)
                 hungerNoticeEnds = Time.unscaledTime + 2.8f;
-            if (next == null || run.Stage == Stage.Transition)
-            {
-                Highlight(0, run.Population.grass - before.grass);
-                Highlight(1, run.Population.rabbits - before.rabbits);
-                Highlight(2, run.Population.foxes - before.foxes);
-            }
-            Keyboard keyboard = Keyboard.current;
+            Highlight(0, run.Population.grass - before.grass);
+            Highlight(1, run.Population.rabbits - before.rabbits);
+            Highlight(2, run.Population.foxes - before.foxes);
             if (run.Stage != Stage.Explore)
             {
-                if (next == null && keyboard != null) Shortcuts(keyboard);
+                if (keyboard != null) Shortcuts(keyboard);
                 return;
             }
-            if (keyboard != null && keyboard.rKey.wasPressedThisFrame) { StartRegion(); return; }
+            if (keyboard != null && keyboard.escapeKey.wasPressedThisFrame) { Home(); return; }
+            if (keyboard != null && keyboard.rKey.wasPressedThisFrame) { Restart(); return; }
+            if (keyboard != null && (keyboard.eKey.wasPressedThisFrame || keyboard.enterKey.wasPressedThisFrame))
+                walkToLight = true;
             if (meadow.WithinReach && (walkToLight || (keyboard != null && keyboard.eKey.wasPressedThisFrame)))
             {
                 meadow.Move(Vector2.zero);
@@ -99,19 +136,58 @@ namespace Terra
         private static int Axis(bool positive, bool negative) =>
             (positive ? 1 : 0) - (negative ? 1 : 0);
 
-        private void StartRegion()
+        private void StartRegion() => StartAt(0);
+
+        private void StartAt(int first)
         {
-            run.StartRegion(eventData, startingLives);
-            ResetMeadow();
+            fullRoute = first == 0;
+            run.StartRoute(Events, first, startingLives);
+            PrepareEvent();
         }
 
-        private void ResetMeadow()
+        private void Home()
+        {
+            if (water != Water.None) ExitWater();
+            CloseLesson();
+            run = new RegionRun();
+            meadow.ResetPlayer();
+            meadow.Show(eventData.initial);
+            walkToLight = false;
+        }
+
+        private void Restart()
+        {
+            run.RestartRegion();
+            PrepareEvent();
+        }
+
+        private void Advance()
+        {
+            run.Continue();
+            if (run.Stage == Stage.Complete)
+            {
+                ExitWater();
+                meadow.ResetPlayer();
+                meadow.Show(eventData.initial);
+                ResetTask();
+                return;
+            }
+            PrepareEvent();
+        }
+
+        private void PrepareEvent()
         {
             walkToLight = false;
-            ResetTask();
             CloseLesson();
+            scroll = Vector2.zero;
             hungerNoticeEnds = 0;
             Array.Clear(highlightEnds, 0, highlightEnds.Length);
+            if (run.Index >= 3)
+            {
+                EnterWater(run.Index < 6 ? Water.Neriva : Water.Morna);
+                return;
+            }
+            if (water != Water.None) ExitWater();
             meadow.ResetPlayer();
             meadow.Show(run.Population);
         }
@@ -119,8 +195,10 @@ namespace Terra
         private void Select(int choice)
         {
             CloseLesson();
+            if (run.Stage != Stage.Observe) return;
             run.Select(choice);
-            meadow.Show(run.Population);
+            if (water == Water.None) meadow.Show(run.Population);
+            scroll = Vector2.zero;
             transitionEnds = Time.unscaledTime + run.TransitionSeconds;
         }
 
@@ -140,8 +218,8 @@ namespace Terra
             if (water != Water.None)
             {
                 DrawWater(width, height);
-                GUI.matrix = previous;
-                return;
+                GUI.matrix = Matrix4x4.Scale(new Vector3(scale,scale,1));
+                if (FreeSurvey) { GUI.matrix = previous; return; }
             }
             if (run.Stage == Stage.Title)
             {
@@ -153,20 +231,24 @@ namespace Terra
                 title.normal.textColor = Ink;
                 GUI.Label(banner, "Terra’nın Kaderi", title);
                 float span = Mathf.Min(860, width - 40);
-                var card = new Rect((width - span) / 2, height - 155, span, 145);
+                var card = new Rect((width - span) / 2, height - 179, span, 168);
                 Box(card, Panel, 22);
-                GUI.Label(new Rect(card.x + 20, card.y + 6, span - 40, 49), eventData.intro, centered);
-                GUI.Label(new Rect(card.x + 8, card.y + 53, span - 16, 30),
-                    "Tüm bölgeler için Oyuna Başla. Keşif için doğrudan körfezi veya bataklığı seç.", centered);
-                DrawButton(new Rect(width / 2 - 137, height - 65, 274, 45), "Oyuna Başla  [Enter]", StartRegion);
-                DrawButton(new Rect(width / 2 - 413, height - 65, 264, 45), "Neriva Körfezi  [N]",
-                    () => EnterWater(Water.Neriva), false);
-                DrawButton(new Rect(width / 2 + 149, height - 65, 264, 45), "Morna Bataklığı  [M]",
-                    () => EnterWater(Water.Morna), false);
+                GUI.Label(new Rect(card.x+10,card.y+6,span-20,37),
+                    "Yelova’dan başla veya doğrudan bir bölge seç. Her bölgede üç olay seni bekliyor.",centered);
+                DrawButton(new Rect(width/2 - 413,height-132,266,52),"Yelova’dan başla  [Enter]",StartRegion);
+                DrawButton(new Rect(width/2 - 133,height-132,266,52),"Neriva Körfezi  [N]",()=>StartAt(3),false);
+                DrawButton(new Rect(width/2 + 147,height-132,266,52),"Morna Bataklığı  [M]",()=>StartAt(6),false);
+                GUI.Label(new Rect(card.x+15,height-69,220,45),"Besin eşleştirme",centered);
+                DrawButton(new Rect(width/2 - 180,height-69,289,45),"Körfezde keşif  [K]",()=>EnterWater(Water.Neriva),false);
+                DrawButton(new Rect(width/2 + 123,height-69,290,45),"Bataklıkta keşif  [L]",()=>EnterWater(Water.Morna),false);
             }
             else
             {
-                if (run.Stage != Stage.Complete) DrawHud(width);
+                if (run.Stage != Stage.Complete)
+                {
+                    if (water == Water.None && !run.DynamicMeadow) MeadowHabitat(width,height);
+                    DrawHud(width);
+                }
                 switch (run.Stage)
                 {
                     case Stage.Complete:
@@ -177,7 +259,7 @@ namespace Terra
                         else DrawPanel(width, height);
                         break;
                     case Stage.Explore:
-                        DrawControls(width, height);
+                        if (water == Water.None) DrawControls(width, height);
                         break;
                     case Stage.Transition:
                         Caption(width, height, TransitionCaption());
@@ -192,6 +274,7 @@ namespace Terra
 
         private string TransitionCaption()
         {
+            if (!run.DynamicMeadow) return Story.title + "   /   " + run.Choice.label[0];
             if (!run.RestoringFoxes) return "Çayır değişiyor...";
             if (run.FoxStarvationDeaths > 0) return "Av bulamayan bir tilki açlıktan öldü.";
             return run.Population.foxes > run.Choice.immediate.foxes
@@ -233,38 +316,52 @@ namespace Terra
 
         private void DrawHud(float width)
         {
-            if (width >= 745)
-            {
-                var location = new Rect(16, 14, 197, 42);
-                Box(location, Panel, 21);
-                GUI.Label(location, eventData.region, centered);
-            }
-            var life = new Rect(width - 120, 14, 104, 42);
-            Box(life, Panel, 21);
-            GUI.Label(life, $"Can  {run.Lives}", centered);
             Population p = run.Population;
-            float step = Mathf.Min(143, (width - 136) / 3);
-            DrawCount(new Rect(width - 120 - 3 * step, 14, step - 8, 42), 0, $"Ot  {p.grass}");
-            DrawCount(new Rect(width - 120 - 2 * step, 14, step - 8, 42), 1, $"Tavşan  {p.rabbits}");
-            DrawCount(new Rect(width - 120 - step, 14, step - 8, 42), 2, $"Tilki  {p.foxes}");
+            var location = new Rect(16,14,277,42);
+            Box(location, Panel, 21);
+            GUI.Label(location, $"{Story.region}    |    {Story.number} / 3", centered);
+            var life = new Rect(width - 120,14,104,42);
+            Box(life,Panel,21);
+            GUI.Label(life,$"Can  {run.Lives}",centered);
+            if (water == Water.None)
+            {
+                DrawCount(new Rect(width-542,14,128,42),0,$"Ot  {p.grass}");
+                DrawCount(new Rect(width-407,14,139,42),1,$"Tavşan  {p.rabbits}");
+                DrawCount(new Rect(width-261,14,133,42),2,$"Tilki  {p.foxes}");
+            }
+            else
+            {
+                var info = new Rect(width-727,14,597,42);
+                Box(info,Surface,21);
+                GUI.Label(info,AtSea ?
+                    $"Kelp  {p.kelp}     Kestane  {p.urchins}     Samur  {p.otters}     Orka  {p.orcas}" :
+                    $"Sivrisinek  {p.mosquitoes}     Yusufçuk  {p.dragonflies}     Kurbağa  {p.frogs}",centered);
+            }
+            if (run.Stage == Stage.Explore)
+            {
+                var name = new Rect((width-560)/2,70,560,42);
+                Box(name,Panel,19);
+                GUI.Label(name, Story.title, centered);
+            }
             if (!run.Simulating) return;
             bool lostRabbit = Time.unscaledTime < hungerNoticeEnds;
             if (!lostRabbit && p.grass > 0) return;
             string message = lostRabbit ? "Bir tavşan açlıktan öldü." : "Otlar tükendi. Tavşanlar aç.";
             float w = Mathf.Min(width - 24, centered.CalcSize(new GUIContent(message)).x + 44);
-            var notice = new Rect((width - w) / 2, width > 1000 || run.Stage == Stage.Transition ? 66 : 116, w, 42);
+            var notice = new Rect((width - w) / 2, run.Stage == Stage.Transition ? 66 : 116, w, 42);
             Box(notice, Panel, 21);
             GUI.Label(notice, message, centered);
         }
 
         private void DrawControls(float width, float height)
         {
-            string hint = meadow.WithinReach ? "Gözlemle  [E]" : "Işığa yürü  [WASD / tıkla]";
+            DrawButton(new Rect(20,height-67,205,48),"Ana menü  [Esc]",Home,false);
+            string hint = meadow.WithinReach ? "Gözlemle  [E]" : "Işığa yürü  [E / tıkla]";
             DrawButton(new Rect(width / 2 - 157, height - 67, 314, 48), hint, () => walkToLight = true);
             if (width > 1000)
-                DrawButton(new Rect(width - 283, height - 67, 265, 48), "Bölgeyi Yeniden Başlat  [R]", StartRegion, false);
+                DrawButton(new Rect(width - 283, height - 67, 265, 48), "Bölgeyi Yeniden Başlat  [R]", Restart, false);
             else
-                DrawButton(new Rect(width - 180, 65, 164, 43), "Yeniden Başlat", StartRegion, false);
+                DrawButton(new Rect(width - 180, 65, 164, 43), "Yeniden Başlat", Restart, false);
         }
 
         private void Caption(float width, float height, string text)
@@ -275,104 +372,58 @@ namespace Terra
             GUI.Label(rect, text, centered);
         }
 
+        // LegacyRuntime lacks these glyphs in the Web player. Keep the original JSON intact.
+        private static string PanelText(string value)
+        {
+#if UNITY_WEBGL && !UNITY_EDITOR
+            return value.Replace('“','"').Replace('”','"').Replace('—','-').Replace("…","...");
+#else
+            return value;
+#endif
+        }
+
         private void DrawPanel(float width, float height)
         {
-            float panelWidth = Mathf.Min(1060, width - 26);
-            float panelHeight = Mathf.Min(height - 86, panelWidth < 760 ? height * 0.72f : 326);
-            bool showMeadow = run.Stage != Stage.Observe && panelWidth >= 760;
-            if (showMeadow)
-                panelHeight = Mathf.Min(panelHeight, height * 0.5f);
-            var rect = new Rect((width - panelWidth) / 2, showMeadow ? 65 : height - panelHeight - 13,
-                                panelWidth, panelHeight);
-            Box(rect, Panel, 18);
-            bool wide = panelWidth >= 760;
-            float contentWidth = panelWidth - 62;
-            float textWidth = wide ? contentWidth * 0.56f : contentWidth;
-            float choiceWidth = wide ? contentWidth - textWidth - 26 : contentWidth;
-            string label = PanelTitle();
-            string description = Description();
-            float titleHeight = heading.CalcHeight(new GUIContent(label), textWidth);
-            float textHeight = body.CalcHeight(new GUIContent(description), textWidth);
-            float textBottom = titleHeight + 10 + textHeight;
-            float choiceY = wide ? 0 : textBottom + 15;
-            float buttonsHeight = ButtonsHeight(choiceWidth);
-            float viewHeight = Mathf.Max(textBottom, choiceY + buttonsHeight);
-            var viewport = new Rect(rect.x + 20, rect.y + 15, panelWidth - 40, panelHeight - 30);
-            scroll = GUI.BeginScrollView(viewport, scroll, new Rect(0, 0, contentWidth, viewHeight));
-            GUI.Label(new Rect(0, 0, textWidth, titleHeight), label, heading);
-            GUI.Label(new Rect(0, titleHeight + 10, textWidth, textHeight), description, body);
-            float x = wide ? textWidth + 26 : 0;
-            if (wide)
-                choiceY = Mathf.Max(0, (viewport.height - buttonsHeight) / 2);
-            DrawActions(x, choiceY, choiceWidth);
+            bool asking = run.Stage == Stage.Observe;
+            float h = asking ? 447 : 338;
+            var panel = new Rect((width-1020)/2,asking ? height-h-14 : 71,1020,h);
+            Box(panel,Panel,22);
+            GUI.BeginGroup(panel);
+            GUI.Label(new Rect(26,16,972,40),asking ? Story.title :
+                run.Stage == Stage.Lost ? "Canların bitti" : run.Choice.correct ? "Denge yeniden kuruluyor" : "Kararını gözden geçir",heading);
+            string text = asking ? Story.speaker+"   "+Story.dialogue+"\n\n"+Story.situation :
+                run.Choice.result + (string.IsNullOrEmpty(run.Choice.reflection) ? "" : "\n\n"+Story.speaker+"   "+run.Choice.reflection);
+            if (!asking && water==Water.None)
+            {
+                var p = run.Population;
+                text += $"\n\nÖnce / sonra    Ot {observed.grass} / {p.grass}     Tavşan {observed.rabbits} / {p.rabbits}     Tilki {observed.foxes} / {p.foxes}";
+            }
+            text = PanelText(text);
+            float tw = asking ? 519 : 648;
+            var area = new Rect(26,67,tw+20,h-84);
+            float length = body.CalcHeight(new GUIContent(text),tw)+6;
+            scroll = GUI.BeginScrollView(area,scroll,new Rect(0,0,tw,length));
+            GUI.Label(new Rect(0,0,tw,length),text,body);
             GUI.EndScrollView();
-        }
-
-        private string PanelTitle() => run.Stage switch
-        {
-            Stage.Observe => eventData.title,
-            Stage.Lost => "Canların bitti",
-            _ => run.Choice.correct ? "Çayır toparlanıyor" : "Çayırın dengesi bozuldu"
-        };
-
-        private string Description()
-        {
-            if (run.Stage == Stage.Observe)
-                return eventData.dialogue + "\n\n" + eventData.situation +
-                    "\n\nOt  ->  Tavşan  ->  Tilki\nOklar besinden onu tüketen canlıya gider.\nSeçmek için A, B, C tuşlarını ya da fareyi kullan.";
-
-            Population count = run.Population;
-            string stats = $"Önce / sonra    Ot {observed.grass} / {count.grass}     Tavşan {observed.rabbits} / {count.rabbits}     Tilki {observed.foxes} / {count.foxes}";
-            string result = run.Choice.result;
-            if (run.FoxStarvationDeaths > 0)
-                result += run.FoxStarvationDeaths == 1
-                    ? " Uzun süre tavşan yakalayamayan bir tilki açlıktan öldü."
-                    : $" Uzun süre av bulamayan {run.FoxStarvationDeaths} tilki açlıktan öldü.";
-            if (!string.IsNullOrEmpty(run.Choice.hint)) result += "\n\n" + run.Choice.hint;
-            if (!string.IsNullOrEmpty(run.Choice.reflection))
-                result += "\n\n" + run.Choice.reflection;
-            return result + "\n\n" + stats;
-        }
-
-        private float ChoiceHeight(string text, float width) =>
-            Mathf.Max(48, button.CalcHeight(new GUIContent(text), width) + 6);
-
-        private float ButtonsHeight(float width)
-        {
-            if (run.Stage != Stage.Observe)
-                return run.Stage == Stage.Result ? 110 : 50;
-
-            float total = 0;
-            foreach (Intervention choice in eventData.choices)
-                total += ChoiceHeight(choice.label, width) + 9;
-            return total + 48;
-        }
-
-        private void DrawActions(float x, float y, float width)
-        {
-            if (run.Stage == Stage.Observe)
+            if (asking)
             {
-                for (int i = 0; i < eventData.choices.Length; i++)
+                for(int i=0;i<3;i++)
                 {
-                    int choice = i;
-                    string label = eventData.choices[i].label;
-                    float height = ChoiceHeight(label, width);
-                    DrawButton(new Rect(x, y, width, height), label, () => Select(choice), false);
-                    y += height + 9;
+                    int n=i;
+                    DrawButton(new Rect(574,61+i*99,421,89),PanelText(Story.choices[i].label),()=>Select(n),false);
                 }
-                DrawButton(new Rect(x, y, width, 48), "İpucu ve kısa video  [H]", OpenLesson);
-                return;
+                if(run.DynamicMeadow)
+                    DrawButton(new Rect(574,365,421,58),"İpucu ve kısa video  [H]",OpenLesson);
+                else GUI.Label(new Rect(574,365,421,58),"A, B, C ile veya tıklayarak seç.",centered);
             }
-            if (run.Stage == Stage.Result)
+            else
             {
-                var primary = new Rect(x, y, width, 50);
-                if (run.Choice.correct)
-                    DrawButton(primary, "Neriva Körfezi’ne geç  [Enter]", () => EnterWater(Water.Neriva));
-                else
-                    DrawButton(primary, "Tekrar Dene  [Enter]", Retry);
-                y += 60;
+                if(run.Stage==Stage.Result)
+                    DrawButton(new Rect(714,98,278,58),run.Choice.button+"  [Enter]", run.Choice.correct ? Advance : Retry);
+                DrawButton(new Rect(714,174,278,60),"Bölgeyi yeniden başlat  [R]",Restart,run.Stage==Stage.Lost);
+                DrawButton(new Rect(714,249,278,58),"Ana menü  [Esc]",Home,false);
             }
-            DrawButton(new Rect(x, y, width, 50), "Bölgeyi Yeniden Başlat  [R]", StartRegion, run.Stage != Stage.Result);
+            GUI.EndGroup();
         }
 
         private void DrawButton(Rect rect, string label, Action action, bool primary = true)

@@ -1,0 +1,99 @@
+{
+  "id": "Neriva03",
+  "region": "Neriva Körfezi",
+  "number": 3,
+  "title": "DERİNLERDEN GELEN BASKI",
+  "difficulty": "Karmaşık",
+  "topic": "Besin Zincirinde Çoklu Etki",
+  "opening": "Kayalık alanların yeniden açığa çıkarılmasıyla kelpler büyümüş, körfezdeki yaşam toparlanmıştır. Ancak açık denizde görülen küçük orka grubu, körfezin derin kesimlerine yaklaşarak burada beslenen samurları avlamaya başlar.\n\nSamurların sayısı azalırken deniz kestaneleri yeniden çoğalır. Kelp ormanının bazı bölümlerinde yenmiş, seyrekleşmiş alanlar belirir. Kalan samurlar kıyıya yakın durur; fakat sığ kayalık kovuklara ulaşan bazı geçitler taş ve sürüklenmiş dallarla kapanmıştır.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Samurlar yine azalıyor, kestaneler de çoğalmaya başlamış. Bu kez körfeze yaklaşan orkaların etkisi var. Kıyıdaki sığ kayalıklar samurlara sığınak olabilir, ama bazı geçitler kapanmış. Hem samurların korunabileceği alanları hem de orkaların açık denize dönüş yolunu düşünmeliyim.”",
+  "situation": "Körfeze yaklaşan orkalar, açık ve derin suda bulunan samurları avlıyor. Samurlar azalınca kestanelerin üzerindeki avcı baskısı düşüyor. Çoğalan kestaneler de kelpleri daha fazla tüketiyor.\n\nSığ kayalık kovuklar samurların korunmasına yardımcı olabilir, ancak bu alanlara erişim zorlaşmış durumda.\n\nBirbirini etkileyen bu sorunları azaltmak için ne yapmalısın?",
+  "choices": [
+    {
+      "label": "A — Seyrekleşen alanlara yalnızca yeni kelpler ek.",
+      "correct": false,
+      "sceneChange": "Seyrekleşen alanlara yeni kelpler eklenir. Ancak samurlar üzerindeki avcı baskısı sürer. Deniz kestaneleri çoğalmaya ve yeni kelpleri tüketmeye devam eder.",
+      "result": "Yeni kelpler ekledin, ancak kelplerin azalmasına yol açan olaylar zincirini değiştirmedin. Samurlar azaldığı için kestaneler çoğalmaya devam ediyor. Yeni kelpler de bu tüketim baskısından etkileniyor.\n\nBir can kaybettin. Kelplerden başlayarak besin zincirindeki değişimin kaynağına doğru düşün ve yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "kelp": 14,
+        "urchins": 12,
+        "otters": 2,
+        "orcas": 3,
+        "sand": 0,
+        "obstruction": 100,
+        "hunting": 100
+      },
+      "settled": {
+        "kelp": 3,
+        "urchins": 17,
+        "otters": 1,
+        "orcas": 3,
+        "sand": 0,
+        "obstruction": 100,
+        "hunting": 100
+      }
+    },
+    {
+      "label": "B — Körfezin derin kesimlerine daha fazla deniz samuru getir.",
+      "correct": false,
+      "sceneChange": "Körfezin derin kesimlerine yeni samurlar gelir. Ancak bu alanlarda onları koruyacak sığınaklar yoktur. Orkaların avlanması sürer ve samur sayısındaki artış kalıcı olmaz.",
+      "result": "Samur sayısını artırmaya çalıştın, ancak onları azalmalarına neden olan tehlikenin bulunduğu alana bıraktın. Korunaklı alanlara erişim sağlanmadığı için yeni gelen samurlar da aynı avcı baskısıyla karşılaştı.\n\nBir can kaybettin. Samurların sayısını artırmadan önce nasıl korunabileceklerini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "kelp": 7,
+        "urchins": 12,
+        "otters": 6,
+        "orcas": 3,
+        "sand": 0,
+        "obstruction": 100,
+        "hunting": 100
+      },
+      "settled": {
+        "kelp": 4,
+        "urchins": 15,
+        "otters": 2,
+        "orcas": 3,
+        "sand": 0,
+        "obstruction": 100,
+        "hunting": 100
+      }
+    },
+    {
+      "label": "C — Samurların sığ kayalık kovuklara erişimini aç ve orkaları açık denize yönlendir.",
+      "correct": true,
+      "sceneChange": "Sığ kayalık kovuklara ulaşan geçitlerdeki engeller kaldırılır. Samurlar bu alanlara geçer. Orkalar zarar görmeden açık denize yönelir. Zaman geçişinin ardından samurların sayısı toparlanmaya başlar. Kestaneler üzerindeki avcı baskısı yeniden artar ve kelpler gelişme fırsatı bulur.",
+      "result": "Samurların korunaklı alanlara erişmesini sağladın ve orkaları açık denize yönlendirdin. Samurlar üzerindeki avcı baskısı azalınca körfezdeki sayıları zamanla toparlandı. Kestanelerin yeniden dengelenmesiyle kelp ormanı da gelişmeye başladı.\n\nBesin zincirinin bir basamağındaki değişim, diğer basamakları da etkileyebilir.",
+      "button": "Devam Et",
+      "reflection": "“Orkalar samurları, samurlar kestaneleri, kestaneler de kelpleri etkiliyor. Suyun altında gördüğüm her değişim, başka bir canlının hikâyesine bağlı. Dengeyi anlamak için bütününe bakmalıyım.”",
+      "immediate": {
+        "kelp": 7,
+        "urchins": 12,
+        "otters": 2,
+        "orcas": 3,
+        "sand": 0,
+        "obstruction": 40,
+        "hunting": 90
+      },
+      "settled": {
+        "kelp": 14,
+        "urchins": 5,
+        "otters": 5,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      }
+    }
+  ],
+  "initial": {
+    "kelp": 7,
+    "urchins": 12,
+    "otters": 2,
+    "orcas": 3,
+    "sand": 0,
+    "obstruction": 100,
+    "hunting": 100
+  }
+}

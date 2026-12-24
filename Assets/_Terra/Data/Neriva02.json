@@ -1,0 +1,99 @@
+{
+  "id": "Neriva02",
+  "region": "Neriva Körfezi",
+  "number": 2,
+  "title": "KUMUN ALTINDAKİ YAŞAM",
+  "difficulty": "Orta",
+  "topic": "Habitat ve Tutunma Zemini Kaybı",
+  "opening": "Samurların geri dönmesiyle Neriva’daki kelp ormanı toparlanmaya başlamıştır. Ancak körfezden geçen şiddetli dip akıntısı, deniz tabanındaki kumu sürükleyerek kayalık alanların üzerini kaplar.\n\nAkıntı dindiğinde bazı kelplerin yerinden koptuğu, kalanların çevresinde ise geniş kum birikintileri oluştuğu görülür. Deniz kestaneleri eskisi kadar kalabalık değildir. Buna rağmen kelp ormanı yeniden seyrekleşmektedir.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Kestaneler artık eskisi kadar fazla değil. Ama kelpler yine azalıyor… Deniz tabanı değişmiş. Daha önce gördüğüm kayalar kumun altında kalmış. Kelplerin büyümek için yalnızca yenilmekten korunmaya değil, tutunacakları bir yere de ihtiyacı var.”",
+  "situation": "Güçlü dip akıntısı, kelplerin tutunduğu kayalık alanları kumla örttü. Kelpler, tutunma yapılarıyla sert yüzeylere bağlanır. Gevşek kum, bu kelplerin yerleşip büyümesi için uygun değildir.\n\nKestanelerin sayısı dengede olsa da kelplerin yaşam alanı zarar gördü.\n\nKelp ormanının yeniden gelişmesi için ne yapmalısın?",
+  "choices": [
+    {
+      "label": "A — Kumun üzerine doğrudan yeni kelpler bırak.",
+      "correct": false,
+      "sceneChange": "Kumluk alanlara yeni kelpler bırakılır. Ancak kelpler sert bir yüzeye tutunamaz. Suyun hareketiyle yerlerinden kayarak sürüklenirler.",
+      "result": "Yeni kelpler ekledin, ancak büyüyebilecekleri uygun zemini oluşturmadın. Kelpler gevşek kuma sağlam biçimde tutunamadıkları için suyun hareketiyle sürüklendi.\n\nBir can kaybettin. Kelplerin yerleşmek için nasıl bir zemine ihtiyaç duyduğunu düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "kelp": 13,
+        "urchins": 6,
+        "otters": 4,
+        "orcas": 2,
+        "sand": 91,
+        "obstruction": 0,
+        "hunting": 0
+      },
+      "settled": {
+        "kelp": 3,
+        "urchins": 6,
+        "otters": 4,
+        "orcas": 2,
+        "sand": 91,
+        "obstruction": 0,
+        "hunting": 0
+      }
+    },
+    {
+      "label": "B — Kayalık tutunma alanlarının üzerindeki kum birikintisini temizleyerek kayaları açığa çıkar.",
+      "correct": true,
+      "sceneChange": "Belirlenen kayalık alanların üzerindeki kum birikintileri temizlenir. Kayalar yeniden görünür hâle gelir. Zaman geçişinin ardından bu yüzeylerde genç kelpler belirir ve büyümeye başlar. Kelp ormanı yavaşça toparlanır.",
+      "result": "Kayalık yüzeyleri açığa çıkararak kelplerin yeniden tutunabileceği alanlar oluşturdun. Uygun zemin geri geldiğinde genç kelpler yerleşip büyümeye başladı. Kelp ormanının toparlanması, burayı kullanan canlıların yaşam alanlarını da yeniden oluşturuyor.",
+      "button": "Devam Et",
+      "reflection": "“Bu kez sorun canlıların sayısında değildi. Yaşadıkları ortam değişmişti. Bir canlıyı korumak için onun beslendiği kadar, nerede ve nasıl yaşadığına da bakmalıyım.”",
+      "immediate": {
+        "kelp": 4,
+        "urchins": 6,
+        "otters": 4,
+        "orcas": 2,
+        "sand": 75,
+        "obstruction": 0,
+        "hunting": 0
+      },
+      "settled": {
+        "kelp": 14,
+        "urchins": 6,
+        "otters": 4,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      }
+    },
+    {
+      "label": "C — Körfezdeki deniz samuru sayısını artır.",
+      "correct": false,
+      "sceneChange": "Körfeze yeni samurlar gelir. Samurlar kestanelerle beslenmeye devam eder, ancak kumla örtülmüş kayalık alanlarda yeni kelpler gelişmez. Deniz tabanı seyrek kalır.",
+      "result": "Samur sayısını artırdın, ancak bu kez sorun deniz kestanelerinin fazla olması değildi. Kelplerin tutunacağı kayalar hâlâ kumun altında. Kestanelerin sayısını azaltmak, kaybolan tutunma alanlarını geri getirmedi.\n\nBir can kaybettin. Önceki çözümü tekrarlamadan önce bu kez neyin değiştiğini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "kelp": 4,
+        "urchins": 6,
+        "otters": 7,
+        "orcas": 2,
+        "sand": 91,
+        "obstruction": 0,
+        "hunting": 0
+      },
+      "settled": {
+        "kelp": 3,
+        "urchins": 2,
+        "otters": 7,
+        "orcas": 2,
+        "sand": 91,
+        "obstruction": 0,
+        "hunting": 0
+      }
+    }
+  ],
+  "initial": {
+    "kelp": 4,
+    "urchins": 6,
+    "otters": 4,
+    "orcas": 2,
+    "sand": 91,
+    "obstruction": 0,
+    "hunting": 0
+  }
+}

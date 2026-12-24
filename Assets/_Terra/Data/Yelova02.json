@@ -1,0 +1,92 @@
+{
+  "id": "Yelova02",
+  "region": "Yelova Çayırı",
+  "number": 2,
+  "title": "KESİLEN AKIŞ",
+  "difficulty": "Orta",
+  "topic": "Abiyotik / Çevresel Etken",
+  "opening": "İlk olayda toparlanan çayırda zaman geçer. Yelova’dan geçen derenin akışı zayıflar. Kıyıdaki otlar sararmaya başlar; tavşanlar ve tilkiler eskisine göre daha durgun görünür.\n\nTavşanların sayısı aşırı değildir. Derenin yukarı kesiminde biriken taş ve dallar, suyun çayıra ulaşmasını engellemektedir.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Otlar yeniden sararıyor. Ama bu kez tavşanlar fazla değil. Dere de eskisi gibi akmıyor… Yukarıda biriken taş ve dallar suyun yolunu kapatmış. Önce çayıra ulaşan suyu düşünmeliyim.”",
+  "situation": "“Derenin yukarı kesiminde biriken taş ve dallar, suyun çayıra ulaşmasını engelliyor. Su azaldığı için otlar sararıyor. Otlarla beslenen tavşanlar ve tavşanlarla beslenen tilkiler de bu değişimden etkileniyor.\n\nYelova’nın toparlanması için ne yapmalısın?”",
+  "choices": [
+    {
+      "label": "A — Çayıra birkaç tilki daha getir.",
+      "correct": false,
+      "sceneChange": "Çayıra yeni tilkiler gelir. Tavşanların üzerindeki avcı baskısı artar, ancak dere hâlâ zayıf akar. Sararan otlar toparlanmaz.",
+      "result": "“Tilki sayısını artırdın, ancak bu kez sorun tavşanların fazla olması değildi. Su yetersizliği devam ettiği için otlar toparlanamadı.\n\nBir can kaybettin. İlk olaydan farklı olarak çevrede neyin değiştiğini düşünerek yeniden dene.”",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "grass": 12,
+        "rabbits": 8,
+        "foxes": 5,
+        "flow": 12,
+        "bushes": 45,
+        "obstruction": 100
+      },
+      "settled": {
+        "grass": 7,
+        "rabbits": 4,
+        "foxes": 5,
+        "flow": 8,
+        "bushes": 45,
+        "obstruction": 100
+      }
+    },
+    {
+      "label": "B — Sararan alanlara yeni otlar ek.",
+      "correct": false,
+      "sceneChange": "Sararan alanlara yeni otlar eklenir. Çayır kısa süreliğine yeşil görünür. Ancak yeterli suya ulaşamayan yeni otlar da zamanla sararır.",
+      "result": "“Yeni otlar ektin, ancak otların yaşaması için gereken suyu sağlayamadın. Derenin akışı düzelmediği için yeni otlar da sararmaya başladı.\n\nBir can kaybettin. Bitkilerin büyümek için ihtiyaç duyduğu çevre koşullarını düşünerek yeniden dene.”",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "grass": 31,
+        "rabbits": 8,
+        "foxes": 2,
+        "flow": 12,
+        "bushes": 45,
+        "obstruction": 100
+      },
+      "settled": {
+        "grass": 11,
+        "rabbits": 7,
+        "foxes": 2,
+        "flow": 9,
+        "bushes": 45,
+        "obstruction": 100
+      }
+    },
+    {
+      "label": "C — Derenin akışını engelleyen taş ve dalları temizle.",
+      "correct": true,
+      "sceneChange": "Derenin akışını engelleyen taş ve dallar kaldırılır. Su yeniden çayıra ulaşır. Zaman geçişinin ardından otlar yeşerir, tavşanlar beslenmeye başlar ve çayırdaki hareketlilik artar.",
+      "result": "“Suyun önündeki engelleri kaldırarak derenin yeniden akmasını sağladın. Otlar yeterli suya ulaşınca toparlanmaya başladı. Bitkilerin iyileşmesi, onlarla bağlantılı diğer canlıları da olumlu etkiledi.”",
+      "button": "Devam Et",
+      "reflection": "“Bu kez canlıların sayısını değiştirmek gerekmiyordu. Suyun akışını düzeltmek, bütün çayırın toparlanmasını sağladı.”",
+      "immediate": {
+        "grass": 12,
+        "rabbits": 8,
+        "foxes": 2,
+        "flow": 30,
+        "bushes": 45,
+        "obstruction": 45
+      },
+      "settled": {
+        "grass": 31,
+        "rabbits": 10,
+        "foxes": 2,
+        "flow": 100,
+        "bushes": 80,
+        "obstruction": 0
+      }
+    }
+  ],
+  "initial": {
+    "grass": 12,
+    "rabbits": 8,
+    "foxes": 2,
+    "flow": 12,
+    "bushes": 45,
+    "obstruction": 100
+  }
+}

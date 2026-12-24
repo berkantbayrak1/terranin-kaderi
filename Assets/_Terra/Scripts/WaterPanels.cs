@@ -12,6 +12,11 @@ namespace Terra
                 Quaternion.identity, new Vector3(zoom,zoom,1));
             GUI.DrawTexture(new Rect(0,0,FieldWidth,625),landscape,ScaleMode.StretchToFill);
             if (AtSea) DrawSea(); else DrawMarsh();
+            if (!FreeSurvey)
+            {
+                if (run.Stage == Stage.Explore) DrawNavigation();
+                return;
+            }
             var place = new Rect(20,18,221,46);
             Box(place,Surface,23);
             GUI.Label(place,AtSea ? "Neriva Körfezi" : "Morna Bataklığı",centered);
@@ -24,32 +29,7 @@ namespace Terra
 
             if (survey == Survey.Explore)
             {
-                Marker();
-                Box(new Rect(375,18,361,46),Surface,23);
-                GUI.Label(new Rect(375,18,361,46),"İzle   /   "+Species(Focus.hunter),centered);
-                string move = AtSea ? "Işığa yüz" : "Işığa kürek çek";
-                DrawButton(new Rect(382,553,347,52), AtPoint ? "Gözlemle   [E]" : move+"   [E / tıkla]",FindStation);
-                DrawButton(new Rect(853,553,236,52),"Yeniden başlat  [R]",()=>EnterWater(water),false);
-                if (run.Stage == Stage.Title)
-                    DrawButton(new Rect(22,553,194,52),"Ana menü  [Esc]",ExitWater,false);
-                else
-                {
-                    Box(new Rect(22,553,280,52),Surface,20);
-                    GUI.Label(new Rect(22,553,280,52),"WASD veya tıkla",centered);
-                }
-                Vector2 click = Event.current.mousePosition;
-                if (GUI.Button(new Rect(0,70,FieldWidth,475),GUIContent.none,GUIStyle.none))
-                {
-                    destination = click;
-                    if (Vector2.Distance(destination,Focus.point) < 59) FindStation();
-                    else
-                    {
-                        destination.x = Mathf.Clamp(destination.x,AtSea ? 218 : 343,1000);
-                        destination.y = Mathf.Clamp(destination.y,AtSea ? 195 : 423,AtSea ? 429 : 517);
-                        steering = true;
-                        seekStation = false;
-                    }
-                }
+                DrawNavigation();
                 return;
             }
 
@@ -84,6 +64,30 @@ namespace Terra
                 !last ? "Sonraki gözlem" : AtSea ? "Morna Bataklığı’na geç" :
                 run.Stage==Stage.Title ? "Ana menüye dön" : "Gölet görevine geç";
             DrawButton(new Rect(351,531,409,51),next+"   [Enter]",TravelOn);
+        }
+
+        private void DrawNavigation()
+        {
+            Marker();
+            if (FreeSurvey) Box(new Rect(375,18,361,46),Surface,23);
+            if (FreeSurvey) GUI.Label(new Rect(375,18,361,46),"İzle   /   "+Species(Focus.hunter),centered);
+            string move = AtSea ? "Işığa yüz" : "Işığa kürek çek";
+            DrawButton(new Rect(382,553,347,52), AtPoint ? "Gözlemle   [E]" : move+"   [E / tıkla]",FindStation);
+            DrawButton(new Rect(853,553,236,52),"Yeniden başlat  [R]",()=>{if (FreeSurvey) EnterWater(water); else Restart();},false);
+            DrawButton(new Rect(22,553,194,52),"Ana menü  [Esc]",FreeSurvey ? ExitWater : Home,false);
+            Vector2 click = Event.current.mousePosition;
+            if (GUI.Button(new Rect(0,70,FieldWidth,475),GUIContent.none,GUIStyle.none))
+            {
+                destination = click;
+                if (Vector2.Distance(destination,TargetPoint) < 59) FindStation();
+                else
+                {
+                    destination.x = Mathf.Clamp(destination.x,AtSea ? 218 : 343,1000);
+                    destination.y = Mathf.Clamp(destination.y,AtSea ? 195 : 423,AtSea ? 429 : 517);
+                    steering = true;
+                    seekStation = false;
+                }
+            }
         }
 
         private string Chain()

@@ -1,0 +1,84 @@
+using System;
+using UnityEngine;
+using UnityEditor;
+
+namespace Terra.Editor
+{
+    public static class StoryChecks
+    {
+        [MenuItem("Terra/Dokuz olayı doğrula")]
+        public static void Run()
+        {
+            var events = new StoryEvent[9];
+            string[] names = { "Yelova", "Neriva", "Morna" };
+            for (int i=0;i<events.Length;i++)
+            {
+                string id = names[i/3] + "0" + (i%3+1);
+                var asset = AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/_Terra/Data/"+id+".json");
+                Require(asset != null,id);
+                var e = events[i] = i == 0 ? JsonUtility.FromJson<MeadowEvent>(asset.text)
+                                          : JsonUtility.FromJson<StoryEvent>(asset.text);
+                Require(e.id==id && e.number==i%3+1 && e.choices.Length==3 && !string.IsNullOrEmpty(e.opening)
+                    && !string.IsNullOrEmpty(e.dialogue) && !string.IsNullOrEmpty(e.situation),id);
+                for (int a=0;a<3;a++)
+                {
+                    var c = e.choices[a];
+                    Require(c.correct==("BCABBCBBC"[i]=="ABC"[a]) && c.label[0]=="ABC"[a] &&
+                        !string.IsNullOrEmpty(c.sceneChange) && !string.IsNullOrEmpty(c.result) &&
+                        c.button==(c.correct?"Devam Et":"Tekrar Dene") &&
+                        c.correct==!string.IsNullOrEmpty(c.reflection),id);
+                    if (i>0) Require(!c.immediate.Equals(e.initial) || !c.settled.Equals(e.initial),id);
+                }
+            }
+            var run = new RegionRun();
+            run.StartRoute(events,0,9);
+            for (int i=0;i<events.Length;i++)
+            {
+                var e = events[i];
+                Require(run.Current==e && run.Lives==9-2*(i%3),e.id);
+                int win = Array.FindIndex(e.choices,c=>c.correct);
+                for (int a=0;a<3;a++)
+                {
+                    if(a==win) continue;
+                    int lives=run.Lives;
+                    run.Observe();
+                    run.Select(a);
+                    run.Select(win);
+                    run.Project(.5f);
+                    run.Settle();
+                    run.Continue();
+                    Require(run.Stage==Stage.Result && run.Lives==lives-1 && run.Choice==e.choices[a],e.id);
+                    run.Retry();
+                    Require(run.Population.Equals(e.initial) && run.Stage==Stage.Explore && run.Lives==lives-1,e.id);
+                }
+                run.Observe();
+                run.Select(win);
+                run.Project(1);
+                run.Settle();
+                Require(run.Stage==Stage.Result && (i==0 || run.Population.Equals(e.choices[win].settled)),e.id);
+                run.Continue();
+            }
+            Require(run.Stage==Stage.Complete,"Gölet");
+            for(int first=0;first<9;first+=3)
+            {
+                run.StartRoute(events,first,1);
+                run.Observe();
+                run.Select(Array.FindIndex(run.Current.choices,c=>c.correct));
+                run.Settle();
+                run.Continue();
+                run.Observe();
+                run.Select(Array.FindIndex(run.Current.choices,c=>!c.correct));
+                run.Settle();
+                Require(run.Stage==Stage.Lost && run.Lives==0,"Can");
+                run.RestartRegion();
+                Require(run.Index==first && run.Lives==1,"Yeniden başlat");
+            }
+            Debug.Log("Terra: 9 olay, 27 seçim, canlar, tekrar deneme ve bölge geçişleri doğrulandı.");
+        }
+
+        private static void Require(bool valid, string label)
+        {
+            if(!valid) throw new InvalidOperationException("Olay verisi veya geçiş hatası: "+label);
+        }
+    }
+}

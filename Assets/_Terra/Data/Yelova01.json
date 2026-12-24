@@ -1,26 +1,21 @@
 {
+  "id": "Yelova01",
   "region": "Yelova Çayırı",
-  "rabbitMealsPerBirth": 2,
-  "foxMealsPerBirth": 2,
-  "rabbitFloor": 14,
-  "rabbitLimit": 24,
-  "grassRegrowthSeconds": 8,
-  "starvationSeconds": 5,
-  "foxStarvationSeconds": 24,
-  "foxHungerTimeScale": 4,
-  "title": "Çayırda Eksilen Yeşil",
-  "dialogue": "Ada, çayırda çok sayıda tavşan ve yalnızca bir tilki gördü. Otlar, yeniden büyüyebileceklerinden hızlı tüketiliyor.",
-  "situation": "Tavşanlar otla, tilkiler tavşanla beslenir. Hangi müdahale otların toparlanmasını sağlar?",
-  "completion": "Besin zincirini çözdün",
-  "initial": {
-    "grass": 8,
-    "rabbits": 16,
-    "foxes": 1
-  },
+  "number": 1,
+  "title": "ÇAYIRDA EKSİLEN YEŞİL",
+  "difficulty": "Basit",
+  "topic": "Besin Zinciri Dengesi",
+  "opening": "Arın, Yelova Çayırı’na ulaşır. Bir zamanlar yeşil otlarla kaplı olan alanlarda toprak görünmeye başlamıştır. Çok sayıda tavşan, kalan otların çevresinde beslenmektedir. Çayırda yalnızca birkaç kızıl tilki görülür.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Çayırda çok sayıda tavşan var, ama otlar iyice azalmış. Etrafta neredeyse hiç tilki görünmüyor. Bu değişimler birbiriyle bağlantılı olabilir.”",
+  "situation": "“Tilkiler tavşanlarla, tavşanlar ise otlarla beslenir. Yelova’da tilkilerin azalmasıyla tavşanlar aşırı çoğaldı. Otlar, yeniden büyüyebileceklerinden daha hızlı tüketiliyor.\n\nÇayırdaki dengeyi yeniden kurmak için ne yapmalısın?”",
   "choices": [
     {
-      "label": "A - Çayıra yalnızca yeni otlar ek.",
+      "label": "A — Çayıra yalnızca yeni otlar ek.",
       "correct": false,
+      "sceneChange": "Yeni otlar belirir. Ancak çok sayıdaki tavşan otlarla beslenmeye devam eder. Kısa süreli yeşillenmenin ardından otlar yeniden azalır.",
+      "result": "“Yeni otlar ektin, ancak otların azalmasına neden olan aşırı tüketimi durduramadın. Tavşanlar çok fazla olduğu için yeni otlar da kısa sürede tüketildi.\n\nBir can kaybettin. Otların neden bu kadar hızlı azaldığını düşünerek yeniden dene.”",
+      "button": "Tekrar Dene",
       "immediate": {
         "grass": 34,
         "rabbits": 16,
@@ -30,13 +25,15 @@
         "grass": 6,
         "rabbits": 16,
         "foxes": 1
-      },
-      "result": "Yeni otlar ektin, ancak otların azalmasına neden olan aşırı tüketimi durduramadın. Tavşanlar çok fazla olduğu için yeni otlar da kısa sürede tüketildi.",
-      "hint": "İpucu | Yeni otlar da yeniyor. Tavşan sayısını hangi canlı sınırlayabilir?"
+      }
     },
     {
-      "label": "B - Birkaç kızıl tilkinin bölgeye yeniden yerleşmesini sağla.",
+      "label": "B — Birkaç kızıl tilkinin bölgeye yeniden yerleşmesini sağla.",
       "correct": true,
+      "sceneChange": "Çayıra birkaç kızıl tilki gelir. Zaman geçişinin ardından tavşanların sayısı dengelenir. Otlar yeniden büyür ve çıplak alanlar yeşermeye başlar. Kanlı avlanma görüntüsü kullanılmaz.",
+      "result": "“Tilkilerin geri dönmesiyle tavşanların üzerindeki avcı baskısı arttı. Tavşanların sayısı dengelenince otlar yeniden büyüme fırsatı buldu.”",
+      "button": "Devam Et",
+      "reflection": "“Otların azalmasının nedenini anlamak için yalnızca otlara bakmam yetmiyormuş. Çayırdaki canlılar birbirini etkiliyor.”",
       "immediate": {
         "grass": 8,
         "rabbits": 16,
@@ -46,13 +43,14 @@
         "grass": 34,
         "rabbits": 7,
         "foxes": 5
-      },
-      "result": "Tilkilerin geri dönmesiyle tavşanların üzerindeki avcı baskısı arttı. Tavşanların sayısı dengelenince otlar yeniden büyüme fırsatı buldu.",
-      "reflection": "Ada: Otların azalmasının nedenini anlamak için yalnızca otlara bakmam yetmiyormuş. Çayırdaki canlılar birbirini etkiliyor."
+      }
     },
     {
-      "label": "C - Çayıra daha fazla tavşan getir.",
+      "label": "C — Çayıra daha fazla tavşan getir.",
       "correct": false,
+      "sceneChange": "Çayıra yeni tavşanlar gelir. Otların çevresindeki kalabalık artar ve kalan otlar daha hızlı azalır.",
+      "result": "“Yeni tavşanlar getirerek otlar üzerindeki tüketim baskısını artırdın. Zaten azalmış olan otlar, daha fazla tavşanı besleyemedi.\n\nBir can kaybettin. Çayıra eklediğin canlıların neyle beslendiğini düşünerek yeniden dene.”",
+      "button": "Tekrar Dene",
       "immediate": {
         "grass": 8,
         "rabbits": 24,
@@ -62,11 +60,23 @@
         "grass": 2,
         "rabbits": 24,
         "foxes": 1
-      },
-      "result": "Yeni tavşanlar getirerek otlar üzerindeki tüketim baskısını artırdın. Zaten azalmış olan otlar, daha fazla tavşanı besleyemedi.",
-      "hint": "İpucu | Yeni gelen tavşanlar da beslenmek zorunda. Bu, ot tüketimini nasıl değiştirir?"
+      }
     }
   ],
+  "rabbitMealsPerBirth": 2,
+  "foxMealsPerBirth": 2,
+  "rabbitFloor": 14,
+  "rabbitLimit": 24,
+  "grassRegrowthSeconds": 8,
+  "starvationSeconds": 5,
+  "foxStarvationSeconds": 24,
+  "foxHungerTimeScale": 4,
+  "completion": "Besin zincirini çözdün",
+  "initial": {
+    "grass": 8,
+    "rabbits": 16,
+    "foxes": 1
+  },
   "intro": "Tilki azalınca otlar neden seyrekleşti? Ada ile çayırı gözlemle ve otların yeniden büyümesini sağla.",
   "lesson": "Ot üreticidir. Otla beslenen tavşan, ottan enerji alır. Tilki tavşanı yediğinde enerjinin bir kısmı tilkiye geçer. Tavşanlar çoğalırsa otlar büyüme hızlarından daha hızlı tüketilebilir.",
   "challenge": {

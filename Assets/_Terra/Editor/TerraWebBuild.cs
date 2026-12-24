@@ -13,6 +13,7 @@ namespace Terra.Editor
         {
             if (EditorUserBuildSettings.activeBuildTarget != BuildTarget.WebGL)
                 throw new InvalidOperationException("Build Profiles içinden önce Web platformuna geç.");
+            StoryChecks.Run();
             const string scene = "Assets/_Terra/Scenes/YelovaPrototip.unity";
             var data = JsonUtility.FromJson<MeadowEvent>(AssetDatabase.LoadAssetAtPath<TextAsset>(
                 "Assets/_Terra/Data/Yelova01.json").text);

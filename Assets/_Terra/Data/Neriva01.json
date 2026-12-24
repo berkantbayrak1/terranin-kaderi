@@ -1,0 +1,99 @@
+{
+  "id": "Neriva01",
+  "region": "Neriva Körfezi",
+  "number": 1,
+  "title": "KAYBOLAN SU ALTI ORMANI",
+  "difficulty": "Basit",
+  "topic": "Besin Zinciri Dengesi",
+  "opening": "Yelova’daki dengeyi yeniden kuran Arın, Neriva Körfezi’ne ulaşır. Kıyıdan bakıldığında deniz sakin görünür. Ancak suyun altında, bir zamanlar sık kelp ormanlarıyla kaplı olan kayalık alanlar büyük ölçüde çıplaktır.\n\nDeniz tabanında çok sayıda deniz kestanesi bulunur. Seyrekleşmiş kelplerin yakınında yalnızca bir deniz samuru görülür. Uzakta, açık denizde küçük bir orka grubu ilerler.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Suyun altındaki şu büyük yosunlar… Bunlar kelp. Bir araya geldiklerinde su altında bir orman oluşturuyorlar. Ama burada çoğu kaybolmuş. Kayaların üzeri deniz kestaneleriyle dolu, çevredeyse yalnızca bir samur var. Bu canlıların arasındaki ilişkiyi anlamalıyım.”",
+  "situation": "Deniz samurları, deniz kestaneleriyle beslenir. Neriva’da samurların azalmasıyla deniz kestaneleri aşırı çoğaldı. Kestaneler kelpleri, yeniden büyüyebileceklerinden daha hızlı tüketiyor ve su altı ormanı giderek seyrekleşiyor.\n\nKelp ormanının yeniden toparlanması için ne yapmalısın?",
+  "choices": [
+    {
+      "label": "A — Deniz tabanına yeni kelpler ek.",
+      "correct": false,
+      "sceneChange": "Deniz tabanına yeni kelpler eklenir. Ancak çok sayıdaki deniz kestanesi yeni kelplerle de beslenir. Kısa süreli yeşillenmenin ardından taban yeniden seyrekleşir.",
+      "result": "Yeni kelpler ektin, ancak kelplerin azalmasına neden olan aşırı tüketimi durduramadın. Deniz kestaneleri hâlâ çok fazla olduğu için yeni kelpler de büyüme fırsatı bulamadan tüketildi.\n\nBir can kaybettin. Kelpleri tüketen canlıların neden çoğaldığını düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "kelp": 13,
+        "urchins": 17,
+        "otters": 1,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      },
+      "settled": {
+        "kelp": 2,
+        "urchins": 18,
+        "otters": 1,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      }
+    },
+    {
+      "label": "B — Körfeze birkaç deniz samurunun yerleşmesini destekle.",
+      "correct": true,
+      "sceneChange": "Körfeze birkaç deniz samuru gelir ve deniz kestaneleriyle beslenmeye başlar. Zaman geçişinin ardından kestanelerin sayısı azalır. Kayalık alanlarda genç kelpler belirir ve kelp ormanı yavaşça yeniden gelişir.",
+      "result": "Deniz samurlarının geri dönmesiyle kestanelerin üzerindeki avcı baskısı arttı. Kestanelerin sayısı azalınca kelpler yeniden büyüme fırsatı buldu. Samurlar, kestaneler ve kelpler arasındaki denge yeniden kuruluyor.",
+      "button": "Devam Et",
+      "reflection": "“Samurlar kelpleri ekip büyütmüyor. Ama kestanelerle beslenerek ormanın toparlanmasını sağlıyorlar. Bir canlının etkisi, beslendiği türün çok ötesine uzanabiliyor.”",
+      "immediate": {
+        "kelp": 3,
+        "urchins": 17,
+        "otters": 4,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      },
+      "settled": {
+        "kelp": 14,
+        "urchins": 6,
+        "otters": 4,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      }
+    },
+    {
+      "label": "C — Körfezdeki deniz kestanelerinin tamamını topla.",
+      "correct": false,
+      "sceneChange": "Deniz kestaneleri tamamen toplanır. Kelpler üzerindeki tüketim baskısı ortadan kalkar; ancak körfezdeki samurun besin kaynaklarından biri de yok olur. Samur, yiyecek aramak için bölgeden uzaklaşır.",
+      "result": "Deniz kestanelerinin tamamını kaldırarak kelplerin tüketilmesini durdurdun. Ancak kestaneler de bu ekosistemin bir parçası ve samurların besin kaynaklarından biri. Bir türü tamamen ortadan kaldırmak, besin zincirindeki diğer canlıları da etkiler.\n\nBir can kaybettin. Kestaneleri tamamen yok etmeden sayılarını nasıl dengeleyebileceğini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "kelp": 3,
+        "urchins": 0,
+        "otters": 1,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      },
+      "settled": {
+        "kelp": 11,
+        "urchins": 0,
+        "otters": 0,
+        "orcas": 2,
+        "sand": 0,
+        "obstruction": 0,
+        "hunting": 0
+      }
+    }
+  ],
+  "initial": {
+    "kelp": 3,
+    "urchins": 17,
+    "otters": 1,
+    "orcas": 2,
+    "sand": 0,
+    "obstruction": 0,
+    "hunting": 0
+  }
+}

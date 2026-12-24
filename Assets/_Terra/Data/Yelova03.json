@@ -1,0 +1,92 @@
+{
+  "id": "Yelova03",
+  "region": "Yelova Çayırı",
+  "number": 3,
+  "title": "YEŞİLLİĞİN ARDINDAKİ SESSİZLİK",
+  "difficulty": "Karmaşık",
+  "topic": "Çoklu Baskı",
+  "opening": "Derenin önündeki engeller kaldırıldıktan sonra Yelova yeniden yeşermiştir. Ancak zamanla çevreden gelen tilkilerin sayısı artmış, tavşanlar giderek azalmıştır. Çayırdaki otlar uzarken ortalıkta yalnızca birkaç tavşan görünür.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Dere akıyor, otlar da yeşil… Ama tavşanlar nerede? Etrafta eskisinden çok daha fazla tilki var. Kalan tavşanlar çalılıkların arasından çıkamıyor. Çayırın yeşil görünmesi, her şeyin yolunda olduğu anlamına gelmiyor.”",
+  "situation": "“Yelova’ya dışarıdan gelen tilkiler, tavşanlar üzerindeki avcı baskısını artırdı. Tavşanlar azaldığı için otlar daha az tüketiliyor ve çayırda giderek büyüyor. Kalan tavşanlar çalılıklara sığınıyor.\n\nYelova’daki dengeyi yeniden kurmak için ne yapmalısın?”",
+  "choices": [
+    {
+      "label": "A — Tilkilerin bir kısmını komşu vadiye yönlendir ve tavşanların sığındığı çalılıkları koru.",
+      "correct": true,
+      "sceneChange": "Tilkilerin bir kısmı komşu vadiye doğru uzaklaşır. Çalılıklar korunur. Zaman geçişinin ardından tavşanlar saklandıkları yerlerden çıkıp otlamaya başlar. Tavşanların sayısı yavaşça toparlanırken otların yoğunluğu dengelenir.",
+      "result": "“Avcı baskısını azalttın ve tavşanların saklanma alanlarını korudun. Tavşanlar zamanla toparlanarak yeniden otlamaya başladı. Yelova’da otlar, tavşanlar ve tilkiler arasındaki denge yeniden kuruluyor.”",
+      "button": "Devam Et",
+      "reflection": "“İlk geldiğimde tilkiler azdı, şimdi ise fazla. Aynı müdahale her durumda işe yaramıyor. Önce doğada neyin değiştiğini anlamalıyım.”",
+      "immediate": {
+        "grass": 34,
+        "rabbits": 3,
+        "foxes": 5,
+        "flow": 100,
+        "bushes": 100,
+        "obstruction": 0
+      },
+      "settled": {
+        "grass": 21,
+        "rabbits": 10,
+        "foxes": 2,
+        "flow": 100,
+        "bushes": 100,
+        "obstruction": 0
+      }
+    },
+    {
+      "label": "B — Azalan tavşanların yerine çayıra çok sayıda yeni tavşan getir.",
+      "correct": false,
+      "sceneChange": "Çayıra yeni tavşanlar gelir. Ancak tilki sayısı hâlâ fazla olduğu için tavşanların üzerindeki avcı baskısı sürer. Kısa süreli artışın ardından tavşan sayısı yeniden düşer.",
+      "result": "“Yeni tavşanlar getirdin, ancak tavşanların azalmasına neden olan avcı baskısını değiştirmedin. Tilkiler çok sayıda olduğu için yeni gelen tavşanlar da aynı sorunla karşılaştı.\n\nBir can kaybettin. Tavşanların neden azaldığını düşünerek yeniden dene.”",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "grass": 34,
+        "rabbits": 18,
+        "foxes": 5,
+        "flow": 100,
+        "bushes": 100,
+        "obstruction": 0
+      },
+      "settled": {
+        "grass": 29,
+        "rabbits": 4,
+        "foxes": 5,
+        "flow": 100,
+        "bushes": 100,
+        "obstruction": 0
+      }
+    },
+    {
+      "label": "C — Fazla büyüyen otları biç ve çayırı açmak için çalılıkları temizle.",
+      "correct": false,
+      "sceneChange": "Uzun otlar biçilir, çalılıklar kaldırılır. Çayır daha açık görünür; ancak tavşanların saklanabileceği alanlar azalır. Tilkiler tavşanlara daha kolay ulaşır.",
+      "result": "“Otları kısalttın, ancak besin zincirindeki dengesizliği çözemedin. Üstelik çalılıkları kaldırarak tavşanların saklanma alanlarını yok ettin. Tavşanlar avcılara karşı daha savunmasız kaldı.\n\nBir can kaybettin. Müdahalenin diğer canlıları nasıl etkilediğini düşünerek yeniden dene.”",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "grass": 9,
+        "rabbits": 3,
+        "foxes": 5,
+        "flow": 100,
+        "bushes": 0,
+        "obstruction": 0
+      },
+      "settled": {
+        "grass": 8,
+        "rabbits": 1,
+        "foxes": 5,
+        "flow": 100,
+        "bushes": 0,
+        "obstruction": 0
+      }
+    }
+  ],
+  "initial": {
+    "grass": 34,
+    "rabbits": 3,
+    "foxes": 5,
+    "flow": 100,
+    "bushes": 100,
+    "obstruction": 0
+  }
+}

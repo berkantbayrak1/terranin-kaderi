@@ -1,0 +1,85 @@
+{
+  "id": "Morna01",
+  "region": "Morna Bataklığı",
+  "number": 1,
+  "title": "SUSMAYAN VIZILTI",
+  "difficulty": "Basit",
+  "topic": "Avcı Eksikliği",
+  "opening": "Neriva Körfezi’nden ayrılan Arın, Morna Bataklığı’na ulaşır. Sığ suların üzerinde yoğun sivrisinek kümeleri dolaşır. Vızıltılar, kıyıdaki kurbağaların seslerini bastırmaktadır.\n\nBüyük kurbağaların sayısı normal görünürken çevrede yalnızca birkaç yusufçuk vardır. Kıyı boyunca bazı sazlıklar seyrekleşmiş, yusufçukların konup dinlenebileceği saplar azalmıştır.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Her yerde sivrisinek var. Kurbağalar besleniyor ama sayıları dengelemeye yetmiyor gibi. Suyun üzerinde uçan yusufçuklar ise çok az. Kıyıdaki sazlıkların seyrekleşmesi, onların burada yaşamasını zorlaştırmış olabilir.”",
+  "situation": "Yusufçuklar sivrisineklerle beslenir. Morna’da yusufçukların azalmasıyla sivrisineklerin üzerindeki avcı baskısı düştü ve sayıları aşırı arttı.\n\nYusufçukların dinlenip avlanırken kullanabileceği sazlık alanlar da seyrekleşmiş durumda.\n\nSivrisineklerin sayısını dengelemek için ne yapmalısın?",
+  "choices": [
+    {
+      "label": "A — Bataklıktaki sivrisineklerin tamamını yok et.",
+      "correct": false,
+      "sceneChange": "Sivrisinek kümeleri kaybolur ve vızıltı kesilir. Ancak yusufçukların ve kurbağaların besin kaynaklarından biri de ortadan kalkar. Sazlıklardaki eksiklik devam eder.",
+      "result": "Sivrisinekleri tamamen ortadan kaldırdın, ancak onları tüketen canlıların besin kaynaklarından birini de yok ettin. Üstelik yusufçukların yaşam alanındaki sorunu çözmedin. Amaç bir türü tamamen silmek değil, türler arasındaki dengeyi yeniden kurmaktır.\n\nBir can kaybettin. Sivrisineklerin doğal avcılarını nasıl destekleyebileceğini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "mosquitoes": 0,
+        "dragonflies": 2,
+        "frogs": 3,
+        "reeds": 2,
+        "algae": 0
+      },
+      "settled": {
+        "mosquitoes": 0,
+        "dragonflies": 1,
+        "frogs": 2,
+        "reeds": 2,
+        "algae": 0
+      }
+    },
+    {
+      "label": "B — Yusufçukların dinlenip avlanabileceği sazlık alanları destekle.",
+      "correct": true,
+      "sceneChange": "Seyrekleşmiş kıyı kesimlerinde sazlıkların gelişmesi desteklenir. Zaman geçişinin ardından yusufçuklar sazlara konmaya ve su üzerinde avlanmaya başlar. Yusufçuklar arttıkça yoğun sivrisinek kümeleri küçülür.",
+      "result": "Yusufçukların kullanabileceği yaşam alanlarını iyileştirdin. Yusufçuklar bölgede yeniden çoğalıp sivrisineklerle beslenmeye başladı. Sivrisinekler tamamen yok olmadan, sayıları daha dengeli bir düzeye geriledi.",
+      "button": "Devam Et",
+      "reflection": "“Sivrisinekleri azaltmak için yusufçukların neye ihtiyaç duyduğunu anlamam gerekiyormuş. Bazen bir canlıya yardım etmek, bütün çevresini etkiliyor.”",
+      "immediate": {
+        "mosquitoes": 26,
+        "dragonflies": 2,
+        "frogs": 3,
+        "reeds": 5,
+        "algae": 0
+      },
+      "settled": {
+        "mosquitoes": 8,
+        "dragonflies": 7,
+        "frogs": 3,
+        "reeds": 9,
+        "algae": 0
+      }
+    },
+    {
+      "label": "C — Bataklığa çok sayıda büyük kurbağa getir.",
+      "correct": false,
+      "sceneChange": "Bataklığa çok sayıda büyük kurbağa gelir. Kurbağalar sivrisineklerle beslenirken yakalayabildikleri yetişkin yusufçukları da avlar. Zaten az olan yusufçuklar daha da azalır.",
+      "result": "Büyük kurbağalar yalnızca sivrisineklerle beslenmez; yetişkin yusufçukları da avlayabilir. Çok sayıda kurbağa getirerek sivrisineklerin diğer avcıları üzerindeki baskıyı artırdın. Yusufçukların yaşam alanındaki eksiklik de devam ediyor.\n\nBir can kaybettin. Eklediğin avcının başka hangi canlıları etkileyebileceğini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "mosquitoes": 26,
+        "dragonflies": 2,
+        "frogs": 8,
+        "reeds": 2,
+        "algae": 0
+      },
+      "settled": {
+        "mosquitoes": 20,
+        "dragonflies": 0,
+        "frogs": 8,
+        "reeds": 2,
+        "algae": 0
+      }
+    }
+  ],
+  "initial": {
+    "mosquitoes": 26,
+    "dragonflies": 2,
+    "frogs": 3,
+    "reeds": 2,
+    "algae": 0
+  }
+}

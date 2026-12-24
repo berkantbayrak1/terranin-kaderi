@@ -657,7 +657,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   startingLives: 3
-  firstEvent: {fileID: 4900000, guid: 0be0138f01ebf1536647d06ef4ebb2da, type: 3}
+  eventFiles:
+  - {fileID: 4900000, guid: 0be0138f01ebf1536647d06ef4ebb2da, type: 3}
+  - {fileID: 4900000, guid: f5add9e919d04f8a93d75519d97a9195, type: 3}
+  - {fileID: 4900000, guid: e7376dc766454935bd57290ba1bc369e, type: 3}
+  - {fileID: 4900000, guid: 80bf15fed7294954b688b2886de28af4, type: 3}
+  - {fileID: 4900000, guid: 12f7108b823f45d789a3a33e66a50138, type: 3}
+  - {fileID: 4900000, guid: 4b571a9ac96a47d9a05216b5e3ad2c93, type: 3}
+  - {fileID: 4900000, guid: c5a8c7ee95b146ee8df51b097a818ec1, type: 3}
+  - {fileID: 4900000, guid: 2734c1c60c614bf9abe95a8d8de4d3ad, type: 3}
+  - {fileID: 4900000, guid: 132616a421964989b0ec41446046aa3e, type: 3}
 --- !u!114 &93001004
 MonoBehaviour:
   m_ObjectHideFlags: 0

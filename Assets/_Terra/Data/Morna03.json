@@ -1,0 +1,85 @@
+{
+  "id": "Morna03",
+  "region": "Morna Bataklığı",
+  "number": 3,
+  "title": "BATAKLIĞIN SESSİZLİĞİ",
+  "difficulty": "Karmaşık",
+  "topic": "Besin Ağında Aşırı Avcı Baskısı",
+  "opening": "Yüzey örtüsünün seyreltilmesiyle Morna’nın bitkileri toparlanmış, sazlıklar yeniden gelişmiştir. Zaman içinde çevredeki sulak alanlardan gelen büyük kurbağalar da burada toplanır.\n\nKurbağaların sayısı giderek artarken hem sivrisinekler hem de yetişkin yusufçuklar yoğun biçimde avlanır. Önceleri vızıltıların duyulduğu, yusufçukların uçuştuğu kıyı şimdi sessizdir. Çok sayıdaki kurbağa, azalan besinleri bulmak için aynı alanlarda dolaşmaktadır.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Bataklık sessizleşmiş… Ama bu kez sessizlik iyiye işaret değil. Kurbağalar çok fazla, böceklerse neredeyse görünmüyor. Kurbağalar hem sivrisinekleri hem de yusufçukları tüketmiş. Şimdi kendileri de yiyecek bulmakta zorlanıyor.”",
+  "situation": "Morna’da büyük kurbağaların sayısı aşırı arttı. Kurbağalar hem sivrisinekleri hem de yetişkin yusufçukları avladıkları için iki grubun da sayısı azaldı.\n\nAzalan besinler, kurbağalar arasındaki rekabeti artırıyor. Sazlıklar yerinde olsa da mevcut avcı baskısı böceklerin toparlanmasını zorlaştırıyor.\n\nBesin ağındaki dengeyi yeniden kurmak için ne yapmalısın?",
+  "choices": [
+    {
+      "label": "A — Bataklığa yalnızca yeni yusufçuklar bırak.",
+      "correct": false,
+      "sceneChange": "Bataklığa yeni yusufçuklar bırakılır. Ancak çok sayıdaki büyük kurbağa onları da avlar. Yusufçukların sayısı kısa süreliğine artsa da yeniden azalır.",
+      "result": "Yeni yusufçuklar getirdin, ancak üzerlerindeki avcı baskısını azaltmadın. Üstelik yusufçukların besin kaynaklarından olan sivrisinekler de azalmış durumda. Yalnızca bir canlı grubunu artırmak, besin ağındaki iki sorunu birden çözmedi.\n\nBir can kaybettin. Yusufçukların hem avcılarını hem de besinlerini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "mosquitoes": 2,
+        "dragonflies": 8,
+        "frogs": 9,
+        "reeds": 9,
+        "algae": 15
+      },
+      "settled": {
+        "mosquitoes": 1,
+        "dragonflies": 1,
+        "frogs": 9,
+        "reeds": 9,
+        "algae": 15
+      }
+    },
+    {
+      "label": "B — Bataklıkta kalan sivrisinekleri de yok et.",
+      "correct": false,
+      "sceneChange": "Kalan sivrisinekler de kaybolur. Yusufçukların ve kurbağaların ulaşabileceği besinler daha da azalır. Kurbağalar yiyecek aramaya devam ederken bataklıktaki hareketlilik düşer.",
+      "result": "Bu kez sivrisinekler fazla değildi; zaten azalmışlardı. Kalanları da yok ederek hem yusufçukların hem de kurbağaların besin kaynaklarından birini ortadan kaldırdın. Besin sıkıntısı daha da arttı.\n\nBir can kaybettin. Bir canlının az ya da çok olmasının farklı sonuçlar doğurabileceğini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "mosquitoes": 0,
+        "dragonflies": 1,
+        "frogs": 9,
+        "reeds": 9,
+        "algae": 15
+      },
+      "settled": {
+        "mosquitoes": 0,
+        "dragonflies": 0,
+        "frogs": 9,
+        "reeds": 9,
+        "algae": 15
+      }
+    },
+    {
+      "label": "C — Fazla kurbağaların bir kısmını komşu sulak alanlara yönlendir ve sazlıkları koru.",
+      "correct": true,
+      "sceneChange": "Büyük kurbağaların bir kısmı komşu sulak alanlara yönelir. Sazlıklar korunur. Zaman geçişinin ardından avcı baskısı azalan böceklerin sayısı toparlanmaya başlar. Sazların üzerinde yeniden yusufçuklar görülür; sivrisinekler de aşırı yoğunlaşmadan besin ağındaki yerini alır.",
+      "result": "Kurbağaların bir kısmını başka sulak alanlara yönlendirerek böcekler üzerindeki avcı baskısını azalttın. Sazlıkları koruyarak toparlanan canlıların kullanabileceği alanları da sürdürdün.\n\nSivrisinekler ve yusufçuklar yeniden dengelenirken kalan kurbağaların besin için rekabeti de azaldı. Birden fazla canlıyı ve aralarındaki ilişkileri birlikte değerlendirerek Morna’nın toparlanmasını sağladın.",
+      "button": "Devam Et",
+      "reflection": "“İlk geldiğimde sivrisinekler fazlaydı. Şimdi onları korumak da çözümün bir parçası oldu. Doğada dengeyi korumak için her seferinde yeniden gözlem yapmam gerekiyor.”",
+      "immediate": {
+        "mosquitoes": 2,
+        "dragonflies": 1,
+        "frogs": 8,
+        "reeds": 9,
+        "algae": 15
+      },
+      "settled": {
+        "mosquitoes": 8,
+        "dragonflies": 6,
+        "frogs": 3,
+        "reeds": 9,
+        "algae": 15
+      }
+    }
+  ],
+  "initial": {
+    "mosquitoes": 2,
+    "dragonflies": 1,
+    "frogs": 9,
+    "reeds": 9,
+    "algae": 15
+  }
+}

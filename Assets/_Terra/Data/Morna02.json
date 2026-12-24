@@ -1,0 +1,85 @@
+{
+  "id": "Morna02",
+  "region": "Morna Bataklığı",
+  "number": 2,
+  "title": "ÖRTÜLEN SU",
+  "difficulty": "Orta",
+  "topic": "Işık ve Barınak Kaybı",
+  "opening": "Sazlıkların desteklenmesiyle yusufçuklar geri dönmüş, sivrisineklerin sayısı dengelenmiştir. Ancak zamanla bataklığın durgun kesimlerinde yoğun bir su yosunu örtüsü oluşur.\n\nÖrtü su yüzeyine yayılırken suyun altı karanlıklaşır. Sığ kıyılardaki genç bitkilerin gelişimi zayıflar, sazlıkların bazı bölümleri seyrekleşir. Yusufçukların konabileceği, kurbağaların saklanabileceği alanlar azalır.\n\nArın, gözlem noktasına ulaşır.",
+  "speaker": "Arın",
+  "dialogue": "“Suyun yüzeyi yeşil bir örtüyle kaplanmış. Altındaki bitkiler eskisi kadar ışık alamıyor. Yeni sazlar da gelişememiş. Yusufçuklar ve kurbağalar azalıyor ama bu kez önce yaşadıkları yere bakmalıyım.”",
+  "situation": "Yoğun su yosunu örtüsü, suyun altına ulaşan ışığı azaltıyor. Sığ kıyılardaki bitkilerin gelişimi zayıflarken sazlık alanlar da seyrekleşiyor.\n\nYusufçuklar ve kurbağalar, kullandıkları bitki örtüsünün azalmasından etkileniyor.\n\nBataklıktaki yaşam alanlarının toparlanması için ne yapmalısın?",
+  "choices": [
+    {
+      "label": "A — Bataklığa doğrudan yeni yusufçuklar ve kurbağalar bırak.",
+      "correct": false,
+      "sceneChange": "Bataklığa yeni yusufçuklar ve kurbağalar gelir. Ancak yoğun yüzey örtüsü ve seyrek sazlıklar değişmez. Gelen canlılar uygun alan bulmakta zorlanır; sayılarındaki artış kalıcı olmaz.",
+      "result": "Yeni canlılar getirdin, ancak onların yaşamasını zorlaştıran koşulları değiştirmedin. Işık ve barınak sorunu sürdüğü için bataklık, gelen canlıları destekleyemiyor.\n\nBir can kaybettin. Canlıları artırmadan önce yaşam alanlarını nasıl iyileştirebileceğini düşünerek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "mosquitoes": 9,
+        "dragonflies": 7,
+        "frogs": 6,
+        "reeds": 2,
+        "algae": 97
+      },
+      "settled": {
+        "mosquitoes": 9,
+        "dragonflies": 2,
+        "frogs": 2,
+        "reeds": 2,
+        "algae": 97
+      }
+    },
+    {
+      "label": "B — Yoğun yüzey örtüsünü yer yer seyrelterek kıyı bitkilerinin ve sazlıkların yeniden gelişmesini sağla.",
+      "correct": true,
+      "sceneChange": "Suyun yüzeyini kaplayan yoğun örtü belirli alanlarda seyreltilir. Açılan bölümlerden suyun altına daha fazla ışık ulaşır. Zaman geçişinin ardından kıyı bitkileri ve genç sazlar gelişir. Yusufçuklar sazlara konar, kurbağalar yeniden bitkilerin arasına yerleşir.",
+      "result": "Yüzey örtüsünü yer yer seyrelterek ışığın suya ulaşmasını artırdın. Bitki örtüsü zamanla toparlandı ve canlıların kullanabileceği alanlar yeniden oluştu. Yaşam alanındaki iyileşme, yusufçukların ve kurbağaların geri dönmesini destekledi.",
+      "button": "Devam Et",
+      "reflection": "“Suyun üstündeki yeşillik, altındaki yaşamı gizliyormuş. Yalnızca canlıları saymak yetmiyor; ışığı, suyu ve saklandıkları yerleri de gözlemlemeliyim.”",
+      "immediate": {
+        "mosquitoes": 9,
+        "dragonflies": 2,
+        "frogs": 2,
+        "reeds": 2,
+        "algae": 72
+      },
+      "settled": {
+        "mosquitoes": 8,
+        "dragonflies": 6,
+        "frogs": 4,
+        "reeds": 9,
+        "algae": 22
+      }
+    },
+    {
+      "label": "C — Suyun çevresini açmak için kalan sazlıkları da kes.",
+      "correct": false,
+      "sceneChange": "Kalan sazlıklar kesilir. Kıyı daha açık görünür, fakat su yüzeyindeki yoğun örtü yerinde kalır. Yusufçukların konabileceği saplar ve kurbağaların saklanabileceği alanlar daha da azalır.",
+      "result": "Sazlıkları kesmek, suyun yüzeyindeki yoğun örtüyü ortadan kaldırmadı. Üstelik canlıların kullanabildiği son barınakları da azalttın. Bataklığın daha açık görünmesi, yaşam koşullarının iyileştiği anlamına gelmez.\n\nBir can kaybettin. Soruna neden olan örtüyle canlılara barınak sağlayan bitkileri ayırt ederek yeniden dene.",
+      "button": "Tekrar Dene",
+      "immediate": {
+        "mosquitoes": 9,
+        "dragonflies": 2,
+        "frogs": 2,
+        "reeds": 0,
+        "algae": 97
+      },
+      "settled": {
+        "mosquitoes": 12,
+        "dragonflies": 1,
+        "frogs": 1,
+        "reeds": 0,
+        "algae": 97
+      }
+    }
+  ],
+  "initial": {
+    "mosquitoes": 9,
+    "dragonflies": 2,
+    "frogs": 2,
+    "reeds": 2,
+    "algae": 97
+  }
+}
