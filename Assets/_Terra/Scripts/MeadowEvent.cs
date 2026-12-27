@@ -123,6 +123,38 @@ namespace Terra
             return true;
         }
 
+        internal enum Meal { None, Orca, Otter, FrogDragonfly, FrogMosquito, Dragonfly }
+
+        // Keep the shortage or abundance described by the current lesson visible.
+        internal bool CanFeed(Meal hunter)
+        {
+            if (Stage != Stage.Explore) return false;
+            var p = Population;
+            var start = Current.initial;
+            switch (hunter)
+            {
+                case Meal.Orca: return p.hunting > 0 && p.orcas > 0 && p.otters > 1;
+                case Meal.Otter: return p.otters > 0 && p.urchins > Math.Max(1, start.urchins*3/4);
+                case Meal.FrogDragonfly: return p.frogs > 0 && p.dragonflies > 1;
+                case Meal.FrogMosquito:
+                case Meal.Dragonfly:
+                    return (hunter == Meal.Dragonfly ? p.dragonflies : p.frogs) > 0 &&
+                        p.mosquitoes > Math.Max(1, start.mosquitoes*2/3);
+                default: return false;
+            }
+        }
+
+        internal void Feed(Meal hunter)
+        {
+            if (!CanFeed(hunter)) return;
+            var p = Population;
+            if (hunter == Meal.Orca) p.otters--;
+            else if (hunter == Meal.Otter) p.urchins--;
+            else if (hunter == Meal.FrogDragonfly) p.dragonflies--;
+            else p.mosquitoes--;
+            Population = p;
+        }
+
         public bool TryGraze(int capacity)
         {
             if (!Simulating || Population.grass <= 0 || Population.rabbits <= 0) return false;

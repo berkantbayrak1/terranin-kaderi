@@ -24,6 +24,9 @@ namespace Terra
 
         private void ReadOutcome()
         {
+            if (run.Stage == Stage.Lost) Effect("Bolge_Yok_Oldu");
+            else if (!run.Choice.correct) Effect("Can_Kaybi");
+            else Effect(Story.number == 3 ? "Bolge_Kurtuldu" : "Yildiz");
             int index = System.Array.IndexOf(Story.choices,run.Choice);
             Speak(VoiceId + "_sonuc_" + "abc"[index],run.Choice.correct ? VoiceId + "_ada_son" : null);
         }
@@ -39,6 +42,7 @@ namespace Terra
                 speech.spatialBlend = 0;
                 speech.loop = false;
             }
+            speech.volume=mix[3]*.01f;
             run.Listening = true;
             nextLine = followUp;
             BeginLine(line);
@@ -54,6 +58,7 @@ namespace Terra
                 return;
             }
             adaSpeaking = line == "ada_final" || line.EndsWith("_ada") || line.EndsWith("_ada_son");
+            if (adaSpeaking) SetMouthTrack(line);
             started = false;
             loadingSince = Time.realtimeSinceStartup;
             speech.clip = clip;
@@ -102,6 +107,8 @@ namespace Terra
 
         private void OnDisable()
         {
+            CloseOverlayOnDisable();
+            StopSoundscape();
             ReleaseClip();
             nextLine = null;
             run.Listening = false;
@@ -123,12 +130,13 @@ namespace Terra
         private void IntroCaptions(float width, float height)
         {
             var text = new GUIContent(PanelText(Story.dialogue));
-            const float captionWidth = 702;
-            float h = Mathf.Max(55,body.CalcHeight(text,captionWidth)+6);
-            var area = new Rect((width-976)/2,height-h-42,976,h+26);
-            Box(area,Panel,18);
-            SpeechStatus(new Rect(area.x+14,area.center.y-26,212,52));
-            GUI.Label(new Rect(area.x+244,area.y+13,captionWidth,h),text,body);
+            const float captionWidth = 742;
+            float h = body.CalcHeight(text,captionWidth)+4;
+            var area = new Rect((width-988)/2,height-h-92,988,h+75);
+            Box(area,Panel,22);
+            DrawSpeaker(new Rect(area.x+10,area.yMax-184,178,178));
+            SpeechStatus(new Rect(area.x+201,area.y+8,224,44));
+            GUI.Label(new Rect(area.x+208,area.y+56,captionWidth,h),text,body);
         }
     }
 }

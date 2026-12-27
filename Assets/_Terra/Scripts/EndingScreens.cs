@@ -16,6 +16,7 @@ namespace Terra
         private void OnDestroy()
         {
             if (endingShade) Destroy(endingShade);
+            if (moss) Destroy(moss);
         }
 
         private void DrawEnding(float width, float height, bool won)
@@ -90,11 +91,15 @@ namespace Terra
             FitCopy(new Rect(54,202,510,305),PanelText(Farewell));
             GUI.Label(new Rect(641,472,451,40),eventData.completion,heading);
             GUI.Label(new Rect(641,510,437,37),$"Gölet   3 / 3      |      Deneme   {attempts}",endingLabel);
-            GUI.Label(new Rect(641,545,435,70),feedback,endingNote);
-            if (Speaking) { SpeechStatus(new Rect(54,526,507,58)); return; }
+            if (Speaking)
+            {
+                DrawSpeaker(new Rect(563,280,186,186));
+                SpeechStatus(new Rect(54,526,507,58));
+                return;
+            }
             DrawButton(new Rect(54,526,247,58),"Yeniden oyna  [Enter]",StartRegion);
             DrawButton(new Rect(313,526,248,58),"Besin eşleştirme  [B]",Bonus,false);
-            DrawButton(new Rect(885,22,202,47),"Ana menü  [Esc]",Home,false);
+            DrawButton(new Rect(885,22,202,47),"Ana menü",Home,false);
         }
 
         private void DrawDefeat()
@@ -108,16 +113,19 @@ namespace Terra
             else
             {
                 DrawButton(new Rect(54,526,247,58),"Tekrar dene  [Enter]",FreeSurvey ? TravelOn : Restart);
-                DrawButton(new Rect(313,526,225,58),"Ana menü  [Esc]",Home,false);
+                DrawButton(new Rect(313,526,225,58),"Ana menü",Home,false);
             }
-            GUI.Label(new Rect(641,477,439,35), FreeSurvey ? "BESİN EŞLEŞTİRME" : Story.title,endingLabel);
-            string hint = "Bir sonraki denemende kimin neyle beslendiğine dikkat et.";
-            if (!FreeSurvey && water==Water.None)
+            if (FreeSurvey)
             {
-                var p=run.Population;
-                hint = $"Önce / sonra\nOt {observed.grass} / {p.grass}     Tavşan {observed.rabbits} / {p.rabbits}     Tilki {observed.foxes} / {p.foxes}";
+                GUI.Label(new Rect(641,477,439,35),"BESİN EŞLEŞTİRME",endingLabel);
+                GUI.Label(new Rect(641,524,449,75),"Bir sonraki denemende avcıya ve avına dikkat et.",endingNote);
             }
-            GUI.Label(new Rect(641,524,449,75),hint,endingNote);
+            else
+            {
+                float top=606-ComparisonHeight;
+                GUI.Label(new Rect(605,top-45,478,40),Story.title,endingLabel);
+                DrawComparison(603,top,478);
+            }
         }
     }
 }

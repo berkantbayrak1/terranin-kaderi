@@ -9,7 +9,7 @@ namespace Terra
         private bool guide;
         private int menuIndex, fieldMask;
         private GUIStyle menuLabel, guideText;
-        private readonly float[] emphasis = new float[2];
+        private readonly float[] emphasis = new float[3];
 
         private void OpenTitle()
         {
@@ -26,16 +26,24 @@ namespace Terra
             if (keys == null) return;
             bool confirm = keys.enterKey.wasPressedThisFrame || keys.numpadEnterKey.wasPressedThisFrame ||
                            keys.spaceKey.wasPressedThisFrame;
-            if (guide)
+            if (lessonOpen)
             {
-                if (keys.escapeKey.wasPressedThisFrame || confirm) { guide = false; menuIndex = 0; }
+                if (keys.escapeKey.wasPressedThisFrame) CloseLesson();
+                else if (keys.spaceKey.wasPressedThisFrame) ToggleVideo();
                 return;
             }
-            if (keys.downArrowKey.wasPressedThisFrame || keys.upArrowKey.wasPressedThisFrame ||
-                keys.tabKey.wasPressedThisFrame) menuIndex = 1-menuIndex;
+            if (guide)
+            {
+                if (keys.vKey.wasPressedThisFrame) OpenLesson();
+                else if (keys.escapeKey.wasPressedThisFrame || confirm) { guide = false; menuIndex = 0; }
+                return;
+            }
+            menuIndex = Navigate(keys,menuIndex,3);
             if (!confirm) return;
+            Effect("UI_Secim");
             if (menuIndex == 0) StartRegion();
-            else guide = true;
+            else if (menuIndex==1) guide = true;
+            else OpenSettings();
         }
 
         // Rotate in the same virtual canvas coordinates at every display resolution.
@@ -75,18 +83,21 @@ namespace Terra
             }
             menuLabel ??= new GUIStyle(centered) { fontSize=26, wordWrap=false };
             guideText ??= new GUIStyle(body) { fontSize=19, alignment=TextAnchor.MiddleLeft };
-            if (!guide)
+            if (overlay==Overlay.Settings) { GUI.matrix = saved; return; }
+            if (lessonOpen) DrawLesson(1111,625);
+            else if (!guide)
             {
                 MenuChoice(0,342,"Oyuna Başla",StartRegion);
                 MenuChoice(1,422,"Nasıl Oynanır?",()=>guide=true);
+                MenuChoice(2,502,"Ayarlar",OpenSettings);
                 // Decorative compass points below the choices.
                 for(int n=-1;n<=1;n+=2)
                 {
-                    Box(new Rect(279+n*62-39,516,78,1),new Color(1,.79f,.36f,.5f),0);
-                    Gem(279+n*18,516,4,Gold);
+                    Box(new Rect(279+n*62-39,594,78,1),new Color(1,.79f,.36f,.5f),0);
+                    Gem(279+n*18,594,4,Gold);
                 }
-                Gem(279,516,9,Gold);
-                Gem(279,516,5,Ink);
+                Gem(279,594,9,Gold);
+                Gem(279,594,5,Ink);
             }
             else
             {
@@ -99,9 +110,10 @@ namespace Terra
                 GuideLine(247,"Shift + yön","Karada koş");
                 GuideLine(288,"E / Enter","Işığa git ve gözlemle");
                 GuideLine(329,"A / B / C","Bir müdahale seç");
-                GuideLine(370,"H","İlk olayda ipucunu ve filmi aç");
-                GuideLine(411,"R / Esc","Bölgeyi yeniden başlat / Menüye dön");
-                DrawButton(new Rect(423,481,265,56),"Geri dön   [Esc]",()=>{ guide=false; menuIndex=0; });
+                GuideLine(370,"V","Besin zinciri filmini izle");
+                GuideLine(411,"R / Esc","Bölgeyi yenile / Oyunu duraklat");
+                DrawButton(new Rect(270,481,302,56),"Kısa filmi izle   [V]",OpenLesson);
+                DrawButton(new Rect(586,481,255,56),"Geri dön   [Esc]",()=>{ guide=false; menuIndex=0; });
             }
             GUI.matrix = saved;
         }
@@ -119,7 +131,7 @@ namespace Terra
             bool hover = hit.Contains(Event.current.mousePosition);
             if (hover && (Event.current.type == EventType.MouseMove || Event.current.type == EventType.MouseDown))
                 menuIndex = i;
-            if (GUI.Button(hit,GUIContent.none,GUIStyle.none) && pendingAction == null) pendingAction = action;
+            if (GUI.Button(hit,GUIContent.none,GUIStyle.none) && pendingAction == null) pendingAction = () => { Effect("UI_Secim"); action(); };
             bool focus = i==menuIndex;
             if(Event.current.type==EventType.Repaint)
                 emphasis[i]=Mathf.MoveTowards(emphasis[i],hover ? 1 : 0,Time.unscaledDeltaTime*8);

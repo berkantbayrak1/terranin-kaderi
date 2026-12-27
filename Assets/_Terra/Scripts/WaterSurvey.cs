@@ -53,6 +53,7 @@ namespace Terra
             if (!finished || run.Stage != Stage.Complete) return;
             run = new RegionRun();
             EnterWater(Water.Neriva);
+            BeginArrival();
         }
 
         private void UpdateWater(Keyboard keyboard)
@@ -88,6 +89,7 @@ namespace Terra
             chances = Mathf.Max(1, startingLives);
             station = 0;
             waterTime = 0;
+            ResetHunts();
             BeginSurvey();
             if (!FreeSurvey && Story.number>1)
                 explorer = AtSea ? Bay[Story.number-2].point : Marsh[Story.number-2].point;
@@ -114,7 +116,7 @@ namespace Terra
             if (survey == Survey.Retry) { BeginSurvey(); return; }
             if (survey != Survey.Correct) return;
             if (station + 1 < Route.Length) { station++; BeginSurvey(); return; }
-            if (AtSea) EnterWater(Water.Morna);
+            if (AtSea) { EnterWater(Water.Morna); BeginArrival(); }
             else Home();
         }
 
@@ -123,6 +125,8 @@ namespace Terra
             if (survey != Survey.Match) return;
             if (Focus.options[option] == Focus.food) survey = Survey.Correct;
             else survey = --chances > 0 ? Survey.Retry : Survey.Lost;
+            Effect(survey == Survey.Correct ? "Dogru_Karar" :
+                survey == Survey.Lost ? "Bolge_Yok_Oldu" : "Can_Kaybi");
         }
 
         private void FindStation()
@@ -145,12 +149,6 @@ namespace Terra
             waterTime += Time.deltaTime;
             bool enter = k != null && (k.enterKey.wasPressedThisFrame || k.numpadEnterKey.wasPressedThisFrame);
             if (k != null && k.rKey.wasPressedThisFrame) { if (FreeSurvey) EnterWater(water); else Restart(); return; }
-            if (k != null && k.escapeKey.wasPressedThisFrame)
-            {
-                if (survey == Survey.Match) survey = Survey.Explore;
-                else Home();
-                return;
-            }
             if (survey == Survey.Match)
             {
                 if (k == null) return;

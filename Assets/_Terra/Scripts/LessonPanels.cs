@@ -15,8 +15,12 @@ namespace Terra
 
         private void Retry()
         {
+            if (Speaking || run.Stage != Stage.Result || run.Choice.correct) return;
             run.Retry();
-            PrepareEvent();
+            run.Observe();
+            observed = run.Population;
+            scroll = Vector2.zero;
+            if (water == Water.None) meadow.Show(observed);
         }
 
         private void Shortcuts(Keyboard keys)
@@ -24,20 +28,12 @@ namespace Terra
             bool enter = keys.enterKey.wasPressedThisFrame || keys.numpadEnterKey.wasPressedThisFrame;
             if (run.Stage == Stage.Transition) return;
             if (keys.rKey.wasPressedThisFrame) { if (run.Stage == Stage.Complete) StartRegion(); else Restart(); return; }
-            if (!lessonOpen && keys.escapeKey.wasPressedThisFrame) { Home(); return; }
             if (run.Stage == Stage.Lost && enter) { Restart(); return; }
-            if (lessonOpen)
-            {
-                if (keys.escapeKey.wasPressedThisFrame || keys.hKey.wasPressedThisFrame) CloseLesson();
-                else if (keys.spaceKey.wasPressedThisFrame) ToggleVideo();
-                return;
-            }
             int index = keys.aKey.wasPressedThisFrame ? 0 : keys.bKey.wasPressedThisFrame ? 1 :
                 keys.cKey.wasPressedThisFrame ? 2 : -1;
             if (run.Stage == Stage.Observe)
             {
-                if (run.DynamicMeadow && keys.hKey.wasPressedThisFrame) OpenLesson();
-                else if (index >= 0) Select(index);
+                if (index >= 0) Select(index);
             }
             else if (run.Stage == Stage.Result && enter)
             {
@@ -88,7 +84,7 @@ namespace Terra
 
         private void DrawLesson(float width, float height)
         {
-            var panel = new Rect((width - 880) / 2, (height - 540) / 2 + 24, 880, 540);
+            var panel = new Rect((width - 880) / 2, (height - 540) / 2, 880, 540);
             Box(panel, Panel, 20);
             GUI.BeginGroup(panel);
             var screen = new Rect(40, 13, 800, 300);
@@ -101,7 +97,7 @@ namespace Terra
             if (!movieFailed)
                 DrawButton(new Rect(40, 471, 380, 48), player.isPlaying ? "Duraklat  [Boşluk]" :
                     "Oynat  [Boşluk]", ToggleVideo, false);
-            DrawButton(new Rect(440, 471, 400, 48), "Kararına dön  [Esc]", CloseLesson);
+            DrawButton(new Rect(440, 471, 400, 48), "Geri dön  [Esc]", CloseLesson);
             GUI.EndGroup();
         }
 
@@ -131,6 +127,7 @@ namespace Terra
             reviewed = true;
             var task = eventData.challenge;
             finished = task.Solved(insects, plants, explanation);
+            Effect(finished ? "Bolge_Kurtuldu" : "Yanlis_Karar");
             if (finished) Speak("ada_final");
             feedback = task.explanations[explanation];
             if (!finished && explanation == task.correctReason)

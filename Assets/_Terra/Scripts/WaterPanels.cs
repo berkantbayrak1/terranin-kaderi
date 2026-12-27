@@ -12,6 +12,7 @@ namespace Terra
                 Quaternion.identity, new Vector3(zoom,zoom,1));
             GUI.DrawTexture(new Rect(0,0,FieldWidth,625),landscape,ScaleMode.StretchToFill);
             if (AtSea) DrawSea(); else DrawMarsh();
+            if (paused || arriving) return;
             if (!FreeSurvey)
             {
                 if (run.Stage == Stage.Explore) DrawNavigation();
@@ -39,7 +40,7 @@ namespace Terra
                 Animal(Focus.hunter,220,393,119);
                 GUI.Label(new Rect(319,350,611,43),Species(Focus.hunter),heading);
                 GUI.Label(new Rect(319,394,637,47),"Bu modelde hangi canlıyla beslenir?",body);
-                DrawButton(new Rect(762,345,198,49),"Geri dön  [Esc]",()=>survey=Survey.Explore,false);
+                DrawButton(new Rect(762,345,198,49),"Geri dön",()=>survey=Survey.Explore,false);
                 for (int i = 0; i < 3; i++)
                 {
                     int answer = i;
@@ -75,7 +76,7 @@ namespace Terra
             string move = AtSea ? "Işığa yüz" : "Işığa kürek çek";
             DrawButton(new Rect(382,553,347,52), AtPoint ? "Gözlemle   [E]" : move+"   [E / tıkla]",FindStation);
             DrawButton(new Rect(853,553,236,52),"Yeniden başlat  [R]",()=>{if (FreeSurvey) EnterWater(water); else Restart();},false);
-            DrawButton(new Rect(22,553,194,52),"Ana menü  [Esc]",Home,false);
+            DrawButton(new Rect(22,553,194,52),"Duraklat  [Esc]",PauseGame,false);
             Vector2 click = Event.current.mousePosition;
             if (GUI.Button(new Rect(0,70,FieldWidth,475),GUIContent.none,GUIStyle.none))
             {

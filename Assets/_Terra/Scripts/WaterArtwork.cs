@@ -200,19 +200,26 @@ namespace Terra
 
         private Vector2 MarkerPoint => TargetPoint - Vector2.up * (AtSea ? 12 : 123);
 
+        private Texture2D swirl, ring;
         private void Marker()
         {
-            float x = MarkerPoint.x, y = MarkerPoint.y;
-            float d = 48 + 6*Mathf.Sin(waterTime*3);
-            for(int i=0;i<3;i++)
+            if (!swirl) swirl = Resources.Load<Texture2D>("Gozlem");
+            if (!ring) ring = Resources.Load<Texture2D>("Halka");
+            float x=MarkerPoint.x, y=MarkerPoint.y;
+            float size=92+6*Mathf.Sin(waterTime*3);
+            float foot=AtSea ? y+49 : TargetPoint.y-10;
+            GUI.DrawTexture(new Rect(x-68,foot-20,136,40),ring);
+            var saved = GUI.matrix;
+            y+=4*Mathf.Sin(2.4f*waterTime);
+            Tilt(27*waterTime,new Vector2(x,y));
+            GUI.DrawTexture(new Rect(x-size/2,y-size/2,size,size),swirl);
+            GUI.matrix=saved;
+            for(int i=0;i<9;i++)
             {
-                float s = d+i*14;
-                GUI.DrawTexture(new Rect(x-s/2,y-s/2,s,s),Texture2D.whiteTexture,ScaleMode.StretchToFill,
-                    true,0,i==0 ? Cream : new Color(.6f,1f,.91f,.17f),i==0?3:7,s/2);
+                float u=Mathf.Repeat(waterTime*.54f+i*.37f,1);
+                Gem(x+36*Mathf.Sin(i*5+u),Mathf.Lerp(foot,y-24,u),2+2*Mathf.Sin(i+u*3),
+                    new Color(.92f,1,.85f,Mathf.Sin(u*Mathf.PI)));
             }
-            Box(new Rect(x-19,y-19,38,38),Surface,19);
-            GUI.Label(new Rect(x-19,y-19,38,38),(FreeSurvey ? station+1 : Story.number).ToString(),centered);
-            Ripple(x,AtSea ? y+48 : TargetPoint.y,68);
         }
     }
 }

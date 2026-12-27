@@ -36,6 +36,13 @@ namespace Terra.Editor
                 var clip = AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/_Terra/Resources/Ses/"+file+".mp3");
                 Require(clip && clip.samples>0,"Ses kaydı eksik veya okunamıyor: "+file);
             }
+            foreach (var name in new[] { "Menu","Yelova","Neriva","Morna","Ortam_Yelova","Ortam_Neriva",
+                "Ortam_Morna","Bolge_Kurtuldu","Bolge_Yok_Oldu","Can_Kaybi","Dogru_Karar","Yanlis_Karar",
+                "UI_Secim","UI_Tiklama","Yildiz" })
+            {
+                var clip = AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/_Terra/Resources/Audio/Terra_"+name+".wav");
+                Require(clip && clip.samples>0,"Oyun sesi eksik: "+name);
+            }
             CheckVoice("ada_final");
             foreach(var story in events)
                 foreach(var part in new[]{"ada","anlatici","sonuc_a","sonuc_b","sonuc_c","ada_son"})

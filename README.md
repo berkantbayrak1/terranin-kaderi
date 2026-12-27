@@ -18,19 +18,22 @@
 
 ## Nasıl oynanır?
 
-Ada konuşmasını bitirince gözlem yapabilirsin. Soruyu dinledikten sonra bir seçenek belirle. Doğru yanıtta önce anlatıcı sonucu açıklar, ardından Ada konuşur. Konuşma boyunca fare ve klavye komutları kapalıdır. İlerleme çubuğu kaydın ne kadarının çaldığını gösterir.
+Ada konuşmasını bitirince gözlem yapabilirsin. Soruyu dinledikten sonra bir seçenek belirle. Doğru yanıtta önce anlatıcı sonucu açıklar, ardından Ada konuşur. Konuşma sırasında oyun komutları kilitlenir. Esc ile oyunu ve sesi duraklatabilirsin. İlerleme çubuğu kaydın ne kadarının çaldığını gösterir. Konuşma sırasında müzik ve ortam sesleri kısılır. Yanlış kararın sonucunu dinledikten sonra canın kaldıysa **Tekrar Dene** ile doğrudan aynı soruya dönersin. Önceki konuşmalar yeniden çalmaz.
 
 Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyebilirsin.
 
 | Aşama | Kontrol |
 | --- | --- |
-| Başlangıç | Oyuna Başla veya Enter ile Yelova’dan başla. Oklar veya Tab ile Nasıl Oynanır seçeneğine geç. Enter ile aç, Esc ile kapat. |
+| Başlangıç | Oyuna Başla veya Enter ile Yelova’dan başla. Oklar veya Tab ile Nasıl Oynanır ya da Ayarlar seçeneğine geç. Enter ile aç, Esc ile kapat. |
+| Duraklatma | Esc ile oyunu duraklat. Menü müziği çalarken Ayarlar’ı açabilir, bölgeyi yeniden başlatabilir veya ana menüye dönebilirsin. Devam et veya Esc ile konuşma kaldığı yerden sürer. |
+| Ses ayarları | Ana menüden veya duraklatma ekranından müzik, ortam, efekt ve konuşma düzeylerini ayarla. Çubukları sürükle veya yukarı ve aşağı oklarla satır seçip sağ ve sol oklarla sesi değiştir. Tercihler cihazda kaydedilir. |
+| Bölge tanıtımı | Kısa tanıtımı geçmek için Boşluk, Enter veya sol tıklamayı kullan. |
 | Gözlem noktası | WASD veya yön tuşlarıyla ilerle. Karada koşmak için Shift tuşunu basılı tut. Ada, Neriva’da yüzer ve Morna’da kürek çeker. E ya da ışığa gitme düğmesi seni gözlem noktasına götürür. |
-| İlk olayın ipucu | Gözlem açıkken H ile filmi ve açıklamayı aç. Boşluk ile duraklat veya oynat. Esc ile karara dön. |
-| Karar | A, B veya C ile bir seçenek belirle. Değişimi izle ve önceki sayılarla karşılaştır. Enter ile ilerle veya yeniden dene. |
-| Bölge | Her bölgeye üç canla başlarsın. Yanlış seçim bir can götürür. Canlar bitince Enter ile aynı bölgenin ilk olayına dönersin. R ile bölgeyi baştan başlatabilir, Esc ile menüye dönebilirsin. |
+| Besin zinciri filmi | Ana menüde Nasıl Oynanır bölümünden Kısa filmi izle düğmesini veya V tuşunu kullan. Boşluk ile duraklat veya oynat. Esc ile geri dön. |
+| Karar | A, B veya C ile bir seçenek belirle. Sonuç tablosunda her canlı için karar öncesindeki sayıyı, son sayıyı ve aradaki farkı karşılaştır. Enter ile ilerle veya yeniden dene. |
+| Bölge | Her bölgeye üç canla başlarsın. Yanlış seçim bir can götürür. Canlar bitince Enter ile aynı bölgenin ilk olayına dönersin. R ile bölgeyi baştan başlatabilirsin. |
 | Gölet | Çekirge için 1 artar, 2 azalır. Ot için 3 artar, 4 azalır. A, B veya C ile gerekçeni seç. Enter ile kontrol et. Sonuçtan sonra Enter ile yeniden oyna. |
-| Bonus | Gölet görevini başardıktan sonra B ile besin eşleştirmeye geç. Önce Neriva, sonra Morna açılır. E ile gözlemle. A, B veya C ile besini seç. Esc ile geri dön. |
+| Bonus | Gölet görevini başardıktan sonra B ile besin eşleştirmeye geç. Önce Neriva, sonra Morna açılır. E ile gözlemle. A, B veya C ile besini seç. Geri dön düğmesiyle gözleme dön. |
 
 ### Olaylar
 
@@ -40,9 +43,9 @@ Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyeb
 | Neriva | [KAYBOLAN SU ALTI ORMANI](Assets/_Terra/Data/Neriva01.json) | [KUMUN ALTINDAKİ YAŞAM](Assets/_Terra/Data/Neriva02.json) | [DERİNLERDEN GELEN BASKI](Assets/_Terra/Data/Neriva03.json) |
 | Morna | [SUSMAYAN VIZILTI](Assets/_Terra/Data/Morna01.json) | [ÖRTÜLEN SU](Assets/_Terra/Data/Morna02.json) | [BATAKLIĞIN SESSİZLİĞİ](Assets/_Terra/Data/Morna03.json) |
 
-İlk çayır olayında avlanma, beslenme, üreme ve açlık oyun sırasında hesaplanır. Diğer sekiz olayda her seçimin ilk ve sonraki etkileri önceden tanımlanmıştır. Sahne, bu iki durum arasında değişir. Bunlar ders için hazırlanmış örnek değerlerdir. Oyun gerçek bir ekosistem için nüfus tahmini veya müdahale önerisi sunmaz.
+İlk çayır olayında avlanma, beslenme, üreme ve açlık oyun sırasında hesaplanır. Neriva’da samurlar deniz kestanelerini avlar. Üçüncü olayda orkalar da samurları avlar. Morna’da kurbağalar böcekleri, yusufçuklar sivrisinekleri yer. Gözlem sırasında av sayıları olayın dengesini koruyan alt sınıra kadar azalabilir. Diğer sekiz olayda her seçimin ilk ve sonraki etkileri önceden tanımlanmıştır. Sahne, bu iki durum arasında değişir. Bunlar ders için hazırlanmış örnek değerlerdir. Oyun gerçek bir ekosistem için nüfus tahmini veya müdahale önerisi sunmaz.
 
-İpucu filmi sessizdir. Altyazı ve tam metin aynı bilgiyi aktarır.
+Besin zinciri filmi sessizdir. Altyazı ve tam metin aynı bilgiyi aktarır.
 
 ## Çalıştırma
 
@@ -50,7 +53,8 @@ Unity’de Terra Prototype nesnesinin Yelova Stage bileşeninde Animation FPS (v
 
 - Unity **6000.3.29f1** ve Web Build Support. Unity Hub ile depo kökünü aç, `Assets/_Terra/Scenes/YelovaPrototip.unity` sahnesini seçip Play’e bas. Oyun Unity Input System kullanır.
 - Hazır sürüm için depo kökünde `python -m http.server 8080 --bind 127.0.0.1 --directory docs` komutunu çalıştır ve [yerel oyunu](http://127.0.0.1:8080/) aç. HTML dosyasını doğrudan çift tıklamak WebAssembly ve film isteklerini engelleyebilir.
-- **Terra → Dokuz olayı doğrula** komutu seçenekleri, sonuçları, canları, tekrar denemeyi ve bölge geçişlerini sınar.
+- **Terra → Dokuz olayı doğrula** komutu seçenekleri, sonuçları, canları, tekrar denemeyi, bölge geçişlerini ve ses dosyalarını sınar.
+- Ada’nın kayıtlarını değiştirirsen **Terra → Ada konuşma karelerini yenile** komutuyla portre hareketlerini yeni kayıtlara uyarla.
 - Yeniden derlemek için Build Profiles içinde Web platformuna geç, **Terra → Web sürümünü derle** komutunu çalıştır. Bu işlem dokuz olayı ve gölet yanıtlarını denetler, üç bölgenin de çalıştığı YelovaPrototip sahnesini derler ve sıkıştırma kapalı olarak `docs` klasörünü yeniler. Video için StreamingAssets klasörünü koru.
 - Yelova sahnesi çalışırken **Terra → Yelova Dengesini Test Et** seçeneği geçici bir kopyada avlanma, üreme, açlık ve nüfus sınırlarını denetler.
 - GitHub Pages için yayın kaynağı `main` dalının `/docs` klasörüdür. Katılımcı dosyaları, kişisel bilgiler ve özel kayıtlar depo dışında tutulur.
@@ -102,6 +106,8 @@ Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryo
 | Olay görselleri | Dere, tıkanıklık, çalı, kuru ot, kum, mağara, saz, su yüzeyi örtüsü ve kaya çizimleri ChatGPT ile hazırlandı. `Assets/_Terra/Resources/Habitat/Changes.png` | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
 | Su ekosistemlerindeki beslenme ilişkileri | [NOAA](https://www.fisheries.noaa.gov/feature-story/canopy-kelp-forests-persist-coastal-alaska-despite-century-climatic-and-ecosystem), [Estes ve ark.](https://pubs.usgs.gov/publication/1008002), [Florida Üniversitesi](https://ipm.ifas.ufl.edu/resources/extension_resources/mgtoolbox/documents/DragonflyDamselfly.pdf), [Büyük kurbağaların avları](https://downloads.regulations.gov/FWS-R8-ES-2022-0024-0002/attachment_1.pdf#page=5) | Yalnızca içerik kontrolü. Model, her türün beslenebildiği canlılardan birer örnek gösterir. |
 | Oyun kodu, görevler ve açıklamalar | Öğrenci yönlendirmesi, ChatGPT ve Codex desteği. | Projeye özel üretim. Genel kullanım için açık kaynak lisansı atanmadı. |
+| Ada’nın konuşma portreleri ve Neriva mağarası | Mevcut oyun çizimleri temel alınarak ChatGPT ile hazırlandı. Resources klasöründeki AdaSpeech.png ve Grotto.png. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
+| Müzik, ortam sesleri ve efektler | Proje sahibinin Terra_Sesleri klasöründen alınan 15 WAV kaydı. Assets/_Terra/Resources/Audio içinde yer alır. | Kaynak klasörde lisans bilgisi bulunmuyor. Yeniden dağıtım izni doğrulanmalı. |
 | Ada ve anlatıcı | ElevenLabs ile proje için hazırlanan 55 MP3 kaydı. Dokuz olayın sesleri ve Ada’nın final konuşması Assets/_Terra/Resources/Ses içinde yer alır. | Yeniden dağıtım izni için kayıtların üretildiği hesabın kullanım koşullarını kontrol edin. |
 | Zincir.mp4 | Mevcut çizimlerle hazırlanmış 12 saniyelik sessiz, altyazılı hareketli şema. Canvas ve FFmpeg üretim araçlarıdır. | Çizimlerin koşulları geçerli. Filme müzik, konuşma, harici video veya ayrı yazı tipi dosyası eklenmedi. Filmde Windows Segoe UI ile görüntüye işlenmiş metin, oyunda Unity’nin yerleşik stili kullanılır. |
 | Eğitim içeriği | [MEB kazanım](https://tymm.meb.gov.tr/fen-bilimleri-dersi/unite/434), [MEB besin zinciri](https://daym.meb.gov.tr/meb_iys_dosyalar/2017_10/18120121_Levhalar.pdf#page=8), [NPS](https://www.nps.gov/yell/learn/nature/cyclesprocesses.htm), [Louisiana DEQ](https://www.deq.louisiana.gov/assets/docs/Envirothon/25Wildlife.pdf#page=56), [Kentucky Üniversitesi](https://www.uky.edu/Ag/CritterFiles/casefile/insects/grasshoppers/grasshoppers.htm) | Bilgi denetimi ve öğretim hedefi için başvuruldu. Kaynakların görselleri dağıtılmadı. Oyun sayıları ve süreleri bu model için ayarlandı. |

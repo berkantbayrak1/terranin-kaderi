@@ -44,7 +44,7 @@ namespace Terra
             for (int i=0; i<count; ++i)
             {
                 var pair = Paths[i];
-                float duration = 2.32f + .19f*(i%4);
+                float duration = HopPeriod + .19f*(i%4);
                 float clock = Mathf.Repeat(t + i*.83f, 2*duration);
                 bool back = clock >= duration;
                 float elapsed = back ? clock-duration : clock;
