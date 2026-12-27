@@ -131,6 +131,7 @@ namespace Terra
             reviewed = true;
             var task = eventData.challenge;
             finished = task.Solved(insects, plants, explanation);
+            if (finished) Speak("ada_final");
             feedback = task.explanations[explanation];
             if (!finished && explanation == task.correctReason)
                 feedback = insects != 1 ? "Gerekçenle çekirge tahminin uyuşmuyor. Avlanma azalınca kaç çekirge hayatta kalır?" :
@@ -144,8 +145,7 @@ namespace Terra
             var rect = new Rect((width - 900) / 2, (height - h) / 2, 900, h);
             Box(rect, Panel, 24);
             GUI.BeginGroup(rect);
-            GUI.Label(new Rect(36, 19, 825, 39), finished ? eventData.completion :
-                reviewed ? "Tahminini gözden geçir" : task.title, heading);
+            GUI.Label(new Rect(36, 19, 825, 39), reviewed ? "Tahminini gözden geçir" : task.title, heading);
             if (reviewed)
             {
                 string trend = "Tahminin    |    Çekirge " + (insects == 1 ? "artar" : "azalır") +
@@ -153,15 +153,9 @@ namespace Terra
                 GUI.Label(new Rect(36, 68, 828, 35), trend, body);
                 GUI.Label(new Rect(36, 108, 828, 55), task.reasons[explanation], body);
                 GUI.Label(new Rect(36, 163, 828, 74), feedback, centered);
-                GUI.Label(new Rect(36, 241, 828, 36), finished ?
-                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   Üç bölge ve gölet tamamlandı." :
+                GUI.Label(new Rect(36, 241, 828, 36),
                     "Son görevde iki tahminin ve gerekçen birbiriyle uyumlu olmalı.", centered);
-                if (finished)
-                {
-                    DrawButton(new Rect(55, 292, 380, 52), "Yeniden oyna  [Enter]", StartRegion);
-                    DrawButton(new Rect(452, 292, 385, 52), "Bonus / Besin eşleştirme  [B]", Bonus, false);
-                }
-                else DrawButton(new Rect(254, 292, 392, 52), "Tekrar dene  [Enter]", ClearPrediction);
+                DrawButton(new Rect(254, 292, 392, 52), "Tekrar dene  [Enter]", ClearPrediction);
             }
             else
             {

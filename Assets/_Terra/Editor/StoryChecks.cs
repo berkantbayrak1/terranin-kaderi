@@ -30,6 +30,16 @@ namespace Terra.Editor
                     if (i>0) Require(!c.immediate.Equals(e.initial) || !c.settled.Equals(e.initial),id);
                 }
             }
+            // Match the clip names used by TerraPrototype when entering each story state.
+            void CheckVoice(string file)
+            {
+                var clip = AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/_Terra/Resources/Ses/"+file+".mp3");
+                Require(clip && clip.samples>0,"Ses kaydı eksik veya okunamıyor: "+file);
+            }
+            CheckVoice("ada_final");
+            foreach(var story in events)
+                foreach(var part in new[]{"ada","anlatici","sonuc_a","sonuc_b","sonuc_c","ada_son"})
+                    CheckVoice(story.id.ToLowerInvariant()+"_"+part);
             var run = new RegionRun();
             run.StartRoute(events,0,9);
             for (int i=0;i<events.Length;i++)
@@ -73,7 +83,7 @@ namespace Terra.Editor
                 run.RestartRegion();
                 Require(run.Index==first && run.Lives==1,"Yeniden başlat");
             }
-            Debug.Log("Terra: 9 olay, 27 seçim, canlar, tekrar deneme ve bölge geçişleri doğrulandı.");
+            Debug.Log("Terra: 9 olay, 27 seçim, 55 ses kaydı, canlar, tekrar deneme ve bölge geçişleri doğrulandı.");
         }
 
         private static void Require(bool valid, string label)

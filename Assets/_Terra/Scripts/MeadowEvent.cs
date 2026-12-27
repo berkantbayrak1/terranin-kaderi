@@ -96,7 +96,8 @@ namespace Terra
         private float regrowthTime, hungerTime;
         public int StarvationDeaths { get; private set; }
         public int FoxStarvationDeaths { get; private set; }
-        public bool Simulating => DynamicMeadow && (Stage == Stage.Explore || Stage == Stage.Transition);
+        internal bool Listening { get; set; }
+        public bool Simulating => !Listening && DynamicMeadow && (Stage == Stage.Explore || Stage == Stage.Transition);
         public bool RestoringFoxes => DynamicMeadow && Stage == Stage.Transition && Choice.correct &&
                                      Population.foxes > Event.initial.foxes;
         public float TransitionSeconds => RestoringFoxes ? 7f : 3.5f;

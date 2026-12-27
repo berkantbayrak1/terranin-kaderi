@@ -66,6 +66,19 @@ namespace Terra
 
         private void Update()
         {
+            // Ignore the entire frame in which speech ends, including queued clicks.
+            if (Speaking)
+            {
+                pendingAction = null;
+                if (water != Water.None)
+                {
+                    waterTime += Time.deltaTime;
+                    waterMotion.Step(Time.deltaTime,0,MotionState.Idle,meadow.AnimationFPS);
+                }
+                else if (run.Stage != Stage.Complete) meadow.TickWildlife(run,Time.deltaTime);
+                TickSpeech();
+                return;
+            }
             Population before = run.Population;
             Action next = pendingAction;
             pendingAction = null;
@@ -82,6 +95,7 @@ namespace Terra
                 if (water == Water.None && (run.Stage != Stage.Transition ||
                     (!run.DynamicMeadow && (now.grass!=before.grass || now.foxes!=before.foxes || now.rabbits!=before.rabbits))))
                     meadow.Show(now);
+                if (run.Stage != Stage.Transition) { ReadOutcome(); return; }
             }
             if (water != Water.None)
             {
@@ -114,9 +128,7 @@ namespace Terra
             {
                 meadow.Move(Vector2.zero);
                 walkToLight = false;
-                run.Observe();
-                observed = run.Population;
-                scroll = Vector2.zero;
+                ObserveWithNarration();
                 return;
             }
             if (walkToLight)
@@ -183,6 +195,7 @@ namespace Terra
             CloseLesson();
             scroll = Vector2.zero;
             hungerNoticeEnds = 0;
+            Speak(VoiceId + "_ada");
             Array.Clear(highlightEnds, 0, highlightEnds.Length);
             if (run.Index >= 3)
             {
@@ -209,6 +222,9 @@ namespace Terra
             if (eventData == null)
                 return;
 
+            if (Speaking && (Event.current.isMouse || Event.current.isKey || Event.current.type == EventType.ScrollWheel))
+                Event.current.Use();
+
             if (body == null)
                 InitializeStyles();
 
@@ -217,6 +233,13 @@ namespace Terra
             float height = Screen.height / scale;
             Matrix4x4 previous = GUI.matrix;
             GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
+            bool won = run.Stage == Stage.Complete && finished;
+            if (won || run.Stage == Stage.Lost || (FreeSurvey && survey == Survey.Lost))
+            {
+                DrawEnding(width,height,won);
+                GUI.matrix = previous;
+                return;
+            }
             if (water != Water.None)
             {
                 DrawWater(width, height);
@@ -240,7 +263,8 @@ namespace Terra
                         else DrawPanel(width, height);
                         break;
                     case Stage.Explore:
-                        if (water == Water.None) DrawControls(width, height);
+                        if (Speaking) IntroCaptions(width,height);
+                        else if (water == Water.None) DrawControls(width, height);
                         break;
                     case Stage.Transition:
                         Caption(width, height, TransitionCaption());
@@ -376,7 +400,8 @@ namespace Terra
             Box(panel,Panel,22);
             GUI.BeginGroup(panel);
             GUI.Label(new Rect(26,16,972,40),asking ? Story.title :
-                run.Stage == Stage.Lost ? "Canların bitti" : run.Choice.correct ? "Denge yeniden kuruluyor" : "Kararını gözden geçir",heading);
+                run.Choice.correct ? "Denge yeniden kuruluyor" : "Kararını gözden geçir",heading);
+            if (Speaking) SpeechStatus(new Rect(694,8,300,46));
             string text = asking ? Story.speaker+"   "+Story.dialogue+"\n\n"+Story.situation :
                 run.Choice.result + (string.IsNullOrEmpty(run.Choice.reflection) ? "" : "\n\n"+Story.speaker+"   "+run.Choice.reflection);
             if (!asking && water==Water.None)
@@ -404,9 +429,8 @@ namespace Terra
             }
             else
             {
-                if(run.Stage==Stage.Result)
-                    DrawButton(new Rect(714,98,278,58),run.Choice.button+"  [Enter]", run.Choice.correct ? Advance : Retry);
-                DrawButton(new Rect(714,174,278,60),"Bölgeyi yeniden başlat  [R]",Restart,run.Stage==Stage.Lost);
+                DrawButton(new Rect(714,98,278,58),run.Choice.button+"  [Enter]", run.Choice.correct ? Advance : Retry);
+                DrawButton(new Rect(714,174,278,60),"Bölgeyi yeniden başlat  [R]",Restart,false);
                 DrawButton(new Rect(714,249,278,58),"Ana menü  [Esc]",Home,false);
             }
             GUI.EndGroup();
@@ -414,6 +438,12 @@ namespace Terra
 
         private void DrawButton(Rect rect, string label, Action action, bool primary = true)
         {
+            if (Speaking)
+            {
+                Box(rect,new Color(.72f,.79f,.69f),13);
+                GUI.Label(rect,label,button);
+                return;
+            }
             bool hover = rect.Contains(Event.current.mousePosition);
             Color tint = primary ? Gold : new Color(0.94f, 0.96f, 0.83f);
             Box(rect, hover ? Color.Lerp(tint, Color.white, 0.42f) : tint, 13);

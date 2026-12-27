@@ -137,7 +137,7 @@ namespace Terra
             steering = seekStation = false;
             scroll = Vector2.zero;
             if (FreeSurvey) survey = Survey.Match;
-            else run.Observe();
+            else ObserveWithNarration();
         }
 
         private void TickWater(Keyboard k)

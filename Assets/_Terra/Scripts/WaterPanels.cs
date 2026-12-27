@@ -55,12 +55,12 @@ namespace Terra
             bool correct = survey == Survey.Correct;
             bool last = station+1 == Route.Length;
             string label = correct ? (last ? "Besin zinciri tamamlandı" : "Doğru eşleştirme") :
-                survey == Survey.Lost ? "Canların bitti" : "Tekrar dene";
+                "Tekrar dene";
             Box(new Rect(102,387,907,219),Surface,24);
             GUI.Label(new Rect(134,411,829,45),label,heading);
             string text = correct ? Chain() : "Ok, besinden onu tüketen canlıya gider. Avcıyı ve avını yeniden incele.";
             GUI.Label(new Rect(134,463,843,42),text,centered);
-            string next = !correct ? (survey==Survey.Lost ? "Bölgeyi yeniden başlat" : "Tekrar dene") :
+            string next = !correct ? "Tekrar dene" :
                 !last ? "Sonraki gözlem" : AtSea ? "Morna Bataklığı’na geç" :
                 run.Stage==Stage.Title ? "Ana menüye dön" : "Gölet görevine geç";
             DrawButton(new Rect(351,531,409,51),next+"   [Enter]",TravelOn);
@@ -69,6 +69,7 @@ namespace Terra
         private void DrawNavigation()
         {
             Marker();
+            if (Speaking) return;
             if (FreeSurvey) Box(new Rect(375,18,361,46),Surface,23);
             if (FreeSurvey) GUI.Label(new Rect(375,18,361,46),"İzle   /   "+Species(Focus.hunter),centered);
             string move = AtSea ? "Işığa yüz" : "Işığa kürek çek";

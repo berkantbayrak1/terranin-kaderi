@@ -18,6 +18,8 @@
 
 ## Nasıl oynanır?
 
+Ada konuşmasını bitirince gözlem yapabilirsin. Soruyu dinledikten sonra bir seçenek belirle. Doğru yanıtta önce anlatıcı sonucu açıklar, ardından Ada konuşur. Konuşma boyunca fare ve klavye komutları kapalıdır. İlerleme çubuğu kaydın ne kadarının çaldığını gösterir.
+
 Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyebilirsin.
 
 | Aşama | Kontrol |
@@ -40,7 +42,7 @@ Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyeb
 
 İlk çayır olayında avlanma, beslenme, üreme ve açlık oyun sırasında hesaplanır. Diğer sekiz olayda her seçimin ilk ve sonraki etkileri önceden tanımlanmıştır. Sahne, bu iki durum arasında değişir. Bunlar ders için hazırlanmış örnek değerlerdir. Oyun gerçek bir ekosistem için nüfus tahmini veya müdahale önerisi sunmaz.
 
-Konuşmacı Ada’dır. Film sessizdir. Altyazı ve tam metin aynı bilgiyi aktarır.
+İpucu filmi sessizdir. Altyazı ve tam metin aynı bilgiyi aktarır.
 
 ## Çalıştırma
 
@@ -100,7 +102,8 @@ Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryo
 | Olay görselleri | Dere, tıkanıklık, çalı, kuru ot, kum, mağara, saz, su yüzeyi örtüsü ve kaya çizimleri ChatGPT ile hazırlandı. `Assets/_Terra/Resources/Habitat/Changes.png` | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
 | Su ekosistemlerindeki beslenme ilişkileri | [NOAA](https://www.fisheries.noaa.gov/feature-story/canopy-kelp-forests-persist-coastal-alaska-despite-century-climatic-and-ecosystem), [Estes ve ark.](https://pubs.usgs.gov/publication/1008002), [Florida Üniversitesi](https://ipm.ifas.ufl.edu/resources/extension_resources/mgtoolbox/documents/DragonflyDamselfly.pdf), [Büyük kurbağaların avları](https://downloads.regulations.gov/FWS-R8-ES-2022-0024-0002/attachment_1.pdf#page=5) | Yalnızca içerik kontrolü. Model, her türün beslenebildiği canlılardan birer örnek gösterir. |
 | Oyun kodu, görevler ve açıklamalar | Öğrenci yönlendirmesi, ChatGPT ve Codex desteği. | Projeye özel üretim. Genel kullanım için açık kaynak lisansı atanmadı. |
-| Zincir.mp4 | Mevcut çizimlerle hazırlanmış 12 saniyelik sessiz, altyazılı hareketli şema. Canvas ve FFmpeg üretim araçlarıdır. | Çizimlerin koşulları geçerli. Müzik, konuşma, harici video veya ayrı yazı tipi dosyası eklenmedi. Filmde Windows Segoe UI ile görüntüye işlenmiş metin, oyunda Unity’nin yerleşik stili kullanılır. |
+| Ada ve anlatıcı | ElevenLabs ile proje için hazırlanan 55 MP3 kaydı. Dokuz olayın sesleri ve Ada’nın final konuşması Assets/_Terra/Resources/Ses içinde yer alır. | Yeniden dağıtım izni için kayıtların üretildiği hesabın kullanım koşullarını kontrol edin. |
+| Zincir.mp4 | Mevcut çizimlerle hazırlanmış 12 saniyelik sessiz, altyazılı hareketli şema. Canvas ve FFmpeg üretim araçlarıdır. | Çizimlerin koşulları geçerli. Filme müzik, konuşma, harici video veya ayrı yazı tipi dosyası eklenmedi. Filmde Windows Segoe UI ile görüntüye işlenmiş metin, oyunda Unity’nin yerleşik stili kullanılır. |
 | Eğitim içeriği | [MEB kazanım](https://tymm.meb.gov.tr/fen-bilimleri-dersi/unite/434), [MEB besin zinciri](https://daym.meb.gov.tr/meb_iys_dosyalar/2017_10/18120121_Levhalar.pdf#page=8), [NPS](https://www.nps.gov/yell/learn/nature/cyclesprocesses.htm), [Louisiana DEQ](https://www.deq.louisiana.gov/assets/docs/Envirothon/25Wildlife.pdf#page=56), [Kentucky Üniversitesi](https://www.uky.edu/Ag/CritterFiles/casefile/insects/grasshoppers/grasshoppers.htm) | Bilgi denetimi ve öğretim hedefi için başvuruldu. Kaynakların görselleri dağıtılmadı. Oyun sayıları ve süreleri bu model için ayarlandı. |
 
 ### Unity bileşenleri
