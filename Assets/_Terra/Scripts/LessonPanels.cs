@@ -22,15 +22,6 @@ namespace Terra
         private void Shortcuts(Keyboard keys)
         {
             bool enter = keys.enterKey.wasPressedThisFrame || keys.numpadEnterKey.wasPressedThisFrame;
-            if (run.Stage == Stage.Title)
-            {
-                if (enter) StartRegion();
-                else if (keys.nKey.wasPressedThisFrame) StartAt(3);
-                else if (keys.mKey.wasPressedThisFrame) StartAt(6);
-                else if (keys.kKey.wasPressedThisFrame) EnterWater(Water.Neriva);
-                else if (keys.lKey.wasPressedThisFrame) EnterWater(Water.Morna);
-                return;
-            }
             if (run.Stage == Stage.Transition) return;
             if (keys.rKey.wasPressedThisFrame) { if (run.Stage == Stage.Complete) StartRegion(); else Restart(); return; }
             if (!lessonOpen && keys.escapeKey.wasPressedThisFrame) { Home(); return; }
@@ -55,7 +46,7 @@ namespace Terra
             }
             else if (run.Stage == Stage.Complete)
             {
-                if (finished) { if (enter) StartRegion(); return; }
+                if (finished) { if (enter) StartRegion(); else if (keys.bKey.wasPressedThisFrame) Bonus(); return; }
                 if (reviewed) { if (enter) ClearPrediction(); return; }
                 if (keys.digit1Key.wasPressedThisFrame) insects = 1;
                 if (keys.digit2Key.wasPressedThisFrame) insects = -1;
@@ -163,10 +154,13 @@ namespace Terra
                 GUI.Label(new Rect(36, 108, 828, 55), task.reasons[explanation], body);
                 GUI.Label(new Rect(36, 163, 828, 74), feedback, centered);
                 GUI.Label(new Rect(36, 241, 828, 36), finished ?
-                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   {(fullRoute ? "Üç bölge ve gölet tamamlandı." : "Gölet görevi tamamlandı.")}" :
+                    $"Başardın   |   3 / 3   |   Deneme {attempts}   |   Üç bölge ve gölet tamamlandı." :
                     "Son görevde iki tahminin ve gerekçen birbiriyle uyumlu olmalı.", centered);
                 if (finished)
-                    DrawButton(new Rect(254, 292, 392, 52), "Yeniden oyna  [Enter]", StartRegion);
+                {
+                    DrawButton(new Rect(55, 292, 380, 52), "Yeniden oyna  [Enter]", StartRegion);
+                    DrawButton(new Rect(452, 292, 385, 52), "Bonus / Besin eşleştirme  [B]", Bonus, false);
+                }
                 else DrawButton(new Rect(254, 292, 392, 52), "Tekrar dene  [Enter]", ClearPrediction);
             }
             else

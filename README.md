@@ -4,6 +4,8 @@
 
 [**Oyunu oyna**](https://berkantbayrak1.github.io/terranin-kaderi/) · Bilgisayarda tarayıcından aç. GitHub hesabı gerekmez.
 
+![Terra’nın Kaderi ana menüsü](Media/menu.png)
+
 ![Ada, otlar, tavşanlar ve tilkilerle Yelova Çayırı’nda](Media/yelova.png)
 
 | Neriva Körfezi | Morna Bataklığı |
@@ -20,13 +22,13 @@ Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyeb
 
 | Aşama | Kontrol |
 | --- | --- |
-| Başlangıç | Enter ile Yelova’dan başla. N ile Neriva’ya, M ile Morna’ya doğrudan geçebilirsin. |
-| Gözlem noktası | WASD veya yön tuşlarıyla ilerle. E ya da ışığa gitme düğmesi seni gözlem noktasına götürür. |
+| Başlangıç | Oyuna Başla veya Enter ile Yelova’dan başla. Oklar veya Tab ile Nasıl Oynanır seçeneğine geç. Enter ile aç, Esc ile kapat. |
+| Gözlem noktası | WASD veya yön tuşlarıyla ilerle. Karada koşmak için Shift tuşunu basılı tut. Ada, Neriva’da yüzer ve Morna’da kürek çeker. E ya da ışığa gitme düğmesi seni gözlem noktasına götürür. |
 | İlk olayın ipucu | Gözlem açıkken H ile filmi ve açıklamayı aç. Boşluk ile duraklat veya oynat. Esc ile karara dön. |
 | Karar | A, B veya C ile bir seçenek belirle. Değişimi izle ve önceki sayılarla karşılaştır. Enter ile ilerle veya yeniden dene. |
 | Bölge | Her bölgeye üç canla başlarsın. Yanlış seçim bir can götürür. Canlar bitince Enter ile aynı bölgenin ilk olayına dönersin. R ile bölgeyi baştan başlatabilir, Esc ile menüye dönebilirsin. |
 | Gölet | Çekirge için 1 artar, 2 azalır. Ot için 3 artar, 4 azalır. A, B veya C ile gerekçeni seç. Enter ile kontrol et. Sonuçtan sonra Enter ile yeniden oyna. |
-| Serbest keşif | Menüde K ile Neriva’nın üç, L ile Morna’nın iki besin eşleştirmesini aç. E ile gözlemle. A, B veya C ile besini seç. Esc ile geri dön. |
+| Bonus | Gölet görevini başardıktan sonra B ile besin eşleştirmeye geç. Önce Neriva, sonra Morna açılır. E ile gözlemle. A, B veya C ile besini seç. Esc ile geri dön. |
 
 ### Olaylar
 
@@ -38,9 +40,11 @@ Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyeb
 
 İlk çayır olayında avlanma, beslenme, üreme ve açlık oyun sırasında hesaplanır. Diğer sekiz olayda her seçimin ilk ve sonraki etkileri önceden tanımlanmıştır. Sahne, bu iki durum arasında değişir. Bunlar ders için hazırlanmış örnek değerlerdir. Oyun gerçek bir ekosistem için nüfus tahmini veya müdahale önerisi sunmaz.
 
-Onaylı konuşmalarda konuşmacının adı Arın olarak korunmuştur. Ada’nın mevcut karakter çizimleri kullanılır. Film sessizdir. Altyazı ve tam metin aynı bilgiyi aktarır.
+Konuşmacı Ada’dır. Film sessizdir. Altyazı ve tam metin aynı bilgiyi aktarır.
 
 ## Çalıştırma
+
+Unity’de Terra Prototype nesnesinin Yelova Stage bileşeninde Animation FPS (varsayılan 6) pozların sıklığını, Exaggeration hareketin abartısını, Run Speed koşu hızını ayarlar. Yalnızca görsel pozlar düşük kare hızında değişir.
 
 - Unity **6000.3.29f1** ve Web Build Support. Unity Hub ile depo kökünü aç, `Assets/_Terra/Scenes/YelovaPrototip.unity` sahnesini seçip Play’e bas. Oyun Unity Input System kullanır.
 - Hazır sürüm için depo kökünde `python -m http.server 8080 --bind 127.0.0.1 --directory docs` komutunu çalıştır ve [yerel oyunu](http://127.0.0.1:8080/) aç. HTML dosyasını doğrudan çift tıklamak WebAssembly ve film isteklerini engelleyebilir.
@@ -50,6 +54,12 @@ Onaylı konuşmalarda konuşmacının adı Arın olarak korunmuştur. Ada’nın
 - GitHub Pages için yayın kaynağı `main` dalının `/docs` klasörüdür. Katılımcı dosyaları, kişisel bilgiler ve özel kayıtlar depo dışında tutulur.
 
 ## Test kapsamı
+
+**v0.5.0 • 27.12.2026**
+
+Edge’de yerel web sürümünde ana menü, eski bölge kısayollarının kapalı olması, Nasıl Oynanır ekranı ve Yelova’dan gölete kadar dokuz olay otomatik olarak sınandı. Gölet görevi 3/3 tamamlandı.
+
+### Önceki sürümler
 
 **v0.4.1 • 24.12.2026**
 
@@ -82,6 +92,7 @@ Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryo
 
 | Materyal | Kaynak ve katkı | Kullanım dayanağı |
 | --- | --- | --- |
+| Menü ve yeni hareketler | ChatGPT ile bu oyun için üretilen kapak ve pozlar, Assets/_Terra/Resources altında TitleForest, AdaRun, AdaWater ve WildMotion. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
 | Çayır, zemin, üç ot durumu, tavşan ve kızıl tilki | Öğrencinin beyanına göre ChatGPT ile hazırlanmış Yelova görselleri. Dosyalar `Assets/_Terra/Art/Yelova_*` altında. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/), içerik bölümü. Öğrenci girdiler için gerekli hakları ve uygulanan koşulları yayın öncesi kontrol eder. |
 | Ada, hareket kareleri ve etkileşim işaretleri | Aynı üretim beyanı. `Art/Gecici_*`, Gozlem, Halka, Temas, Toprak ve `Resources/Yelova` içindeki dört hareket çizimi. | Aynı koşullar. Tasarım referansı olarak paylaşılan Gemini örnekleri ayrı bir dağıtım izni sağlamaz. Kaynak istem ve üretim geçmişi her kare için mevcut değil. |
 | Neriva ve Morna | Kullanıcının paylaştığı iki Gemini referansından ChatGPT ile oluşturulan manzaralar, canlı çizimleri ve Ada’nın dalış ve kano görselleri. `Assets/_Terra/Resources/Habitat`. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). Referanslara ilişkin izinleri öğrenci doğrular. |

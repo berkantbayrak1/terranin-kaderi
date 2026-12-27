@@ -45,7 +45,25 @@ namespace Terra
         private bool facingLeft, steering, seekStation;
         private float waterTime;
         private int station, chances, previousMask;
-        private Texture2D atlas, landscape, canoe;
+        private Texture2D atlas, landscape, waterSheet;
+        private readonly RetroMotion waterMotion = new();
+
+        private void Bonus()
+        {
+            if (!finished || run.Stage != Stage.Complete) return;
+            run = new RegionRun();
+            EnterWater(Water.Neriva);
+        }
+
+        private void UpdateWater(Keyboard keyboard)
+        {
+            Vector2 before = explorer;
+            TickWater(keyboard);
+            if (water == Water.None) return;
+            float dt = Time.deltaTime;
+            float speed = dt > 0 ? Vector2.Distance(explorer, before)/dt : 0;
+            waterMotion.Step(dt,speed,AtSea ? MotionState.Swim : MotionState.Row,meadow.AnimationFPS);
+        }
         private bool AtSea => water == Water.Neriva;
         private Station[] Route => AtSea ? Bay : Marsh;
         private Station Focus => Route[station];
@@ -64,7 +82,9 @@ namespace Terra
             water = region;
             atlas = Resources.Load<Texture2D>("Habitat/wild");
             landscape = Resources.Load<Texture2D>(AtSea ? "Habitat/neriva" : "Habitat/morna");
-            canoe = Resources.Load<Texture2D>("Habitat/canoe");
+            wildMotion = Resources.Load<Texture2D>("WildMotion");
+            waterSheet = Resources.Load<Texture2D>("AdaWater");
+            waterMotion.Reset();
             chances = Mathf.Max(1, startingLives);
             station = 0;
             waterTime = 0;
@@ -95,7 +115,7 @@ namespace Terra
             if (survey != Survey.Correct) return;
             if (station + 1 < Route.Length) { station++; BeginSurvey(); return; }
             if (AtSea) EnterWater(Water.Morna);
-            else ExitWater();
+            else Home();
         }
 
         private void MatchFood(int option)
@@ -128,7 +148,6 @@ namespace Terra
             if (k != null && k.escapeKey.wasPressedThisFrame)
             {
                 if (survey == Survey.Match) survey = Survey.Explore;
-                else if (FreeSurvey) ExitWater();
                 else Home();
                 return;
             }

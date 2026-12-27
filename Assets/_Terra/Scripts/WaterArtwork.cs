@@ -15,13 +15,40 @@ namespace Terra
         private static readonly Color Surface = new(.035f, .125f, .15f, .93f);
         private static readonly Color Foam = new(.75f, 1f, .96f, .68f);
 
+        private Texture2D wildMotion;
+        private static readonly Rect[] Swimming = {
+            new(49,62,354,226), new(437,62,379,226), new(847,62,352,226),
+            new(58,337,350,264), new(428,337,390,264), new(873,337,338,264),
+            new(85,681,262,203), new(418,629,419,232), new(901,687,303,208),
+            new(62,931,285,253), new(462,929,332,253), new(870,919,311,300)
+        };
+
+        private static Rect CellUV(Rect b,bool flip) => new Rect((flip ? b.xMax : b.x)/1254,
+            1-b.yMax/1254,(flip ? -b.width : b.width)/1254,b.height/1254);
+
         private void Animal(Life kind, float x, float y, float size, bool flip = false)
         {
-            Rect b = Frames[(int)kind];
-            Rect uv = new Rect((flip ? b.xMax : b.x) / 1254, 1 - b.yMax / 1254,
-                (flip ? -b.width : b.width) / 1254, b.height / 1254);
-            float h = size * b.height / b.width;
-            GUI.DrawTextureWithTexCoords(new Rect(x - size/2, y - h/2, size, h), atlas, uv);
+            int step = Mathf.FloorToInt(waterTime*meadow.AnimationFPS);
+            int cycle = (step+(int)size)%4;
+            int offset = kind==Life.Orca ? 0 : kind==Life.Otter ? 3 : kind==Life.Dragonfly ? 9 : -1;
+            bool animate = offset>=0 && (!FreeSurvey || survey==Survey.Explore);
+            Rect b = animate ? Swimming[offset+(cycle==3 ? 1 : cycle)] : Frames[(int)kind];
+            Rect uv = CellUV(b,flip);
+            float h = size*b.height/(animate ? Swimming[offset].width : b.width);
+            var saved = GUI.matrix;
+            float beat = Mathf.Sin(step*Mathf.PI/2 + size);
+            float punch = meadow.Exaggeration * beat;
+            if (kind==Life.Orca || kind==Life.Otter)
+            {
+                Tilt(punch*(flip ? -1 : 1)*(kind==Life.Orca ? 4 : 8), new Vector2(x,y));
+            }
+            else if (kind==Life.Dragonfly || kind==Life.Mosquito)
+            {
+                h *= 1 + .17f * punch;
+                Tilt(9*punch,new Vector2(x,y));
+            }
+            GUI.DrawTextureWithTexCoords(new Rect(x-size/2,y-h/2,size,h),animate ? wildMotion : atlas,uv);
+            GUI.matrix = saved;
         }
 
         private static void Ripple(float x, float y, float w)
@@ -76,10 +103,40 @@ namespace Terra
             if (station==2) ObservePair(Life.Otter,Life.Orca,new Vector2(736,273),99,172,new Vector2(270,-34));
         }
 
+        // Top-left pixel bounds of the four strokes and four kicks. The chosen
+        // pivot follows the hull waterline or the diver's mask, not the moving blade/fins.
+        private static readonly Rect[] Poses = {
+            new(18,19,598,308), new(640,16,599,311), new(18,331,598,337), new(640,330,599,337),
+            new(48,692,516,227), new(636,693,608,226), new(48,978,563,216), new(646,979,511,207)
+        };
+        private static readonly Vector2[] Pins = {
+            new(317,313), new(938,313), new(317,631), new(938,631),
+            new(524,781), new(1124,778), new(505,1056), new(1111,1057)
+        };
+
+        private void WaterPose(int idx, Vector2 pin, float k, float angle)
+        {
+            Rect cell = Poses[idx];
+            Vector2 delta = Pins[idx]-cell.position;
+            if (facingLeft) delta.x = cell.width-delta.x;
+            Rect uv = CellUV(cell,facingLeft);
+            Matrix4x4 saved = GUI.matrix;
+            Tilt(facingLeft ? -angle : angle,pin);
+            GUI.DrawTextureWithTexCoords(new Rect(pin-delta*k,cell.size*k),waterSheet,uv);
+            GUI.matrix = saved;
+        }
+
+        private int StrokeFrame => waterMotion.State == MotionState.Idle ? 3 : waterMotion.Frame%4;
+
         private void DrawDiver(float t)
         {
-            float px = explorer.x, py = explorer.y + Mathf.Sin(t*3)*3;
-            Animal(Life.Diver, px, py, 192, facingLeft);
+            int f = waterMotion.Frame;
+            bool kicking = waterMotion.State == MotionState.Swim;
+            float beat = Mathf.Sin((kicking ? f*.5f : f/6f)*Mathf.PI);
+            float weight = meadow.Exaggeration;
+            float px = explorer.x, py = explorer.y + beat * weight * (kicking ? 5 : 3);
+            WaterPose(4+StrokeFrame,new Vector2(px+(facingLeft ? -70 : 70),py),
+                .35f,beat*weight*(2+6*waterMotion.Strain));
             for (int i = 0; i < 9; i++)
             {
                 float age = Mathf.Repeat(t*.57f + i*.113f, 1);
@@ -127,10 +184,18 @@ namespace Terra
 
         private void DrawBoat(float t)
         {
-            float yBoat = explorer.y+2*Mathf.Sin(t*2);
-            Ripple(explorer.x, yBoat, 207);
-            GUI.DrawTextureWithTexCoords(new Rect(explorer.x-110, yBoat-103, 220, 114), canoe,
-                facingLeft ? new Rect(1,0,-1,1) : new Rect(0,0,1,1));
+            bool rowing = waterMotion.State == MotionState.Row;
+            int f = StrokeFrame;
+            float beat = Mathf.Cos(waterMotion.Frame*Mathf.PI*(rowing ? .5f : 1f/6f));
+            float y = explorer.y + 2 * beat * meadow.Exaggeration;
+            Ripple(explorer.x,y,207);
+            WaterPose(f,new Vector2(explorer.x,y),.37f,beat*meadow.Exaggeration*(.7f+1.4f*waterMotion.Strain));
+            if (rowing && (f==1 || f==2))
+            {
+                float blade = explorer.x+(facingLeft ? -1 : 1)*(f==1 ? 12 : -69);
+                Ripple(blade,y+6,38);
+                Ripple(blade-5,y+11,20);
+            }
         }
 
         private Vector2 MarkerPoint => TargetPoint - Vector2.up * (AtSea ? 12 : 123);

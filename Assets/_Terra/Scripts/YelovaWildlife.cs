@@ -121,7 +121,7 @@ namespace Terra
             foreach (Patch patch in patches) patch.Reset();
         }
 
-        public void Tick(float dt, RegionRun run)
+        public void Tick(float dt, RegionRun run, float fps, float intensity)
         {
             if (dt <= 0) return;
             if (run.TryRegrow(dt))
@@ -141,9 +141,9 @@ namespace Terra
             foreach (Patch patch in patches)
                 if (!patch.Depleted) patch.Grow(dt);
             foreach (Fox fox in foxes)
-                if (fox.Visible) fox.Tick(this, dt, run);
+                if (fox.Visible) { fox.Sample(dt,fps,intensity); fox.Tick(this, dt, run); }
             foreach (Rabbit rabbit in rabbits)
-                if (rabbit.Visible) rabbit.Tick(this, dt, run);
+                if (rabbit.Visible) { rabbit.Sample(dt,fps,intensity); rabbit.Tick(this, dt, run); }
         }
 
         private void Consume(Patch food, RegionRun run)
@@ -215,6 +215,28 @@ namespace Terra
             protected readonly SpriteRenderer view;
             protected readonly Sprite idle;
             private readonly Vector3 origin;
+            private readonly Vector3 restScale;
+            private double phase;
+            private float strength;
+            protected int pose;
+            private bool sample;
+
+            public void Sample(float dt,float fps,float intensity)
+            {
+                phase += (double)dt * fps;
+                sample = phase >= 1;
+                if (!sample) return;
+                pose = (pose + (int)phase) % 240;
+                phase %= 1;
+                strength = intensity;
+                Spring(.026f * Mathf.Sin(pose * Mathf.PI / 4));
+            }
+
+            private void Spring(float amount)
+            {
+                float k = amount * strength;
+                body.localScale = Vector3.Scale(restScale,new Vector3(1-k*.46f,1+k,1));
+            }
             protected Vector3 home;
             protected float minX = -Limit, maxX = Limit;
             private readonly bool facingLeft;
@@ -231,7 +253,8 @@ namespace Terra
                 idle = view.sprite;
                 facingLeft = view.flipX;
                 origin = home = body.localPosition;
-                Size = body.localScale.x;
+                restScale = body.localScale;
+                Size = restScale.x;
             }
 
             public void SetRange(bool riverside, float margin)
@@ -254,6 +277,8 @@ namespace Terra
             public virtual void Reset()
             {
                 body.localPosition = home;
+                body.localScale = restScale;
+                phase = Mathf.Repeat(Mathf.Abs(home.x)*7,1);
                 view.flipX = facingLeft;
                 view.sprite = idle;
             }
@@ -264,8 +289,10 @@ namespace Terra
                 body.gameObject.SetActive(present);
             }
 
-            protected void Frame(Sprite[] sequence, int index)
+            protected void Frame(Sprite[] sequence, int index, float bounce = 0)
             {
+                if (!sample && view.sprite != idle) return;
+                Spring(bounce);
                 Sprite sprite = sequence.Length > 0 ? sequence[index] : idle;
                 if (view.sprite != sprite) view.sprite = sprite;
             }
@@ -274,7 +301,7 @@ namespace Terra
         private sealed class Fox : Animal
         {
             public Rabbit Target { get; private set; }
-            private float huntTimer, goal, stride, mealTime, timeWithoutFood;
+            private float huntTimer, goal, mealTime, timeWithoutFood;
             private bool mealAfterRestoration;
             private const float MealDuration = 1.5f;
             private static readonly int[] MealFrames = { 0, 1, 2, 1, 2, 1, 2, 0, 3, 3 };
@@ -288,7 +315,6 @@ namespace Terra
                 wait = Random.Range(0.15f, 0.65f);
                 huntTimer = wait;
                 goal = home.x;
-                stride = 0;
                 mealTime = timeWithoutFood = 0;
                 mealAfterRestoration = false;
             }
@@ -376,7 +402,6 @@ namespace Terra
                 view.flipX = goal < X;
                 float speed = (Target == null ? 1.12f : 3.8f) * Size;
                 float next = Mathf.MoveTowards(X, goal, dt * speed);
-                stride = Mathf.Repeat(stride + Mathf.Abs(next - X) / (Size * 1.04f), 1);
                 body.localPosition = new Vector3(next, home.y, home.z);
                 if (Target != null && Mathf.Abs(goal - next) <= 0.62f * Size &&
                     Target.InReach(home.y, Size) && Target.TryConsume(run))
@@ -388,7 +413,8 @@ namespace Terra
                     Frame(meadow.feeding, 0);
                     return;
                 }
-                Frame(meadow.steps, (int)(stride * 8));
+                Frame(meadow.steps, Target == null ? pose%8 : pose%4*2,
+                    ((pose&1)==0 ? 1 : -1) * (Target == null ? .04f : .095f));
                 if (Target == null && next == goal)
                 {
                     wait = Random.Range(0.6f, 1.6f);
@@ -648,14 +674,14 @@ namespace Terra
                 Move(Vector3.Lerp(start, landing, t), 4 * height * t * (1 - t));
                 int frame = t <= 0 ? 0 : t < 0.16f ? 1 : t < 0.4f ? 2 :
                     t < 0.74f ? 3 : t < 1 ? 4 : 5;
-                Frame(hops, frame);
+                Frame(hops, frame, frame == 0 || frame == 5 ? -.17f : frame == 3 ? -.06f : .13f);
             }
 
             private void Move(Vector3 ground, float lift)
             {
                 body.localPosition = ground + Vector3.up * lift;
                 if (!shadow) return;
-                shadow.localPosition = shadowOrigin - Vector3.up * (lift / Size);
+                shadow.localPosition = shadowOrigin - Vector3.up * (lift / body.localScale.y);
                 shadow.localScale = shadowSize * (1 - Mathf.Min(0.6f, lift / Size * 0.45f));
             }
         }

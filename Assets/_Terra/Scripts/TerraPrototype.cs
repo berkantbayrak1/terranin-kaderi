@@ -17,7 +17,6 @@ namespace Terra
         private RegionRun run = new();
         private YelovaStage meadow;
         private MeadowEvent eventData;
-        private bool fullRoute;
         private StoryEvent Story => run.Current;
         private bool FreeSurvey => water != Water.None && run.Stage == Stage.Title;
         private float Progress => run.Stage == Stage.Transition
@@ -25,6 +24,7 @@ namespace Terra
             : run.Choice == null ? 0 : 1;
         private Vector2 scroll;
         private float transitionEnds;
+        private float fadeUntil;
         private float hungerNoticeEnds;
         private readonly float[] highlightEnds = new float[3];
         private readonly bool[] increased = new bool[3];
@@ -32,7 +32,6 @@ namespace Terra
         private GUIStyle body;
         private GUIStyle centered;
         private GUIStyle heading;
-        private GUIStyle title;
         private GUIStyle button;
 
         public StoryEvent[] ReadEvents()
@@ -60,7 +59,9 @@ namespace Terra
             scenery = Resources.Load<Texture2D>("Habitat/Changes");
             Events = ReadEvents();
             eventData = (MeadowEvent)Events[0];
-            meadow.Show(eventData.initial);
+            fieldMask = meadow.sceneCamera.cullingMask;
+            cover = Resources.Load<Texture2D>("TitleForest");
+            OpenTitle();
         }
 
         private void Update()
@@ -71,7 +72,8 @@ namespace Terra
             next?.Invoke();
             var keyboard = Keyboard.current;
             if (next != null) return;
-            if (FreeSurvey) { TickWater(keyboard); return; }
+            if (FreeSurvey) { UpdateWater(keyboard); return; }
+            if (run.Stage == Stage.Title) { MenuInput(keyboard); return; }
             if (run.Stage == Stage.Transition)
             {
                 if (Time.unscaledTime >= transitionEnds) run.Settle();
@@ -83,10 +85,11 @@ namespace Terra
             }
             if (water != Water.None)
             {
-                if (run.Stage == Stage.Explore) TickWater(keyboard);
+                if (run.Stage == Stage.Explore) UpdateWater(keyboard);
                 else
                 {
                     waterTime += Time.deltaTime;
+                    waterMotion.Step(Time.deltaTime,0,MotionState.Idle,meadow.AnimationFPS);
                     if (keyboard != null) Shortcuts(keyboard);
                 }
                 return;
@@ -127,7 +130,7 @@ namespace Terra
                 Axis(Held(keyboard.dKey) || Held(keyboard.rightArrowKey),
                      Held(keyboard.aKey) || Held(keyboard.leftArrowKey)),
                 Axis(Held(keyboard.wKey) || Held(keyboard.upArrowKey),
-                     Held(keyboard.sKey) || Held(keyboard.downArrowKey))));
+                     Held(keyboard.sKey) || Held(keyboard.downArrowKey))), keyboard.shiftKey.isPressed);
         }
 
         private static bool Held(UnityEngine.InputSystem.Controls.KeyControl key) =>
@@ -136,12 +139,12 @@ namespace Terra
         private static int Axis(bool positive, bool negative) =>
             (positive ? 1 : 0) - (negative ? 1 : 0);
 
-        private void StartRegion() => StartAt(0);
-
-        private void StartAt(int first)
+        private void StartRegion()
         {
-            fullRoute = first == 0;
-            run.StartRoute(Events, first, startingLives);
+            fadeUntil = Time.unscaledTime+.32f;
+            meadow.enabled = true;
+            meadow.sceneCamera.cullingMask = fieldMask;
+            run.StartRoute(Events, 0, startingLives);
             PrepareEvent();
         }
 
@@ -150,9 +153,8 @@ namespace Terra
             if (water != Water.None) ExitWater();
             CloseLesson();
             run = new RegionRun();
-            meadow.ResetPlayer();
-            meadow.Show(eventData.initial);
             walkToLight = false;
+            OpenTitle();
         }
 
         private void Restart()
@@ -221,27 +223,7 @@ namespace Terra
                 GUI.matrix = Matrix4x4.Scale(new Vector3(scale,scale,1));
                 if (FreeSurvey) { GUI.matrix = previous; return; }
             }
-            if (run.Stage == Stage.Title)
-            {
-                title.fontSize = Mathf.RoundToInt(Mathf.Min(width * 0.092f, height * 0.115f, 78));
-                var banner = new Rect(0, height * 0.105f, width, title.fontSize * 1.4f);
-                title.normal.textColor = Cream;
-                GUI.Label(banner, "Terra’nın Kaderi", title);
-                banner.y -= 3;
-                title.normal.textColor = Ink;
-                GUI.Label(banner, "Terra’nın Kaderi", title);
-                float span = Mathf.Min(860, width - 40);
-                var card = new Rect((width - span) / 2, height - 179, span, 168);
-                Box(card, Panel, 22);
-                GUI.Label(new Rect(card.x+10,card.y+6,span-20,37),
-                    "Yelova’dan başla veya doğrudan bir bölge seç. Her bölgede üç olay seni bekliyor.",centered);
-                DrawButton(new Rect(width/2 - 413,height-132,266,52),"Yelova’dan başla  [Enter]",StartRegion);
-                DrawButton(new Rect(width/2 - 133,height-132,266,52),"Neriva Körfezi  [N]",()=>StartAt(3),false);
-                DrawButton(new Rect(width/2 + 147,height-132,266,52),"Morna Bataklığı  [M]",()=>StartAt(6),false);
-                GUI.Label(new Rect(card.x+15,height-69,220,45),"Besin eşleştirme",centered);
-                DrawButton(new Rect(width/2 - 180,height-69,289,45),"Körfezde keşif  [K]",()=>EnterWater(Water.Neriva),false);
-                DrawButton(new Rect(width/2 + 123,height-69,290,45),"Bataklıkta keşif  [L]",()=>EnterWater(Water.Morna),false);
-            }
+            if (run.Stage == Stage.Title) DrawTitle(width,height);
             else
             {
                 if (run.Stage != Stage.Complete)
@@ -268,6 +250,8 @@ namespace Terra
                         break;
                 }
             }
+            if (run.Stage != Stage.Title && fadeUntil > Time.unscaledTime)
+                Box(new Rect(0,0,width,height),new Color(.01f,.08f,.07f,Mathf.Clamp01((fadeUntil-Time.unscaledTime)*4)),0);
             GUI.matrix = previous;
         }
 
@@ -290,7 +274,6 @@ namespace Terra
             };
             centered = new GUIStyle(body) { alignment = TextAnchor.MiddleCenter, fontStyle = FontStyle.Bold };
             heading = new GUIStyle(body) { fontStyle = FontStyle.Bold, fontSize = 26, normal = { textColor = Gold } };
-            title = new GUIStyle(centered) { wordWrap = false };
             button = new GUIStyle(centered)
             {
                 normal = { textColor = Ink }, hover = { textColor = Ink },

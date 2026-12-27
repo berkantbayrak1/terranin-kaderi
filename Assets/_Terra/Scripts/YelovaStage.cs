@@ -18,7 +18,20 @@ namespace Terra
         private const float WalkLimit = 8.15f;
         private Vector3 spawn;
         private Vector3 beaconOrigin;
-        private float stride;
+        [Header("Retro animasyon")]
+        [InspectorName("Animation FPS"), SerializeField, Range(1,24)] private float animationFPS = 6;
+        [SerializeField, Range(0,2)] private float exaggeration = 1;
+        [SerializeField, Range(4.5f,9f)] private float runSpeed = 6.2f;
+        public float AnimationFPS => Mathf.Clamp(animationFPS,1,24);
+        public float Exaggeration => Mathf.Clamp(exaggeration,0,2);
+        public MotionState CurrentMotion => motion.State;
+
+        private readonly RetroMotion motion = new();
+        private Sprite[] sprint;
+        private float moved;
+        private Vector3 neutralScale, transitionScale;
+        private Quaternion transitionTilt;
+        private static readonly int[] WalkCycle = { 0, 2, 4, 6 };
         private YelovaWildlife wildlife;
         private MeadowRiver river;
         private Vector3[] grassSites;
@@ -28,6 +41,8 @@ namespace Terra
         private void Awake()
         {
             spawn = ada.transform.position;
+            neutralScale = ada.transform.localScale;
+            sprint = RetroMotion.SprintFrames();
             beaconOrigin = beacon.localPosition;
             grassSites = new Vector3[grass.childCount];
             for (int i = 0; i < grassSites.Length; ++i) grassSites[i] = grass.GetChild(i).localPosition;
@@ -36,6 +51,7 @@ namespace Terra
 
         private void OnDestroy()
         {
+            if (sprint != null) foreach (Sprite frame in sprint) Destroy(frame);
             river?.Dispose();
             wildlife?.Dispose();
         }
@@ -61,13 +77,15 @@ namespace Terra
             wildlife.Reset(riverside);
             ada.transform.position = spawn;
             ada.flipX = false;
-            Move(Vector2.zero);
+            motion.Reset();
+            moved = 0;
+            Pose(0);
         }
 
-        public void Move(Vector2 input)
+        public void Move(Vector2 input, bool running = false)
         {
             Vector3 previous = ada.transform.position;
-            Vector2 delta = input.normalized * (3.65f * Time.deltaTime);
+            Vector2 delta = input.normalized * ((running ? runSpeed : 3.65f) * Time.deltaTime);
             Vector3 next = previous;
             float rightLimit = river != null && river.Active ? MeadowRiver.PlayerLimit : WalkLimit;
             next.x = Mathf.Clamp(next.x + delta.x, -WalkLimit, rightLimit);
@@ -77,15 +95,48 @@ namespace Terra
             if (input.x != 0f)
                 ada.flipX = input.x < 0f;
 
-            if (previous == next || walk.Length == 0)
-            {
-                stride = 0;
-                ada.sprite = idle;
-                return;
-            }
+            moved = Vector3.Distance(previous,next);
+        }
 
-            stride = (stride + Vector3.Distance(previous, next) * 3.3f) % walk.Length;
-            ada.sprite = walk[(int)stride];
+        private void Pose(float dt)
+        {
+            MotionState before = motion.State;
+            motion.Step(dt,dt > 0 ? moved/dt : 0,MotionState.Walk,AnimationFPS);
+            moved = 0;
+            if (before != motion.State)
+            {
+                transitionScale = ada.transform.localScale;
+                transitionTilt = ada.transform.localRotation;
+            }
+            int f = motion.Frame % 4;
+            bool contact = (f & 1) != 0;
+            float spring, angle;
+            if (motion.State == MotionState.Run && sprint.Length == 4)
+            {
+                ada.sprite = sprint[f];
+                spring = contact ? -.055f : .048f;
+                angle = contact ? -4f : 1.5f;
+            }
+            else if (motion.State != MotionState.Idle && walk.Length > 0)
+            {
+                ada.sprite = walk[WalkCycle[f] % walk.Length];
+                spring = contact ? .038f : -.03f;
+                angle = contact ? -2.3f : 1.5f;
+            }
+            else
+            {
+                ada.sprite = idle;
+                float breath = Mathf.Sin(motion.Frame * Mathf.PI / 6);
+                spring = .018f * breath;
+                angle = breath * .85f;
+            }
+            // Ease the first 100 ms of a state change, then hold every sampled pose.
+            float weight = Exaggeration;
+            var scale = Vector3.Scale(neutralScale,new Vector3(1-spring*weight*.52f,1+spring*weight,1));
+            var tilt = Quaternion.Euler(0,0,angle*weight*(ada.flipX ? -1 : 1));
+            float blend = Mathf.SmoothStep(0,1,motion.Blend);
+            ada.transform.localScale = blend>=1 ? scale : Vector3.Lerp(transitionScale,scale,blend);
+            ada.transform.localRotation = blend>=1 ? tilt : Quaternion.Slerp(transitionTilt,tilt,blend);
         }
 
         public void Show(Population population)
@@ -122,11 +173,12 @@ namespace Terra
         public void TickWildlife(RegionRun run, float dt)
         {
             river?.UpdateLevel(run.Population);
-            wildlife.Tick(dt, run);
+            wildlife.Tick(dt, run, AnimationFPS, Exaggeration);
         }
 
         private void LateUpdate()
         {
+            Pose(Time.deltaTime);
             float time = Time.time;
             beacon.localPosition = beaconOrigin + Vector3.up * (0.055f * Mathf.Sin(time * 2.4f));
             beacon.localRotation = Quaternion.Euler(0, 0, -time * 27f);
