@@ -547,7 +547,10 @@ namespace Terra
                 Vector3 spot = landing;
                 foreach (Patch patch in meadow.patches)
                 {
-                    if (!patch.Available || patch.Ground.x < minX-.4f || patch.Ground.x > maxX+.4f) continue;
+                    // A tuft at the meadow boundary can be within a mouth's reach even
+                    // though the rabbit's centre has to stay inside the walking range.
+                    float mouthReach=Mathf.Max(.401f,.52f*Size);
+                    if (!patch.Available || patch.Ground.x < minX-mouthReach || patch.Ground.x > maxX+mouthReach) continue;
                     Vector3 goal = patch.Ground;
                     float side = X < goal.x ? -1 : 1;
                     goal.x = Mathf.Clamp(goal.x + side * 0.52f * Size, minX, maxX);

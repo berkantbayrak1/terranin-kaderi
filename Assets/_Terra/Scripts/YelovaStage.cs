@@ -35,6 +35,13 @@ namespace Terra
         private YelovaWildlife wildlife;
         private MeadowRiver river;
         private Vector3[] grassSites;
+        private Quaternion[] restAngles;
+        private Transform hillsLayer;
+        private Vector3 hillsOrigin;
+        private float hillMargin;
+        internal MeadowRiver River => river;
+        internal float LimitX(float x) => Mathf.Clamp(x,-WalkLimit,
+            river!=null && river.Active ? MeadowRiver.PlayerLimit : WalkLimit);
 
         public bool WithinReach => Mathf.Abs(ada.transform.position.x - lookout.position.x) < 1.05f;
 
@@ -45,7 +52,18 @@ namespace Terra
             sprint = RetroMotion.SprintFrames();
             beaconOrigin = beacon.localPosition;
             grassSites = new Vector3[grass.childCount];
-            for (int i = 0; i < grassSites.Length; ++i) grassSites[i] = grass.GetChild(i).localPosition;
+            restAngles=new Quaternion[grassSites.Length];
+            for (int i=0;i<grassSites.Length;i++)
+            {
+                grassSites[i]=grass.GetChild(i).localPosition;
+                restAngles[i]=grass.GetChild(i).localRotation;
+            }
+            hillsLayer=grass.parent.Find("Tepeler");
+            if (hillsLayer)
+            {
+                hillsOrigin=hillsLayer.localPosition;
+                hillMargin=hillsLayer.GetComponent<SpriteRenderer>().bounds.extents.x;
+            }
             wildlife = new YelovaWildlife(rabbits, foxes, grass);
         }
 
@@ -82,13 +100,22 @@ namespace Terra
             Pose(0);
         }
 
-        public void Move(Vector2 input, bool running = false)
+        public void Move(Vector2 input, bool running = false) => Step(input,running,float.PositiveInfinity);
+
+        internal bool WalkTo(float target)
+        {
+            target=LimitX(target);
+            float distance=target-ada.transform.position.x;
+            Step(Vector2.right*Mathf.Sign(distance),false,Mathf.Abs(distance));
+            return Mathf.Abs(ada.transform.position.x-target)<.002f;
+        }
+
+        private void Step(Vector2 input,bool running,float maxDistance)
         {
             Vector3 previous = ada.transform.position;
             Vector2 delta = input.normalized * ((running ? runSpeed : 3.65f) * Time.deltaTime);
             Vector3 next = previous;
-            float rightLimit = river != null && river.Active ? MeadowRiver.PlayerLimit : WalkLimit;
-            next.x = Mathf.Clamp(next.x + delta.x, -WalkLimit, rightLimit);
+            next.x=LimitX(previous.x+Mathf.Clamp(delta.x,-maxDistance,maxDistance));
             next.y = Mathf.Clamp(next.y + delta.y * 0.34f, spawn.y - 0.19f, spawn.y + 0.19f);
             ada.transform.position = next;
 
@@ -184,11 +211,29 @@ namespace Terra
             beacon.localRotation = Quaternion.Euler(0, 0, -time * 27f);
 
             // Keep the footpath in the lower third. Narrow views follow Ada along the meadow.
-            float halfHeight = Mathf.Min(5f, 8.96f / sceneCamera.aspect);
+            float halfHeight = Mathf.Min(5f, 8.65f / sceneCamera.aspect);
             float travel = Mathf.Max(0f, 8.96f - halfHeight * sceneCamera.aspect);
             float center = Mathf.Clamp(ada.transform.position.x, -travel, travel);
             sceneCamera.orthographicSize = halfHeight;
             sceneCamera.transform.position = new Vector3(center, (halfHeight - 5f) * 0.35f, -10f);
+            float halfWidth=halfHeight*sceneCamera.aspect;
+            if (river!=null && river.Active) river.Parallax(center,halfWidth);
+            else if (hillsLayer)
+            {
+                float margin=Mathf.Max(0,hillMargin-halfWidth-.015f);
+                float shift=Mathf.Clamp(center*.31f,-.32f,.32f);
+                hillsLayer.localPosition=hillsOrigin+Vector3.right*Mathf.Clamp(shift,center-margin,center+margin);
+            }
+
+            // Patch.Grow owns the scale. Wind only rotates each tuft around its own pivot.
+            for(int i=0;i<restAngles.Length;i++)
+            {
+                Transform tuft=grass.GetChild(i);
+                if (!tuft.gameObject.activeSelf) continue;
+                float x=tuft.localPosition.x;
+                float wind=2.7f*Mathf.Sin(1.87f*time-x*.84f)+1.1f*Mathf.Sin(3.2f*time+x*1.3f);
+                tuft.localRotation=restAngles[i]*Quaternion.Euler(0,0,wind);
+            }
         }
     }
 }

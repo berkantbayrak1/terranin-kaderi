@@ -15,8 +15,12 @@ namespace Terra
 
         private void OnDestroy()
         {
+            foreach (var clip in detailClips) if (clip) Destroy(clip);
+            if (hopper) Destroy(hopper);
             if (endingShade) Destroy(endingShade);
             if (moss) Destroy(moss);
+            if (sunbeam) Destroy(sunbeam);
+            if (waterRing) Destroy(waterRing);
         }
 
         private void DrawEnding(float width, float height, bool won)
@@ -99,6 +103,7 @@ namespace Terra
             }
             DrawButton(new Rect(54,526,247,58),"Yeniden oyna  [Enter]",StartRegion);
             DrawButton(new Rect(313,526,248,58),"Besin eşleştirme  [B]",Bonus,false);
+            DrawButton(new Rect(641,553,312,48),"Değerlendirme  [D]",OpenReport);
             DrawButton(new Rect(885,22,202,47),"Ana menü",Home,false);
         }
 
@@ -122,8 +127,10 @@ namespace Terra
             }
             else
             {
-                float top=606-ComparisonHeight;
-                GUI.Label(new Rect(605,top-45,478,40),Story.title,endingLabel);
+                if (!Speaking) DrawButton(new Rect(811,22,276,48),"Değerlendirme  [D]",OpenReport,false);
+                // Keep the title above the table and clear of the left-hand retry controls.
+                float top=625-20-ComparisonHeight;
+                GUI.Label(new Rect(605,top-48,478,44),Story.title,endingLabel);
                 DrawComparison(603,top,478);
             }
         }

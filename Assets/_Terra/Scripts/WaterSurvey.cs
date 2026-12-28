@@ -51,9 +51,7 @@ namespace Terra
         private void Bonus()
         {
             if (!finished || run.Stage != Stage.Complete) return;
-            run = new RegionRun();
-            EnterWater(Water.Neriva);
-            BeginArrival();
+            BeginJourney(4);
         }
 
         private void UpdateWater(Keyboard keyboard)
@@ -140,7 +138,11 @@ namespace Terra
         {
             steering = seekStation = false;
             scroll = Vector2.zero;
-            if (FreeSurvey) survey = Survey.Match;
+            if (FreeSurvey)
+            {
+                survey = Survey.Match;
+                DiscoverPair(Focus.hunter,Focus.food);
+            }
             else ObserveWithNarration();
         }
 

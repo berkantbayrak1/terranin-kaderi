@@ -6,6 +6,10 @@ namespace Terra
     {
         private AudioSource music, ambience, effects;
         private AudioSource pauseMusic, interfaceSounds;
+        private AudioSource detailAudio, pageAudio;
+        private enum Detail { Paper, Discovery, Breeze, Wave }
+        private readonly AudioClip[] detailClips=new AudioClip[4];
+        private float DetailVolume => mix[2]*.01f*(Speaking ? .45f : 1);
         private string playingRegion;
         private static readonly string[] MixNames = { "Müzik", "Ortam", "Efektler", "Konuşma" };
         private static readonly int[] MixDefaults = { 70, 65, 80, 100 };
@@ -29,6 +33,8 @@ namespace Terra
             if (music) music.Pause();
             if (ambience) ambience.Pause();
             if (effects) effects.Pause();
+            if (detailAudio) detailAudio.Pause();
+            if (pageAudio) pageAudio.Stop();
             if (!pauseMusic) pauseMusic=Channel(true);
             ChangeLoop(pauseMusic,"Menu");
         }
@@ -37,6 +43,12 @@ namespace Terra
         {
             if (pauseMusic) { pauseMusic.Stop(); pauseMusic.clip=null; }
             if (resume && speech && started) speech.UnPause();
+            if (detailAudio)
+            {
+                detailAudio.volume=DetailVolume;
+                if (resume) detailAudio.UnPause();
+                else detailAudio.Stop();
+            }
             if (music && ambience)
             {
                 // Apply muted channels before restarting them, including changes made while paused.
@@ -96,6 +108,8 @@ namespace Terra
         {
             if (speech) speech.volume=mix[3]*.01f;
             if (interfaceSounds) interfaceSounds.volume=mix[2]*.01f;
+            if (pageAudio) pageAudio.volume=DetailVolume;
+            if (detailAudio) detailAudio.volume=DetailVolume;
             if (paused)
             {
                 pauseMusic.volume=Mathf.MoveTowards(pauseMusic.volume,.33f*mix[0]*.01f,Time.unscaledDeltaTime*1.5f);
@@ -120,10 +134,75 @@ namespace Terra
             if (effects) effects.volume = mix[2]*.01f*(Speaking ? .45f : 1);
         }
 
+        private void PlayDetail(Detail detail)
+        {
+            // The journal uses its own UI channel while the field is paused.
+            bool paper=detail==Detail.Paper;
+            if (!paper && paused) return;
+            if (paper && !pageAudio) pageAudio=Channel(false);
+            if (!paper && !detailAudio) detailAudio=Channel(false);
+            var source=paper ? pageAudio : detailAudio;
+            int index=(int)detail;
+            if (!detailClips[index]) detailClips[index]=CreateDetail(detail);
+            source.Stop();
+            source.clip=detailClips[index];
+            source.volume=DetailVolume;
+            source.Play();
+        }
+
+        private static AudioClip CreateDetail(Detail detail)
+        {
+            const int rate=24000;
+            float duration=detail==Detail.Paper ? .32f : detail==Detail.Discovery ? .73f : 2.12f;
+            int samples=Mathf.RoundToInt(rate*duration);
+            var data=new float[samples];
+            var noise=new System.Random(817+(int)detail);
+            float low=0,mid=0,soft=0;
+            for(int i=0;i<samples;i++)
+            {
+                float t=(float)i/rate, u=t/duration;
+                float envelope=Mathf.Sin(Mathf.PI*u);
+                float white=(float)noise.NextDouble()*2-1;
+                low+=.019f*(white-low);
+                mid+=.22f*(white-mid);
+                soft+=.065f*(white-soft);
+                switch(detail)
+                {
+                    case Detail.Paper:
+                        float folds=.65f+.22f*Mathf.Cos(43*t)+.13f*Mathf.Sin(117*t);
+                        data[i]=.22f*envelope*folds*(white-mid)*(.35f+Mathf.Abs(mid));
+                        break;
+                    case Detail.Discovery:
+                        data[i]=.115f*(Chime(t,587.33f)+.86f*Chime(t-.16f,880f))*
+                            Mathf.Clamp01((duration-t)*12);
+                        break;
+                    case Detail.Breeze:
+                        data[i]=.59f*envelope*(soft-low)*(.72f+.28f*Mathf.Cos(6*t));
+                        break;
+                    case Detail.Wave:
+                        float crest=.6f-.4f*Mathf.Cos(10*t);
+                        data[i]=envelope*(.52f*low+.25f*crest*(mid-soft));
+                        break;
+                }
+            }
+            var clip=AudioClip.Create("Terra "+detail,samples,1,rate,false);
+            clip.SetData(data,0);
+            return clip;
+        }
+
+        private static float Chime(float t,float frequency)
+        {
+            if (t<=0) return 0;
+            float phase=2*Mathf.PI*frequency*t;
+            return Mathf.Clamp01(t*65)*Mathf.Exp(-8*t)*(Mathf.Sin(phase)+.12f*Mathf.Sin(2*phase));
+        }
+
         private void StopSoundscape()
         {
             playingRegion = null;
             if (interfaceSounds) interfaceSounds.Stop();
+            if (detailAudio) detailAudio.Stop();
+            if (pageAudio) pageAudio.Stop();
             if (pauseMusic) ChangeLoop(pauseMusic,null);
             if (music) ChangeLoop(music,null);
             if (ambience) ChangeLoop(ambience,null);

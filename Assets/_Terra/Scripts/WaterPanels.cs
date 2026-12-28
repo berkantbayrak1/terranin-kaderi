@@ -11,7 +11,12 @@ namespace Terra
             GUI.matrix *= Matrix4x4.TRS(new Vector3((width-FieldWidth*zoom)/2, (height-625*zoom)/2,0),
                 Quaternion.identity, new Vector3(zoom,zoom,1));
             GUI.DrawTexture(new Rect(0,0,FieldWidth,625),landscape,ScaleMode.StretchToFill);
+            if (Healing) DrawSunlight(FieldWidth,625,AtSea);
+            if (!OpeningVisible) BeginNotes(625);
             if (AtSea) DrawSea(); else DrawMarsh();
+            if (OpeningVisible) return;
+            DrawNote(FieldWidth,625);
+            if (Healing) DrawWaterRecovery();
             if (paused || arriving) return;
             if (!FreeSurvey)
             {
@@ -36,11 +41,13 @@ namespace Terra
 
             if (survey == Survey.Match)
             {
-                Box(new Rect(127,327,857,278),Surface,24);
-                Animal(Focus.hunter,220,393,119);
-                GUI.Label(new Rect(319,350,611,43),Species(Focus.hunter),heading);
-                GUI.Label(new Rect(319,394,637,47),"Bu modelde hangi canlıyla beslenir?",body);
-                DrawButton(new Rect(762,345,198,49),"Geri dön",()=>survey=Survey.Explore,false);
+                Box(new Rect(127,293,857,312),Surface,24);
+                Animal(Focus.hunter,220,354,114);
+                GUI.Label(new Rect(319,308,424,43),Species(Focus.hunter),heading);
+                GUI.Label(new Rect(319,353,637,43),"Bu modelde hangi canlıyla beslenir?",body);
+                DrawButton(new Rect(762,313,198,49),"Geri dön",()=>survey=Survey.Explore,false);
+                GUI.Label(new Rect(145,399,821,46),
+                    "Ok ( -> ) besinden onu tüketen canlıya, yani enerji aktarım yönüne gider.",centered);
                 for (int i = 0; i < 3; i++)
                 {
                     int answer = i;
@@ -55,12 +62,19 @@ namespace Terra
             }
             bool correct = survey == Survey.Correct;
             bool last = station+1 == Route.Length;
-            string label = correct ? (last ? "Besin zinciri tamamlandı" : "Doğru eşleştirme") :
+            string label = correct ? (last ? (AtSea ? "Besin zinciri tamamlandı" : "Morna’nın besin ağı") : "Doğru eşleştirme") :
                 "Tekrar dene";
-            Box(new Rect(102,387,907,219),Surface,24);
-            GUI.Label(new Rect(134,411,829,45),label,heading);
+            Box(new Rect(102,350,907,256),Surface,24);
+            GUI.Label(new Rect(134,363,829,45),label,heading);
             string text = correct ? Chain() : "Ok, besinden onu tüketen canlıya gider. Avcıyı ve avını yeniden incele.";
-            GUI.Label(new Rect(134,463,843,42),text,centered);
+            GUI.Label(new Rect(134,410,843,47),text,centered);
+            if (correct && !AtSea)
+            {
+                string detail=last
+                    ? "Büyük kurbağa hem yusufçuk hem de sivrisinek yer. Bu iki yol bir besin ağı oluşturur."
+                    : "Bu modelde algler üreticidir. Sivrisinek larvaları alglerle beslenir.";
+                GUI.Label(new Rect(134,461,843,59),detail,centered);
+            }
             string next = !correct ? "Tekrar dene" :
                 !last ? "Sonraki gözlem" : AtSea ? "Morna Bataklığı’na geç" :
                 run.Stage==Stage.Title ? "Ana menüye dön" : "Gölet görevine geç";
@@ -76,9 +90,10 @@ namespace Terra
             string move = AtSea ? "Işığa yüz" : "Işığa kürek çek";
             DrawButton(new Rect(382,553,347,52), AtPoint ? "Gözlemle   [E]" : move+"   [E / tıkla]",FindStation);
             DrawButton(new Rect(853,553,236,52),"Yeniden başlat  [R]",()=>{if (FreeSurvey) EnterWater(water); else Restart();},false);
+            DrawButton(new Rect(227,553,144,52),"Günlük [G]",OpenJournal,false);
             DrawButton(new Rect(22,553,194,52),"Duraklat  [Esc]",PauseGame,false);
-            Vector2 click = Event.current.mousePosition;
-            if (GUI.Button(new Rect(0,70,FieldWidth,475),GUIContent.none,GUIStyle.none))
+            Vector2 click = fingerUp ? LocalPoint(lastPoint) : Event.current.mousePosition;
+            if (Tapped(FreeSurvey ? new Rect(0,70,FieldWidth,475) : new Rect(0,135,FieldWidth,410)))
             {
                 destination = click;
                 if (Vector2.Distance(destination,TargetPoint) < 59 || Vector2.Distance(destination,MarkerPoint) < 47) FindStation();
@@ -94,7 +109,7 @@ namespace Terra
 
         private string Chain()
         {
-            string chain = Species(Route[0].food);
+            string chain = (AtSea ? "" : "Algler    ->    ") + Species(Route[0].food);
             for(int i=0;i<=station;i++) chain += "    ->    "+Species(Route[i].hunter);
             return chain;
         }

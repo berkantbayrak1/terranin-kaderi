@@ -5,7 +5,7 @@
   "title": "ÇAYIRDA EKSİLEN YEŞİL",
   "difficulty": "Basit",
   "topic": "Besin Zinciri Dengesi",
-  "opening": "Ada, Yelova Çayırı’na ulaşır. Bir zamanlar yeşil otlarla kaplı olan alanlarda toprak görünmeye başlamıştır. Çok sayıda tavşan, kalan otların çevresinde beslenmektedir. Çayırda yalnızca birkaç kızıl tilki görülür.\n\nAda, gözlem noktasına ulaşır.",
+  "opening": "Ada, Yelova Çayırı’na ulaşır. Bir zamanlar yeşil otlarla kaplı olan alanlarda toprak görünmeye başlamıştır. Çok sayıda tavşan, kalan otların çevresinde beslenmektedir. Çayırda yalnızca bir kızıl tilki görülür.",
   "speaker": "Ada",
   "dialogue": "“Çayırda çok sayıda tavşan var, ama otlar iyice azalmış. Etrafta neredeyse hiç tilki görünmüyor. Bu değişimler birbiriyle bağlantılı olabilir.”",
   "situation": "“Tilkiler tavşanlarla, tavşanlar ise otlarla beslenir. Yelova’da tilkilerin azalmasıyla tavşanlar aşırı çoğaldı. Otlar, yeniden büyüyebileceklerinden daha hızlı tüketiliyor.\n\nÇayırdaki dengeyi yeniden kurmak için ne yapmalısın?”",
@@ -30,7 +30,7 @@
     {
       "label": "B — Birkaç kızıl tilkinin bölgeye yeniden yerleşmesini sağla.",
       "correct": true,
-      "sceneChange": "Çayıra birkaç kızıl tilki gelir. Zaman geçişinin ardından tavşanların sayısı dengelenir. Otlar yeniden büyür ve çıplak alanlar yeşermeye başlar. Kanlı avlanma görüntüsü kullanılmaz.",
+      "sceneChange": "Çayıra birkaç kızıl tilki gelir. Zaman geçişinin ardından tavşanların sayısı dengelenir. Otlar yeniden büyür ve çıplak alanlar yeşermeye başlar.",
       "result": "“Tilkilerin geri dönmesiyle tavşanların üzerindeki avcı baskısı arttı. Tavşanların sayısı dengelenince otlar yeniden büyüme fırsatı buldu.”",
       "button": "Devam Et",
       "reflection": "“Otların azalmasının nedenini anlamak için yalnızca otlara bakmam yetmiyormuş. Çayırdaki canlılar birbirini etkiliyor.”",

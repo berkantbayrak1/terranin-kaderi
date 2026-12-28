@@ -62,6 +62,19 @@ namespace Terra
             root.gameObject.SetActive(active);
         }
 
+        internal SpriteRenderer Shrub(int i) => shrubs[i];
+        internal float Offset => low.transform.localPosition.x;
+
+        internal void Parallax(float center,float halfWidth)
+        {
+            // Both river frames include the banks. Keep them aligned and inside the bank clearance.
+            float margin=Mathf.Max(0,9f-halfWidth-.015f);
+            float shift=Mathf.Clamp(center*.24f,-.11f,.11f);
+            var p=low.transform.localPosition;
+            p.x=Mathf.Clamp(shift,center-margin,center+margin);
+            low.transform.localPosition=full.transform.localPosition=p;
+        }
+
         public void UpdateLevel(Population population)
         {
             if (!Active) return;

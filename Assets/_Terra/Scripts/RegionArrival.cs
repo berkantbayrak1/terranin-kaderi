@@ -23,11 +23,12 @@ namespace Terra
             arrivalTime+=Time.deltaTime;
             bool skip=k!=null && (k.enterKey.wasPressedThisFrame || k.numpadEnterKey.wasPressedThisFrame ||
                 k.spaceKey.wasPressedThisFrame);
-            if (Mouse.current!=null && Mouse.current.leftButton.wasPressedThisFrame) skip=true;
+            if ((Mouse.current!=null && Mouse.current.leftButton.wasPressedThisFrame) ||
+                Touchscreen.current?.primaryTouch.press.wasPressedThisFrame==true) skip=true;
             if (arrivalTime<ArrivalDuration && !(skip && arrivalTime>.16f)) return;
             arriving=false;
             fadeUntil=Time.time+(skip ? .08f : .25f);
-            if (!FreeSurvey && run.Stage==Stage.Explore) Speak(VoiceId+"_ada");
+            if (!FreeSurvey && run.Stage==Stage.Explore) BeginOpening();
         }
 
         private void DrawArrival(float width,float height)
@@ -93,7 +94,7 @@ namespace Terra
                 Gem(x,y+113,i==area ? 20 : 11,i<=area ? accent : Cream);
                 if (i>=area) Gem(x,y+113,i==area ? 10 : 6,Pine);
             }
-            GUI.Label(new Rect(width-211,height-49,193,39),"Geç   [Boşluk]",centered);
+            GUI.Label(new Rect(width-211,height-49,193,39),Hint("Geç   [Boşluk]"),centered);
             Box(frame,new Color(.008f,.073f,.07f,Mathf.Max(1-appear,leave)),0);
         }
     }

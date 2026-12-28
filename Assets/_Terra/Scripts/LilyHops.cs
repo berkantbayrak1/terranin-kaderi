@@ -41,7 +41,9 @@ namespace Terra
                 Pad(Paths[i].a,w);
                 Pad(Paths[i].b,w);
             }
-            for (int i=0; i<count; ++i)
+            bool departing=Healing && run.Index==8;
+            int visible=departing ? observed.frogs : count;
+            for (int i=0; i<visible; ++i)
             {
                 var pair = Paths[i];
                 float duration = HopPeriod + .19f*(i%4);
@@ -64,11 +66,27 @@ namespace Terra
                 int pose = progress<=0 ? 0 : step>duration-.22f ? 2 : 1;
                 float bend = step<.17f || (progress==0 && step>duration-.8f) ? -.16f :
                     pose==1 ? .08f : .02f*Mathf.Sin(step*4);
+                if (departing && i>=run.Choice.settled.frogs)
+                {
+                    float start=.06f+.11f*(visible-1-i);
+                    float dive=Ease(start,start+.2f);
+                    if(dive>0)
+                    {
+                        float wave=Ease(start+.08f,start+.35f);
+                        Ring(feet.x,feet.y+5,wave*136,1-wave);
+                        if(dive>=1) continue;
+                        lift+=Mathf.Sin(dive*Mathf.PI)*34;
+                        width*=1-dive;
+                        pose=2;
+                    }
+                }
                 float k = width/275;
                 Rect cell = Swimming[6+pose];
                 float w = cell.width*k*(1-bend*.42f*meadow.Exaggeration);
                 float h = cell.height*k*(1+bend*meadow.Exaggeration);
-                GUI.DrawTextureWithTexCoords(new Rect(feet.x-w*.5f,feet.y-lift-h+1,w,h),wildMotion,CellUV(cell,to.x<from.x));
+                var frog=new Rect(feet.x-w*.5f,feet.y-lift-h+1,w,h);
+                GUI.DrawTextureWithTexCoords(frog,wildMotion,CellUV(cell,to.x<from.x));
+                Consider(Subject.Frog,frog);
                 if (elapsed < .27f && t > .27f) Ripple(from.x,from.y+12,40+elapsed*180);
             }
         }

@@ -47,7 +47,9 @@ namespace Terra
                 h *= 1 + .17f * punch;
                 Tilt(9*punch,new Vector2(x,y));
             }
-            GUI.DrawTextureWithTexCoords(new Rect(x-size/2,y-h/2,size,h),animate ? wildMotion : atlas,uv);
+            var rect=new Rect(x-size/2,y-h/2,size,h);
+            GUI.DrawTextureWithTexCoords(rect,animate ? wildMotion : atlas,uv);
+            if (kind!=Life.Diver) Consider(Subject.Orca+(int)kind,rect,kind==Life.Kelp ? 1 : 0);
             GUI.matrix = saved;
         }
 

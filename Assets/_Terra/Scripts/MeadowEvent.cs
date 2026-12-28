@@ -97,10 +97,11 @@ namespace Terra
         public int StarvationDeaths { get; private set; }
         public int FoxStarvationDeaths { get; private set; }
         internal bool Listening { get; set; }
-        public bool Simulating => !Listening && DynamicMeadow && (Stage == Stage.Explore || Stage == Stage.Transition);
+        internal bool ReadingOpening { get; set; }
+        public bool Simulating => !ReadingOpening && !Listening && DynamicMeadow && (Stage == Stage.Explore || Stage == Stage.Transition);
         public bool RestoringFoxes => DynamicMeadow && Stage == Stage.Transition && Choice.correct &&
                                      Population.foxes > Event.initial.foxes;
-        public float TransitionSeconds => RestoringFoxes ? 7f : 3.5f;
+        public float TransitionSeconds => RestoringFoxes ? 7f : Choice?.correct==true ? 4.8f : 3.5f;
         // Waiting at the observation point must not solve the lesson on its own.
         private bool CanLoseRabbit => Simulating &&
             Population.rabbits > (RestoringFoxes ? Choice.settled.rabbits : Event.rabbitFloor);
@@ -241,6 +242,15 @@ namespace Terra
             RestartRegion();
         }
 
+        // Enter the same final task without fabricating a correct choice for earlier events.
+        public void StartPond(System.Collections.Generic.IReadOnlyList<StoryEvent> events, int lives)
+        {
+            StartRoute(events,events.Count-1,lives);
+            index=events.Count-1;
+            Current=events[index];
+            Stage=Stage.Complete;
+        }
+
         public void RestartRegion()
         {
             while (index > 0 && route[index - 1].region == route[index].region) index--;
@@ -333,6 +343,7 @@ namespace Terra
 
         private void ResetEvent()
         {
+            ReadingOpening = false;
             Choice = null;
             grassMeals = foxMeals = 0;
             regrowthTime = hungerTime = 0;

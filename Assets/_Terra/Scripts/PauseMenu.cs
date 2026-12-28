@@ -5,7 +5,7 @@ namespace Terra
 {
     public sealed partial class TerraPrototype
     {
-        private enum Overlay { None, Pause, Settings, ConfirmExit, ConfirmRestart }
+        private enum Overlay { None, Pause, Settings, ConfirmExit, ConfirmRestart, Journal, Report, Regions }
         private Overlay overlay;
         private bool paused;
         private int focusRow;
@@ -29,11 +29,18 @@ namespace Terra
             pendingAction=null;
         }
 
+        private void OpenRegions()
+        {
+            if (completed && run.Stage==Stage.Title && !FreeSurvey)
+                SetOverlay(Overlay.Regions);
+        }
+
         private void OpenSettings() => SetOverlay(Overlay.Settings);
 
         private void PauseGame()
         {
             if (paused || (run.Stage==Stage.Title && !FreeSurvey)) return;
+            skipHeld=trackingTouch=false;
             paused=true;
             savedTimeScale=Time.timeScale;
             Time.timeScale=0;
@@ -49,9 +56,8 @@ namespace Terra
             if (!resume)
             {
                 arriving=false;
-                nextLine=null;
-                ReleaseClip();
-                run.Listening=false;
+                CancelSpeech();
+                run.ReadingOpening=recalling=false;
                 CloseLesson();
             }
             else
@@ -71,6 +77,8 @@ namespace Terra
 
         private void BackOverlay()
         {
+            if (overlay==Overlay.Regions) { SetOverlay(Overlay.None); menuIndex=4; return; }
+            if (overlay==Overlay.Journal || overlay==Overlay.Report) { CloseBook(); return; }
             if (overlay==Overlay.Settings)
             {
                 SaveMix();
@@ -86,9 +94,16 @@ namespace Terra
             if (k!=null && k.escapeKey.wasPressedThisFrame)
             {
                 if (overlay!=Overlay.None) { BackOverlay(); return true; }
+                if (run.ReadingOpening && recalling) { DismissOpening(); return true; }
                 if (run.Stage!=Stage.Title || FreeSurvey) { PauseGame(); return true; }
             }
-            if (overlay==Overlay.None) return false;
+            if (overlay==Overlay.None)
+            {
+                if (k==null || OpeningVisible || Speaking || arriving || lessonOpen || guide) return false;
+                if (k.gKey.wasPressedThisFrame) { OpenJournal(); return true; }
+                if (k.dKey.wasPressedThisFrame && HasReport) { OpenReport(); return true; }
+                return false;
+            }
             if (pendingAction!=null)
             {
                 var action=pendingAction;
@@ -97,7 +112,8 @@ namespace Terra
                 return true;
             }
             if (k==null) return true;
-            int rows=overlay==Overlay.Settings ? 6 : overlay==Overlay.Pause ? 4 : 2;
+            if (overlay==Overlay.Journal || overlay==Overlay.Report) { BookInput(k); return true; }
+            int rows=overlay==Overlay.Settings || overlay==Overlay.Regions ? 6 : overlay==Overlay.Pause ? 4 : 2;
             focusRow=Navigate(k,focusRow,rows);
             if (overlay==Overlay.Settings && focusRow<4)
             {
@@ -117,6 +133,16 @@ namespace Terra
         private void PickOverlay(int row)
         {
             Effect("UI_Secim");
+            if (overlay==Overlay.Regions)
+            {
+                if (row==5 || !completed) BackOverlay();
+                else
+                {
+                    SetOverlay(Overlay.None);
+                    BeginJourney(row);
+                }
+                return;
+            }
             if (overlay==Overlay.Settings)
             {
                 if (row==4) { System.Array.Copy(MixDefaults,mix,mix.Length); SaveMix(); }
@@ -145,6 +171,7 @@ namespace Terra
 
         private void DrawOverlay(float width,float height)
         {
+            if (overlay==Overlay.Journal || overlay==Overlay.Report) { DrawBook(width,height); return; }
             var saved=GUI.matrix;
             if (!paused) DrawTitle(width,height);
             else if (water!=Water.None) DrawWater(width,height);
@@ -156,9 +183,10 @@ namespace Terra
             modalRow ??= new GUIStyle(centered) {fontSize=21,wordWrap=false};
             sliderName ??= new GUIStyle(modalText) {alignment=TextAnchor.MiddleLeft};
             bool settings=overlay==Overlay.Settings;
+            bool regions=overlay==Overlay.Regions;
             bool confirm=overlay==Overlay.ConfirmRestart || overlay==Overlay.ConfirmExit;
             float w=settings ? 648 : 536;
-            float h=settings ? 486 : confirm ? 324 : 460;
+            float h=regions ? 536 : settings ? 486 : confirm ? 324 : 460;
             float x=w/2;
             GUI.matrix*=Matrix4x4.Translate(new Vector3((width-w)/2,(height-h)/2+8,0));
             Box(new Rect(-5,6,w+10,h+4),new Color(0,.03f,.03f,.6f),33);
@@ -166,7 +194,8 @@ namespace Terra
             Box(new Rect(2,2,w-4,h-4),Pine,26);
             Box(new Rect(x-38,-31,76,76),Gold,38);
             Box(new Rect(x-35,-28,70,70),new Color(.034f,.23f,.202f),35);
-            if (settings)
+            if (regions) Gem(x,7,25,Gold);
+            else if (settings)
             {
                 for(int i=0;i<3;i++)
                 {
@@ -180,7 +209,16 @@ namespace Terra
                 Gem(x+sign*55,15,6,Gold);
                 Gem(x+sign*69,15,3,Gold);
             }
-            if (settings) DrawSettings();
+            if (regions)
+            {
+                GUI.Label(new Rect(0,51,w,48),"Bölge Seç",modalTitle);
+                GUI.Label(new Rect(0,101,w,30),"Yolculuğa nereden başlamak istersin?",modalSmall);
+                for (int i=0;i<5;i++)
+                    MenuRow(i,new Rect(50,144+i*62,w-100,54),i<3 ? Events[i*3].region :
+                        i==3 ? "Gölet Son Görevi" : "Besin Eşleştirme");
+                MenuRow(5,new Rect(120,462,w-240,50),"Geri dön  [Esc]");
+            }
+            else if (settings) DrawSettings();
             else if (confirm)
             {
                 bool exit=overlay==Overlay.ConfirmExit;
@@ -201,7 +239,7 @@ namespace Terra
                 MenuRow(1,new Rect(55,213,w-110,54),"Ayarlar");
                 MenuRow(2,new Rect(55,280,w-110,54),run.Stage==Stage.Complete ? "Oyunu yeniden başlat" : "Bölgeyi yeniden başlat");
                 MenuRow(3,new Rect(55,347,w-110,54),"Ana menüye dön");
-                GUI.Label(new Rect(0,410,w,36),"Esc ile oyuna dön",modalSmall);
+                GUI.Label(new Rect(0,410,w,36),ShowKeys ? "Esc ile oyuna dön" : "Devam etmek için ilk satıra dokun",modalSmall);
             }
             GUI.matrix=saved;
         }
@@ -211,12 +249,12 @@ namespace Terra
             var e=Event.current;
             bool hover=area.Contains(e.mousePosition);
             if (hover && (e.type==EventType.MouseMove || e.type==EventType.MouseDown)) focusRow=index;
-            if (GUI.Button(area,GUIContent.none,GUIStyle.none) && pendingAction==null)
+            if (Tapped(area) && pendingAction==null)
                 pendingAction=()=>PickOverlay(index);
             bool selected=index==focusRow;
             Box(area,selected ? Gold : new Color(.103f,.286f,.249f),14);
             modalRow.normal.textColor=selected ? Ink : Cream;
-            GUI.Label(area,label,modalRow);
+            GUI.Label(area,Hint(label),modalRow);
             if (selected)
             {
                 Gem(area.x+20,area.center.y,6,Ink);
@@ -235,7 +273,8 @@ namespace Terra
                 bool active=focusRow==i;
                 Box(row,active ? new Color(.095f,.30f,.25f) : new Color(.04f,.20f,.18f),12);
                 GUI.Label(new Rect(53,y-18,135,36),MixNames[i],sliderName);
-                var bar=new Rect(191,y-19,330,38);
+                var bar=new Rect(191,y-26,330,52);
+                TouchSlider(i,bar);
                 int control=GUIUtility.GetControlID(FocusType.Passive);
                 var e=Event.current;
                 if (e.type==EventType.MouseDown && e.button==0 && bar.Contains(e.mousePosition))

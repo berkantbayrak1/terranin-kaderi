@@ -10,12 +10,14 @@ namespace Terra
         {
             if (!grotto) grotto=Resources.Load<Texture2D>("Grotto");
             GUI.DrawTexture(new Rect(36,193,392,317),grotto);
+            Consider(Subject.Cave,new Rect(84,242,304,220),2);
             // A submerged rockfall opens from the middle as the passage clears.
             Place(Prop.Rock,184,479,125,93);
             Place(Prop.Rock,312,479,119,89);
-            Place(Prop.Rock,239,462,136,124,blocked);
-            Place(Prop.Rock,198,480,117,104,blocked);
-            Place(Prop.Rock,279,481,129,109,blocked);
+            float shift=Healing ? (1-blocked)*85 : 0;
+            Place(Prop.Rock,239-shift*.4f,462+shift*.65f,136,124,blocked);
+            Place(Prop.Rock,198-shift,480+shift*.4f,117,104,blocked);
+            Place(Prop.Rock,279+shift,481+shift*.4f,129,109,blocked);
         }
 
         private void DrawAlgae(float density)
@@ -24,8 +26,11 @@ namespace Terra
             // Reserve the pier and its piles for moss, keeping floating mats on water.
             GUI.BeginGroup(new Rect(274,399,FieldWidth-274,226));
             Box(new Rect(0,0,FieldWidth-274,226),new Color(.02f,.07f,.05f,density*.45f),0);
-            for(int i=0;i<Mathf.RoundToInt(density*19);i++)
-                Place(Prop.Mat,91+123*(i%7)+22*Mathf.Sin(i*2),83+44*(i/7)+11*Mathf.Sin(i),155+i%3*12,119+i%4*10);
+            for(int i=0;i<Mathf.CeilToInt(density*19);i++)
+            {
+                float k=Mathf.SmoothStep(0,1,Mathf.Clamp01(density*19-i));
+                Place(Prop.Mat,91+123*(i%7)+22*Mathf.Sin(i*2),83+44*(i/7)+11*Mathf.Sin(i),(155+i%3*12)*k,(119+i%4*10)*k,k);
+            }
             GUI.EndGroup();
             if (!moss) moss=PierMoss();
             var old=GUI.color;

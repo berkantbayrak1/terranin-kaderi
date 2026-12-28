@@ -18,22 +18,32 @@
 
 ## Nasıl oynanır?
 
-Ada konuşmasını bitirince gözlem yapabilirsin. Soruyu dinledikten sonra bir seçenek belirle. Doğru yanıtta önce anlatıcı sonucu açıklar, ardından Ada konuşur. Konuşma sırasında oyun komutları kilitlenir. Esc ile oyunu ve sesi duraklatabilirsin. İlerleme çubuğu kaydın ne kadarının çaldığını gösterir. Konuşma sırasında müzik ve ortam sesleri kısılır. Yanlış kararın sonucunu dinledikten sonra canın kaldıysa **Tekrar Dene** ile doğrudan aynı soruya dönersin. Önceki konuşmalar yeniden çalmaz.
+Her olayın başında **Hikâye Köprüsü** kartı açılır. Anlatıcı girişi bitirince Ada otomatik olarak konuşmaya başlar. Giriş kaydı yoksa kartı kendi hızında oku. **Keşfe Başla**, Enter veya Boşluk ile Ada’nın konuşmasını başlat. Bu sırada canlı sayıları sabit kalır.
 
-Fareyle ekrandaki düğmeleri kullanabilir veya aşağıdaki tuşlarla ilerleyebilirsin.
+**Ne olmuştu?** Keşif sırasında üstteki olay başlığına tıkla veya dokun. Giriş metnini sesleri tekrar oynatmadan okuyabilirsin. **Kapat**, Esc, Enter veya Boşluk ile keşfe dön.
+
+Ada konuşmasını bitirince gözlem yapabilirsin. Soruyu dinledikten sonra bir seçenek belirle. Doğru bir karar verdiğinde çevrenin iki aşamada nasıl toparlandığını izle. Anlatıcı sonucu açıkladıktan sonra **Ada’nın çıkarımı** kartı açılır. Önceki metne kaydırarak dönebilirsin. Konuşma sırasında oyun komutları kilitlenir. Bir kaydı sonuna kadar dinlediğinde oyun bunu cihazında hatırlar. Aynı kaydı tekrar duyduğunda **Geç** düğmesine dokunabilir veya **Boşluk** tuşuna basabilirsin. Sıradaki konuşma ilk kez çalıyorsa onu sonuna kadar dinlemen gerekir. Esc ile oyunu ve sesi duraklatabilirsin. İlerleme çubuğu kaydın ne kadarının çaldığını gösterir. Konuşma sırasında müzik ve ortam sesleri kısılır. Yanlış kararın sonucunu dinledikten sonra canın kaldıysa **Tekrar Dene** ile doğrudan aynı soruya dönersin. Önceki konuşmalar yeniden çalmaz.
+
+**Keşif sırasında** çayırda yürümek, körfezde yüzmek veya bataklıkta kürek çekmek için gitmek istediğin yere tıkla ya da dokun. Yelova’da Ada dere kıyısında durur. Yön tuşları veya WASD ile otomatik yürüyüşü kesebilirsin. Işığa dokunursan Ada yaklaşınca gözlem başlar.
+
+**Mikro gözlem** için imleci bir canlının veya çevredeki önemli bir öğenin üzerine getir. Dokunmatik ekranda kısa bir dokunuşla hareket ederken de bilgi etiketini görebilirsin.
 
 | Aşama | Kontrol |
 | --- | --- |
-| Başlangıç | Oyuna Başla veya Enter ile Yelova’dan başla. Oklar veya Tab ile Nasıl Oynanır ya da Ayarlar seçeneğine geç. Enter ile aç, Esc ile kapat. |
+| Başlangıç | Oyuna Başla ile Yelova’dan başla. Ana menüde oklar veya Tab ile seçenek değiştir, Enter ile aç, Esc ile geri dön. |
+| Bölge Seç | Gölet görevini 3/3 tamamlayınca aynı cihaz ve tarayıcıda açılır. Yelova, Neriva veya Morna’ya üç canla başlayabilir, doğrudan Gölet Son Görevi’ni ya da Besin Eşleştirme’yi seçebilirsin. Önceki aşamalar puana katılmaz. |
+| Dokunmatik tahta ve tablet | Düğmelere ve kartlara dokun. Ses çubuklarını ve uzun metinleri sürükle. Dokunduğunda tuş etiketleri gizlenir, klavyeyi veya fareyi kullanınca geri gelir. |
 | Duraklatma | Esc ile oyunu duraklat. Menü müziği çalarken Ayarlar’ı açabilir, bölgeyi yeniden başlatabilir veya ana menüye dönebilirsin. Devam et veya Esc ile konuşma kaldığı yerden sürer. |
 | Ses ayarları | Ana menüden veya duraklatma ekranından müzik, ortam, efekt ve konuşma düzeylerini ayarla. Çubukları sürükle veya yukarı ve aşağı oklarla satır seçip sağ ve sol oklarla sesi değiştir. Tercihler cihazda kaydedilir. |
 | Bölge tanıtımı | Kısa tanıtımı geçmek için Boşluk, Enter veya sol tıklamayı kullan. |
 | Gözlem noktası | WASD veya yön tuşlarıyla ilerle. Karada koşmak için Shift tuşunu basılı tut. Ada, Neriva’da yüzer ve Morna’da kürek çeker. E ya da ışığa gitme düğmesi seni gözlem noktasına götürür. |
 | Besin zinciri filmi | Ana menüde Nasıl Oynanır bölümünden Kısa filmi izle düğmesini veya V tuşunu kullan. Boşluk ile duraklat veya oynat. Esc ile geri dön. |
-| Karar | A, B veya C ile bir seçenek belirle. Sonuç tablosunda her canlı için karar öncesindeki sayıyı, son sayıyı ve aradaki farkı karşılaştır. Enter ile ilerle veya yeniden dene. |
+| Karar | A, B veya C ile seçim yap. Önce ve sonra sütunlarında canlı sayılarını ve çevresel etkenleri karşılaştır. Yüzde farkları puanla, sazlık sayısı adetle gösterilir. Çevre satırında yeşil iyileşme, turuncu kötüleşme anlamına gelir. |
 | Bölge | Her bölgeye üç canla başlarsın. Yanlış seçim bir can götürür. Canlar bitince Enter ile aynı bölgenin ilk olayına dönersin. R ile bölgeyi baştan başlatabilirsin. |
-| Gölet | Çekirge için 1 artar, 2 azalır. Ot için 3 artar, 4 azalır. A, B veya C ile gerekçeni seç. Enter ile kontrol et. Sonuçtan sonra Enter ile yeniden oyna. |
-| Bonus | Gölet görevini başardıktan sonra B ile besin eşleştirmeye geç. Önce Neriva, sonra Morna açılır. E ile gözlemle. A, B veya C ile besini seç. Geri dön düğmesiyle gözleme dön. |
+| Doğa günlüğü | Ana menüden veya keşifte düğmeyle ya da G ile aç. Kartları seçmek için dokun veya yön tuşlarını kullan. G, Esc veya Kapat ile geri dön. Keşifler cihazda saklanır. Yeni kart açıldığında bir tını, sayfa değiştiğinde hışırtı duyarsın. Bu sesleri ve toparlanma seslerini Efektler çubuğuyla ayarlayabilirsin. |
+| Değerlendirme | Kazanma veya kaybetme ekranında D ile aç. Bir satıra tıklayarak ya da oklarla seçerek kararlarını ve sonuçlarını incele. **Kazanım Özeti** seçilen rotadaki olayları üç konuda ilk deneme, düzeltme ve hata sayılarına göre gösterir. Gölet ayrı değerlendirilir. Bir bölgeyi tekrar oynadığında hataların korunur. Yeni oyun başlattığında değerlendirme sıfırlanır. |
+| Gölet | Şemada iki kurbağa ayrılır. Ot ve çekirge sayıları seçtiğin tahmine göre değişir. Çekirge için 1 artar, 2 azalır. Ot için 3 artar, 4 azalır. A, B veya C ile gerekçeni seç. Enter ile kontrol et. İki tahminin doğruysa tekrar denemede yalnızca gerekçeni değiştir. Ada’nın kapanışından sonra değerlendirme açılır. Esc ile finale dönüp Enter ile yeniden oynayabilirsin. |
+| Bonus | Gölet görevini başardıktan sonra B ile besin eşleştirmeye geç. Önce Neriva, sonra Morna açılır. E ile gözlemle. A, B veya C ile besini seç. Oklar besinden tüketiciye enerji aktarımını gösterir. Morna’da zincir alglerle başlar ve iki beslenme yolu bir ağ oluşturur. |
 
 ### Olaylar
 
@@ -54,6 +64,7 @@ Unity’de Terra Prototype nesnesinin Yelova Stage bileşeninde Animation FPS (v
 - Unity **6000.3.29f1** ve Web Build Support. Unity Hub ile depo kökünü aç, `Assets/_Terra/Scenes/YelovaPrototip.unity` sahnesini seçip Play’e bas. Oyun Unity Input System kullanır.
 - Hazır sürüm için depo kökünde `python -m http.server 8080 --bind 127.0.0.1 --directory docs` komutunu çalıştır ve [yerel oyunu](http://127.0.0.1:8080/) aç. HTML dosyasını doğrudan çift tıklamak WebAssembly ve film isteklerini engelleyebilir.
 - **Terra → Dokuz olayı doğrula** komutu seçenekleri, sonuçları, canları, tekrar denemeyi, bölge geçişlerini ve ses dosyalarını sınar.
+- Dokuz olayın isteğe bağlı giriş anlatımları `Assets/_Terra/Resources/Ses/<id>_giris.mp3` yolundadır. Kimliği küçük harfle yaz ve tek bir `.mp3` uzantısı kullan, örneğin `yelova01_giris.mp3`. **Terra → Dokuz olayı doğrula** hazır giriş sayısını bildirir. Eksik kayıtta oyun sessiz okuma modunu kullanır. Mevcut bir kayıt boş veya okunamıyorsa doğrulama hata verir.
 - Ada’nın kayıtlarını değiştirirsen **Terra → Ada konuşma karelerini yenile** komutuyla portre hareketlerini yeni kayıtlara uyarla.
 - Yeniden derlemek için Build Profiles içinde Web platformuna geç, **Terra → Web sürümünü derle** komutunu çalıştır. Bu işlem dokuz olayı ve gölet yanıtlarını denetler, üç bölgenin de çalıştığı YelovaPrototip sahnesini derler ve sıkıştırma kapalı olarak `docs` klasörünü yeniler. Video için StreamingAssets klasörünü koru.
 - Yelova sahnesi çalışırken **Terra → Yelova Dengesini Test Et** seçeneği geçici bir kopyada avlanma, üreme, açlık ve nüfus sınırlarını denetler.
@@ -98,6 +109,7 @@ Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryo
 
 | Materyal | Kaynak ve katkı | Kullanım dayanağı |
 | --- | --- | --- |
+| Nunito Regular ve Bold | [The Nunito Project Authors, Google Fonts](https://github.com/google/fonts/tree/57661967c8617c151bfbb804945cf64b21d5dad6/ofl/nunito). Yazı tipi dosyaları `Assets/_Terra/Resources/Fonts` altında. | [SIL Open Font License 1.1 (OFL)](Assets/_Terra/Resources/Fonts/OFL.txt) |
 | Menü ve yeni hareketler | ChatGPT ile bu oyun için üretilen kapak ve pozlar, Assets/_Terra/Resources altında TitleForest, AdaRun, AdaWater ve WildMotion. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
 | Çayır, zemin, üç ot durumu, tavşan ve kızıl tilki | Öğrencinin beyanına göre ChatGPT ile hazırlanmış Yelova görselleri. Dosyalar `Assets/_Terra/Art/Yelova_*` altında. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/), içerik bölümü. Öğrenci girdiler için gerekli hakları ve uygulanan koşulları yayın öncesi kontrol eder. |
 | Ada, hareket kareleri ve etkileşim işaretleri | Aynı üretim beyanı. `Art/Gecici_*`, Gozlem, Halka, Temas, Toprak ve `Resources/Yelova` içindeki dört hareket çizimi. | Aynı koşullar. Tasarım referansı olarak paylaşılan Gemini örnekleri ayrı bir dağıtım izni sağlamaz. Kaynak istem ve üretim geçmişi her kare için mevcut değil. |
@@ -108,7 +120,7 @@ Yerel Git kopyası Unity’de C# derleme hatası olmadan açıldı. Üç senaryo
 | Oyun kodu, görevler ve açıklamalar | Öğrenci yönlendirmesi, ChatGPT ve Codex desteği. | Projeye özel üretim. Genel kullanım için açık kaynak lisansı atanmadı. |
 | Ada’nın konuşma portreleri ve Neriva mağarası | Mevcut oyun çizimleri temel alınarak ChatGPT ile hazırlandı. Resources klasöründeki AdaSpeech.png ve Grotto.png. | [OpenAI kullanım koşulları](https://openai.com/policies/terms-of-use/). |
 | Müzik, ortam sesleri ve efektler | Proje sahibinin Terra_Sesleri klasöründen alınan 15 WAV kaydı. Assets/_Terra/Resources/Audio içinde yer alır. | Kaynak klasörde lisans bilgisi bulunmuyor. Yeniden dağıtım izni doğrulanmalı. |
-| Ada ve anlatıcı | ElevenLabs ile proje için hazırlanan 55 MP3 kaydı. Dokuz olayın sesleri ve Ada’nın final konuşması Assets/_Terra/Resources/Ses içinde yer alır. | Yeniden dağıtım izni için kayıtların üretildiği hesabın kullanım koşullarını kontrol edin. |
+| Ada ve anlatıcı | ElevenLabs ile proje için hazırlanan 55 temel MP3 kaydı ve 9 giriş anlatımı, toplam 64 kayıt. Olay sesleri ve Ada’nın final konuşması `Assets/_Terra/Resources/Ses` içinde yer alır. | Yeniden dağıtım izni için kayıtların üretildiği hesabın kullanım koşullarını kontrol edin. |
 | Zincir.mp4 | Mevcut çizimlerle hazırlanmış 12 saniyelik sessiz, altyazılı hareketli şema. Canvas ve FFmpeg üretim araçlarıdır. | Çizimlerin koşulları geçerli. Filme müzik, konuşma, harici video veya ayrı yazı tipi dosyası eklenmedi. Filmde Windows Segoe UI ile görüntüye işlenmiş metin, oyunda Unity’nin yerleşik stili kullanılır. |
 | Eğitim içeriği | [MEB kazanım](https://tymm.meb.gov.tr/fen-bilimleri-dersi/unite/434), [MEB besin zinciri](https://daym.meb.gov.tr/meb_iys_dosyalar/2017_10/18120121_Levhalar.pdf#page=8), [NPS](https://www.nps.gov/yell/learn/nature/cyclesprocesses.htm), [Louisiana DEQ](https://www.deq.louisiana.gov/assets/docs/Envirothon/25Wildlife.pdf#page=56), [Kentucky Üniversitesi](https://www.uky.edu/Ag/CritterFiles/casefile/insects/grasshoppers/grasshoppers.htm) | Bilgi denetimi ve öğretim hedefi için başvuruldu. Kaynakların görselleri dağıtılmadı. Oyun sayıları ve süreleri bu model için ayarlandı. |
 

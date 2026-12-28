@@ -44,9 +44,18 @@ namespace Terra.Editor
                 Require(clip && clip.samples>0,"Oyun sesi eksik: "+name);
             }
             CheckVoice("ada_final");
+            int openings=0;
             foreach(var story in events)
+            {
+                string entry=story.id.ToLowerInvariant()+"_giris";
+                if (System.IO.File.Exists(System.IO.Path.Combine(Application.dataPath,"_Terra/Resources/Ses",entry+".mp3")))
+                {
+                    CheckVoice(entry);
+                    openings++;
+                }
                 foreach(var part in new[]{"ada","anlatici","sonuc_a","sonuc_b","sonuc_c","ada_son"})
                     CheckVoice(story.id.ToLowerInvariant()+"_"+part);
+            }
             var run = new RegionRun();
             run.StartRoute(events,0,9);
             for (int i=0;i<events.Length;i++)
@@ -90,7 +99,7 @@ namespace Terra.Editor
                 run.RestartRegion();
                 Require(run.Index==first && run.Lives==1,"Yeniden başlat");
             }
-            Debug.Log("Terra: 9 olay, 27 seçim, 55 ses kaydı, canlar, tekrar deneme ve bölge geçişleri doğrulandı.");
+            Debug.Log($"Terra: 9 olay, 27 seçim, 55 temel ses kaydı ve {openings}/{events.Length} giriş sesi hazır. Canlar, tekrar deneme ve bölge geçişleri doğrulandı.");
         }
 
         private static void Require(bool valid, string label)

@@ -44,7 +44,11 @@ namespace Terra
             float half = bannerLabel.CalcSize(new GUIContent(Story.title)).x*.5f + 59;
             var r = new Rect(cx-half,68,2*half,58);
             Box(new Rect(r.x,72,r.width,58),new Color(.01f,.06f,.05f,.42f),24);
-            Box(r,Gold,24);
+            bool available=run.Stage==Stage.Explore && !Speaking && !OpeningVisible &&
+                overlay==Overlay.None && speechEndFrame!=Time.frameCount;
+            bool hover=available && !lastWasTouch && r.Contains(Event.current.mousePosition);
+            if (available && Tapped(r) && pendingAction==null) pendingAction=RecallOpening;
+            Box(r,hover ? Cream : Gold,24);
             Box(new Rect(r.x+2,70,r.width-4,54),new Color(.026f,.155f,.14f),22);
             for(int side=-1;side<=1;side+=2)
             {
@@ -55,6 +59,12 @@ namespace Terra
             GUI.Label(new Rect(r.x,71,r.width,58),Story.title,bannerLabel);
             bannerLabel.normal.textColor = new Color(1,.91f,.63f);
             GUI.Label(r,Story.title,bannerLabel);
+            if (hover && !(run.Simulating && (Time.time<hungerNoticeEnds || run.Population.grass==0)))
+            {
+                var hint=new Rect(cx-88,132,176,36);
+                Box(hint,Pine,16);
+                GUI.Label(hint,"Ne olmuştu?",centered);
+            }
         }
 
         // Icons are anchored to a fixed rectangle and never inherit world motion.
@@ -135,7 +145,15 @@ namespace Terra
         }
 
         private GUIStyle comparisonHeader, comparisonName, comparisonValue, comparisonChange;
-        private float ComparisonHeight => 42+(AtSea ? 4 : 3)*40;
+        private int HabitatRows => Story.id switch
+        {
+            "Yelova02" => observed.bushes!=run.Population.bushes ? 2 : 1,
+            "Morna02" => 2,
+            "Yelova03" or "Neriva02" or "Neriva03" or "Morna01" or "Morna03" => 1,
+            _ => 0
+        };
+        private int LivingRows => AtSea ? 4 : 3;
+        private float ComparisonHeight => 42+(LivingRows+HabitatRows)*40;
 
         private void DrawComparison(float x,float y,float w)
         {
@@ -145,9 +163,10 @@ namespace Terra
             comparisonChange ??= new GUIStyle(centered) {fontSize=16};
             GUI.BeginGroup(new Rect(x,y,w,ComparisonHeight));
             Box(new Rect(0,0,w,ComparisonHeight),new Color(.02f,.118f,.107f,.98f),16);
-            float a=w*.404f, b=w*.626f, c=w*.853f;
+            bool narrow=w<530;
+            float a=w*(narrow ? .46f : .404f), b=w*(narrow ? .66f : .626f), c=w*.861f;
             Box(new Rect(17,14,11,11),Gold,6);
-            GUI.Label(new Rect(42,1,62,36),"CANLI",comparisonHeader);
+            GUI.Label(new Rect(33,1,145,36),HabitatRows==0 ? "CANLI" : "CANLI / ÇEVRE",comparisonHeader);
             GUI.Label(new Rect(a-40,1,80,36),"ÖNCE",comparisonHeader);
             GUI.Label(new Rect(b-40,1,80,36),"SONRA",comparisonHeader);
             GUI.Label(new Rect(c-56,1,112,36),"DEĞİŞİM",comparisonHeader);
@@ -171,25 +190,46 @@ namespace Terra
                 Row(1,"Yusufçuk",observed.dragonflies,p.dragonflies);
                 Row(2,"Kurbağa",observed.frogs,p.frogs);
             }
+            switch (Story.id)
+            {
+                case "Yelova02":
+                    Row(3,"Dere akışı",observed.flow,p.flow,Prop.Stream);
+                    if (HabitatRows==2) Row(4,"Çalılık sığınak",observed.bushes,p.bushes,Prop.Bush);
+                    break;
+                case "Yelova03": Row(3,"Çalılık sığınak",observed.bushes,p.bushes,Prop.Bush); break;
+                case "Neriva02": Row(4,"Kayaları örten kum",observed.sand,p.sand,Prop.Sand,true); break;
+                case "Neriva03": Row(4,"Kovuk geçidi engeli",observed.obstruction,p.obstruction,Prop.Cave,true); break;
+                case "Morna01":
+                case "Morna02":
+                case "Morna03":
+                    Row(3,"Sazlık",observed.reeds,p.reeds,Prop.Reed);
+                    if (Story.id=="Morna02") Row(4,"Su yüzeyi örtüsü",observed.algae,p.algae,Prop.Mat,true);
+                    break;
+            }
             GUI.EndGroup();
 
-            void Row(int i,string label,int before,int after)
+            void Row(int i,string label,int before,int after,Prop? icon=null,bool lowerIsBetter=false)
             {
                 float cy=56+i*40;
-                Box(new Rect(7,cy-18,w-14,36),new Color(.085f,.237f,.20f),10);
-                SpeciesIcon(i,30,cy,.94f);
-                GUI.Label(new Rect(56,cy-18,113,36),label,comparisonName);
-                GUI.Label(new Rect(a-31,cy-18,62,36),before.ToString(),centered);
+                bool percent=icon.HasValue && icon!=Prop.Reed;
+                string prefix=percent ? "%" : "";
+                Box(new Rect(7,cy-18,w-14,36),icon.HasValue ? new Color(.13f,.29f,.31f) : new Color(.085f,.237f,.20f),10);
+                if (icon.HasValue) Place(icon.Value,30,cy+17,36,34);
+                else SpeciesIcon(i,30,cy,.94f);
+                comparisonName.fontSize=narrow && icon.HasValue ? 14 : 17;
+                GUI.Label(new Rect(53,cy-18,a-86,36),label,comparisonName);
+                GUI.Label(new Rect(a-31,cy-18,62,36),prefix+before,centered);
                 float mid=(a+b)/2;
                 Box(new Rect(mid-13,cy-1,25,2),Mint,1);
                 // Build the arrow in the table's own coordinates, including inside nested GUI groups.
                 for(int j=0;j<8;j++)
                     Box(new Rect(mid+12-j,cy-1-j,2,2+j*2),Mint,0);
-                GUI.Label(new Rect(b-31,cy-18,62,36),after.ToString(),comparisonValue);
+                GUI.Label(new Rect(b-31,cy-18,62,36),prefix+after,comparisonValue);
                 int change=after-before;
-                string note=change==0 ? "Aynı" : change>0 ? change+" arttı" : (-change)+" azaldı";
+                string note=change==0 ? "Aynı" : percent ? (change>0 ? "+" : "")+change+" puan" :
+                    change>0 ? change+" arttı" : (-change)+" azaldı";
                 Color tint=change==0 ? new Color(.75f,.85f,.82f) :
-                    change>0 ? new Color(.59f,.93f,.70f) : new Color(1,.74f,.56f);
+                    (lowerIsBetter ? change<0 : change>0) ? new Color(.59f,.93f,.70f) : new Color(1,.74f,.56f);
                 Box(new Rect(c-53,cy-14,106,28),tint,12);
                 comparisonChange.normal.textColor=Ink;
                 GUI.Label(new Rect(c-53,cy-14,106,28),note,comparisonChange);
